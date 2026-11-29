@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261128T1309Z: 126654 domains.
+# Data version 20261129T0022Z: 126646 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -23621,7 +23621,6 @@ calltracks.ru
 callwestgate.com
 calmdoorway.homes
 calmdown.site
-calmgatot.net
 calmkeepalma.ml
 calmriver.info
 calnaser.cf
@@ -35881,7 +35880,6 @@ dundersport.net
 dundersportsbook.com
 dundersportwetten.com
 dundo.tk
-dunefee.com
 dunefreon.xyz
 duneledger.lol
 dunesafaricamp.com
@@ -37264,7 +37262,6 @@ egs8zzgzsjo05090.buzz
 egsouq.shop
 egteam.ru
 egumail.com
-egute.space
 egvoo.com
 egvxoqfhz.shop
 egwuvbsdx.online
@@ -53948,7 +53945,6 @@ humanityenterprises.com
 humanlight.org
 humanloop.xyz
 humans-souls.ru
-humanzty.com
 humblebee.ru
 humbleciviccenter.net
 humblegod.rocks
@@ -62498,7 +62494,6 @@ kme6g.xyz
 kmeaq.xyz
 kmebk.xyz
 kmhow.com
-kmjy7.anonbox.net
 kmk86.site
 kmkl.de
 kmlueh.shop
@@ -63077,7 +63072,6 @@ kraunch.com
 krausewebservices.com
 krautse.com
 kravintis.cfd
-kraydon.cfd
 krazymail.com
 krb.asia
 krd.ag
@@ -73058,7 +73052,6 @@ mistermelodyshopchik.site
 mistermelodyshopchik.space
 mistermelodyshopchik.website
 mistermosquitos.com
-misternano.nl
 misterpinball.de
 misterstiff.com
 mistimail.com
@@ -120893,7 +120886,6 @@ xaudep.com
 xaugroup.com
 xautostabilbetsnup.xyz
 xav.buzz
-xaviestore.xyz
 xaxx.ml
 xazo.xyz
 xazymarcie.space
