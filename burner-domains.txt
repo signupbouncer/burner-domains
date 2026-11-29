@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261129T0022Z: 126646 domains.
+# Data version 20261129T2142Z: 126666 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3295,6 +3295,7 @@
 3657she.com
 365890.com
 365boxmail.com
+365boxmail.name
 365generators.com
 365mailvn.com
 365scotland.com
@@ -11506,6 +11507,7 @@ altynkazyna.kg
 aluboats.com
 aluimport.com
 aluloronse.icu
+aluminico.com
 aluminiumboten.com
 aluminiumjon.com
 aluminiumplaat.net
@@ -14138,6 +14140,7 @@ asyncekspert.net
 asyncexpert.net
 asynchbwls.ru
 asyncsoft.com
+asypen.com
 asza.ga
 aszx77.xyz
 at-desires-unanderra-i.blue
@@ -14306,6 +14309,7 @@ atpfinals.ru
 atpm.us
 atpworldtour-2016.com
 atqpq.live
+atque.tech
 atrakcje-na-impreze.pl
 atrium.cd
 atriummanagment.com
@@ -14531,6 +14535,7 @@ austinveterinarycenter.net
 austlrh.com
 australiadirect.xyz
 australiamining.xyz
+australianapp.com
 australiandoctorplus.com
 australianlegaljobs.com
 australianwinenews.com
@@ -16493,6 +16498,7 @@ bankofearth.earth
 bankofthecarolinas.com
 bankomatt.ru
 bankonur.com
+bankours.com
 bankoutsider.com
 bankovskaya-karta-tele2.ru
 bankownedfairfieldcountyhomes.com
@@ -18750,6 +18756,7 @@ bgbed.anonbox.net
 bgboad.ga
 bgboad.ml
 bgbsj.anonbox.net
+bgcir.anonbox.net
 bgctw.anonbox.net
 bgd32.com
 bgfibank.cd
@@ -31494,6 +31501,7 @@ dcndiox5sxtegbevz.gq
 dcndiox5sxtegbevz.ml
 dcndiox5sxtegbevz.tk
 dcnlive.com
+dcodesign.com
 dcom.space
 dcomp.lat
 dconpla.biz
@@ -38692,6 +38700,7 @@ eovdfezpdto8ekb.tk
 eovgyawwy.cf
 ep77.com
 epaco9t.loseyourip.com
+epaiy.com
 epaj40wss.buzz
 eparty.online
 epaygold.pro
@@ -43645,6 +43654,7 @@ fornow.eu
 forogise.com
 foronebuy.com
 foronenight.best
+forp.us
 forponto.club
 forprice.co
 forregmail.asia
@@ -44338,6 +44348,7 @@ friendshipcounseling.com
 friendsofbram.com
 friendsofglendon.com
 friendsofgypsycats.org
+friendsoflakeviewnola.com
 friendsofretiredgreyhounds.info
 friendsofriviera.com
 friendsofsophiasurf.com
@@ -45970,6 +45981,7 @@ geggon.ru
 gehensiemirnichtaufdensack.de
 gehmitmiraus.xyz
 gehu.site
+geidbr.com
 geidragdio.ga
 geidragdio.gq
 geilmacher.com
@@ -48269,6 +48281,7 @@ gotunhien.info
 goty-alocalemail.com
 gotyalocal-email.com
 gotyalocale-mail.com
+gotypes.com
 gouanomarba.tk
 gouapatpoa.cf
 gouapatpoa.gq
@@ -59486,6 +59499,7 @@ jobdatei.de
 jobdesk.org
 jobhm1.site
 jobinja.org
+jobkeeping.com
 joblessness.best
 joblike.com
 joboak.com
@@ -64500,6 +64514,7 @@ layquili.tk
 layuhnjshkr57618.ml
 layuhnjshkr57618.tk
 layupixwn.space
+lazago.com
 lazerbade.com
 lazerbade.fr
 lazerbade.org
@@ -66065,6 +66080,7 @@ linuxmade.ru
 linuxmail.com
 linuxmail.so
 linuxmail.tk
+linuzer.com
 linwoodsmilk.com
 linxi.online
 linxmaximizer.com
@@ -70413,6 +70429,7 @@ marutv9.fun
 marvelcomicssupers.online
 marvelpress.com
 marvetos.com
+marvinlee.net
 marvinoka.com
 marwelax.com
 marwellhard.cf
@@ -89422,6 +89439,7 @@ qckn.net
 qclothesbest.site
 qclsrecruitment.com
 qcmgem.rest
+qcode.lat
 qcolone.icu
 qcrtkdpas.xyz
 qcuwqyxky.ga
@@ -91910,6 +91928,7 @@ reegasubs.gq
 reegasubs.ml
 reegasubs.tk
 reel-innovation.com
+reelhouse.fun
 reelpicnic.me
 reelsgyptio.cf
 reelsgyptio.ga
@@ -102975,6 +102994,7 @@ steambooty.com
 steambot.net
 steamcases.ru
 steamcommuynitu.ru
+steamcomunity.ru
 steamdiscoveryhomeschool.com
 steamgg.ru
 steamgreenlight.ml
@@ -111290,7 +111310,6 @@ ts93crz8fo5lnf.tk
 tsa8ii.us
 tsapplications.com
 tsassoo.shop
-tsba.xyz
 tsbyj.live
 tscamp.ru
 tscasalnt.top
@@ -124554,6 +124573,7 @@ youtubeinmp3s.com
 youtubelive360.com
 youtubsave.com
 youtuyuedu.top
+youvegotgeekonyou.com
 youveo.ch
 youw88.com
 youweb.solutions
