@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261130T0146Z: 126661 domains.
+# Data version 20261130T0652Z: 126660 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -89532,7 +89532,6 @@ qgfkslkd1ztf.ml
 qghdqj.icu
 qgheoyttp.ga
 qgrscz.ru
-qguc.xyz
 qhb092.com
 qhdpyzm.com
 qhfc48-mail.xyz
