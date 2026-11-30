@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261129T2142Z: 126666 domains.
+# Data version 20261130T0045Z: 126662 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -4557,7 +4557,6 @@
 522885.xyz
 523gbt.com
 52438.xyz
-524446913.xyz
 524713.com
 5258aaa.com
 5258ccc.com
@@ -6499,7 +6498,6 @@
 7qxme5zd.xyz
 7rdhli.us
 7rent.top
-7rv.es
 7sisko.com
 7slot.fun
 7star.ninja
@@ -14717,7 +14715,6 @@ avaba.ru
 avadickinson.buzz
 avaiatorpower.com
 available-home.com
-availablewibowo.biz
 availors.com
 avalancheartisans.com
 avalentra.cfd
@@ -23351,7 +23348,6 @@ c70jm.site
 c72iv.space
 c72zc.com
 c73cd.space
-c73cz.anonbox.net
 c74pf8.us
 c74pt.space
 c7665.com
@@ -46520,7 +46516,6 @@ gezaweisz.com
 gezikolik.com
 gf15f1g.live
 gf7w.com
-gfacc.net
 gfades.site
 gfan.gvoice.men
 gfbjnu.com
@@ -54004,6 +53999,7 @@ hungary-choco-late.club
 hungaryhotels.info
 hungchanyu.com
 hungclone.xyz
+hungfb.com
 hunghair.com
 hunghuka.com
 hungly.xyz
@@ -57945,6 +57941,7 @@ iwrservices.net
 iwsi.ru
 iwtclocks.com
 iwuhan.net
+iwundar.com
 iwv06uutxic3r.cf
 iwv06uutxic3r.ga
 iwv06uutxic3r.gq
@@ -83945,7 +83942,6 @@ patriciate.com
 patrickdennis.buzz
 patrickhaynes.com
 patrickmayer.photo
-patrickmeinhardt.de
 patriotauction.org
 patriothomebuilders.com
 patriotmanifesto.com
@@ -93328,6 +93324,7 @@ rik-morty.ru
 rika-santila.ru
 rika0525.com
 rikekvinner.com
+rikihomopremium.com
 rikka-weaka.ru
 rikka0612.site
 riko.my
@@ -97565,7 +97562,6 @@ selectmcohio.net
 selectmytrip.com
 selector-casino.host
 selector-casino.online
-selenezero.com
 seler25k.io.vn
 seleramakngah.com
 self.direct
@@ -97851,7 +97847,6 @@ seocdn.ru
 seocy.us
 seoexperindia.online
 seogern.ru
-seohesapmarket.com
 seokarachi.com
 seokey.org
 seomail.net
@@ -114247,6 +114242,7 @@ uwhouse.net
 uwin90.online
 uwington.icu
 uwjtid.shop
+uwjvu.anonbox.net
 uwn5.xyz
 uwonym.ga
 uwork4.us
