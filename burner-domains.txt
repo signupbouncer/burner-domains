@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261130T0652Z: 126660 domains.
+# Data version 20261130T0855Z: 126660 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -13782,6 +13782,7 @@ ashopping.site
 ashotmail.com
 ashtony.xyz
 ashtrack.lol
+ashun.ml
 asia-hq.jo3.org
 asia-me.review
 asia-pasifikacces.com
@@ -94371,7 +94372,6 @@ royalgardenchinesetakeaway.com
 royalgreencondosg.com
 royalhost.info
 royalhosting.ru
-royalmail.top
 royalmarket.club
 royalmarket.life
 royalmarket.online
