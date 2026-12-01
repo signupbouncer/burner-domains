@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261201T1026Z: 126674 domains.
+# Data version 20261201T1127Z: 126668 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -22345,7 +22345,6 @@ bulrushpress.com
 bulso-law.com
 bultoc.com
 buluburung.buzz
-bulumonster.com
 bulurhotels.live
 bulurhotels.site
 bulutdns.com
@@ -56518,7 +56517,6 @@ innovationvirtuelle.asia
 innovativebacksolutions.com
 innove.solutions
 innoventonline.com
-innovex.co.in
 innox.net
 innr.net
 innstakit.site
@@ -78157,7 +78155,6 @@ nhatvip.us
 nhaxinh.xyz
 nhazmp.us
 nhbrqigc.shop
-nhcareerinstitute.org
 nhdental.co
 nhemnhemtopa.com
 nhfg5b.online
@@ -82799,7 +82796,6 @@ ownmend.store
 ownrd.us
 ownrespects.host
 ownsyou.de
-ownyourapps.com
 ownyourown.today
 owo-mailteam.bond
 owo-mailteam.cyou
@@ -83707,7 +83703,6 @@ parisrealestateagents.com
 parisvipescorts.com
 parittas.com
 parkabotties.club
-parkandstone.com
 parkarans.info
 parkbiper.com
 parkbipper.com
@@ -104155,7 +104150,6 @@ sup998.com
 supa4.com
 supaplex.site
 supappl.me
-supascan.com
 supb.site
 supc.site
 supd.site
