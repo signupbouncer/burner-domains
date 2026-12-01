@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261201T0012Z: 126651 domains.
+# Data version 20261201T0317Z: 126653 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -22939,6 +22939,7 @@ bvqk.email
 bvs93v.us
 bvtravelnews.com
 bvuathletics.org
+bvwk7.anonbox.net
 bvwtu.anonbox.net
 bvx3l.anonbox.net
 bvxay.anonbox.net
@@ -46360,6 +46361,7 @@ getemail9.com
 getevange.com
 getevangelised.com
 getf.site
+getfinders.com
 getfollowers24.biz
 getfreebook.site
 getfreefile.site
@@ -62364,6 +62366,7 @@ kkm35.ru
 kkmail.be
 kkmmtl.fun
 kknmmn.fun
+kknoc.com
 kkoup.com
 kkpmjf.fun
 kkpmnl.fun
@@ -97317,7 +97320,6 @@ secondhandscotch.com
 secondmic.com
 secondmindsoftware.com
 seconomies.info
-secops.app
 secraths.site
 secret-area.tk
 secret-cinema.online
