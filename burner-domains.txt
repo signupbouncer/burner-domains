@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261201T0923Z: 126651 domains.
+# Data version 20261201T1026Z: 126674 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -2062,7 +2062,6 @@
 20abc.ru
 20b8d52d.club
 20bit.ru
-20boxme.org
 20daysof.com
 20email.eu
 20email.it
@@ -7797,6 +7796,7 @@
 991-sh.top
 99102.xyz
 99104.xyz
+9911000.xyz
 99112.xyz
 991188211.com
 99120.xyz
@@ -10439,6 +10439,7 @@ aiwashington.xyz
 aiwhois.xyz
 aiwireless.xyz
 aiworldx.com
+aixel.site
 aixind.com
 aixjbv.space
 aixnv.com
@@ -11932,6 +11933,7 @@ anaheimhillsoptometrist.com
 anaheimnursejobs.com
 anaheimopiaterehab.com
 anaheimquote.com
+anajak.app
 anajak.sbs
 anajakstore.site
 anakavi.net
@@ -21484,14 +21486,17 @@ bransonweddingchapels.com
 brasbeeralcaladehenares.com
 brashbeat.online
 brasildigitalmotors.com
+brassblink.lol
 brassbrush.biz
 brassbrush.org
 brassbrush.us
 brassbrushes.biz
 brassbrushes.org
 brassbrushes.us
+brassdovetail.lol
 brasshardsgroup.com
 brassites.com
+brassrill.lol
 brasx.org
 bratfond.ru
 braun-llc.com
@@ -21738,7 +21743,6 @@ broadbankv2.ga
 broadbankv2.tk
 broadcastsandiego.com
 broadman17.com
-broadsurf.co.uk
 broadway-new-york-eatery.com
 broadwaynewyorkeatery.com
 broadwaypackagingsolutions.com
@@ -34923,6 +34927,7 @@ doverone.ru
 dovizapi.xyz
 dovqz6.host
 dovusoyunlari24.com
+dowelquiverpaydown.lol
 dowloadplus.xyz
 dowment.site
 down888.club
@@ -36680,6 +36685,7 @@ ebarg.net
 ebay-sale-shop.ru
 ebbie.ru
 ebbob.com
+ebbpistonmossrows.xyz
 ebbrands.com
 ebd68.com
 ebectren.cf
@@ -37659,7 +37665,6 @@ eliteadultdating.com
 elitebabeslondon.com
 elitebusinessphone.com
 elitecolor.us
-elitecraft.online
 elitedallashouses.com
 eliteeventvenue.net
 elitegunshop.com
@@ -42089,7 +42094,6 @@ fiitjee.tk
 fiix-lweracn.ru
 fika-lamfesa.ru
 fika.website
-fikada.com
 fiki1.site
 fikrihidayah.cf
 fikrihidayah.ga
@@ -47168,6 +47172,7 @@ glasrose.de
 glass-cleaner.ru
 glass-etching.com
 glassaas.site
+glassbrink.lol
 glassdisplaydoorgaskets.com
 glassided.space
 glassok-cheff.ru
@@ -50475,6 +50480,7 @@ haoniubia.cc
 haoshouhu.com
 haosuhong.com
 haotuk.site
+haotunel.com
 haowanyou.site
 haoy678.com
 haoyaogeccx.com
@@ -54637,7 +54643,6 @@ iamipl.icu
 iamlatam.com
 iamneverdefeated.com
 iamnicolas.com
-iampalau.com
 iamsasha.info
 iamsp.ga
 iamsyafiqah.com
@@ -59807,6 +59812,7 @@ jourrapide.com
 jouwbhv.com
 jouwplatform.shop
 jovianorbit.com
+jovirahabit.lol
 joy-acupuncture.com
 joybc.net
 joyberryjam.com
@@ -61364,6 +61370,7 @@ kellyodwyer.ca
 kellyodwyer.net
 kellyrandin.com
 keloahdsk12.xyz
+kelomo.site
 kelor.ga
 kelosolor.com
 kelseyball.com
@@ -63205,6 +63212,7 @@ kryptech.xyz
 kryptex.cf
 kryptex.gq
 kryptexsecuremax.club
+kryptixbrowser.com
 krypton.tk
 kryptone.market
 kryptoninvest.software
@@ -63647,6 +63655,7 @@ kylemorin.co
 kylescrocs.com
 kyliekkwbeauty.ru
 kylinarnierecepti.ru
+kylixmere.lol
 kymogen.com
 kymun.site
 kynesia.bond
@@ -68188,6 +68197,7 @@ lyqqp1.xyz
 lyqqqv.xyz
 lyqxe8.xyz
 lyqxh2.xyz
+lyreglide.lol
 lyricauthority.com
 lyrics-lagu.me
 lyrics-translation.com
@@ -69404,6 +69414,7 @@ mailtesting.tk
 mailthunder.ml
 mailtiktoknew.us
 mailtion.xyz
+mailtmp.me
 mailto.plus
 mailtome.de
 mailtothis.com
@@ -70635,6 +70646,8 @@ masterwish.com
 masteryforn.shop
 masteryjsut.com
 mastihy.party
+mastmember.com.tr
+mastmember.site
 masto.link
 masturbates-to.men
 masukbosku88.com
@@ -76834,7 +76847,6 @@ naverapp.com
 naverly.com
 navermail.kr
 navermx.com
-navientlogin.net
 navigandopisa.com
 navigationre.com
 navistarcumminskenworthdetroit.com
@@ -80292,6 +80304,7 @@ oceva.site
 ochkimoscow.ru
 ochlocracy.site
 ochrecoursecapstone.lol
+ochrepair.lol
 ocinjuryattorneys.com
 ocitdoctors.com
 ocksweet.online
@@ -90216,6 +90229,7 @@ quiller.ru
 quillet.eu
 quilleyschool.com
 quillnestreading.lol
+quillrelay.lol
 quillstar.ru
 quilon.net
 quiltforest.online
@@ -90687,7 +90701,9 @@ radux.online
 radyohost.xyz
 radyopozitif.xyz
 rae.co
+rael.cc
 rael.us
+raelkorea.com
 raespital.cf
 raespital.ga
 raespital.ml
@@ -90722,7 +90738,6 @@ rahasia.bagidata.id
 rahasia.makira.id
 rahavpn.men
 rahimis.com
-rahul.cyou
 rai88.net
 raiasu.cf
 raiasu.ga
@@ -103516,6 +103531,7 @@ stripbrush.biz
 stripbrush.us
 stripbrushes.net
 stripbrushes.us
+stripesway.lol
 stripmsk.ru
 stripouts.melbourne
 stripquiz.ru
@@ -105743,6 +105759,8 @@ taskninja.mobi
 taskscbo.com
 taskvsasp.online
 tass.cf
+tasselnudge.xyz
+tasselsway.lol
 tastaravalli.tk
 taste2table.com
 taste4tees.site
@@ -108772,6 +108790,7 @@ tinydef.com
 tinyheight.com
 tinypc.reviews
 tinypc.tech
+tinyr.click
 tinyroomlife.me
 tinyshortcuts.click
 tinystoves.net
@@ -116052,6 +116071,8 @@ vircaiget.ml
 vircaiget.tk
 virdettype.xyz
 virelio.cfd
+virellonotes.lol
+vireonacreradiolog.xyz
 vireonidae.com
 vireopartners.com
 virgilbunaophotography.com
@@ -118475,6 +118496,7 @@ weja.site
 wejedvv.giize.com
 wejmx.com
 wekawa.com
+welaclean.com
 welake.site
 welch-plc.com
 welcome33.ru
@@ -126467,6 +126489,7 @@ zubacteriax.com
 zubairnews.com
 zubayer.cf
 zubayer.one
+zubika.site
 zubr-store.ru
 zucconi-dublin.com
 zudpck.com
