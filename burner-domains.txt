@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261201T0722Z: 126653 domains.
+# Data version 20261201T0923Z: 126651 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -499,7 +499,6 @@
 0cindcywrokv.ml
 0cindcywrokv.tk
 0clickemail.com
-0clock.net
 0cpub2.tech
 0cv23qjrvmcpt.cf
 0cv23qjrvmcpt.ga
@@ -64372,7 +64371,6 @@ latemail.tech
 latempete.cd
 latest.cd
 latestandhot.com
-latestcnnnews.com
 latestprojectors.com
 latestshayari.org
 lateststylenews.xyz
