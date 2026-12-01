@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261130T1504Z: 126661 domains.
+# Data version 20261201T0012Z: 126651 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -9479,7 +9479,6 @@ ads24h.top
 adsd.org
 adsensekorea.com
 adsensesite.shop
-adsgiare.vn
 adshealth.xyz
 adsjii.xyz
 adsondeal.icu
@@ -15234,7 +15233,6 @@ ayable.com
 ayabt.com
 ayag.cloud
 ayah.com
-ayahseviana.io
 ayakamail.cf
 ayakkaoutlet.xyz
 ayalu.com
@@ -17179,6 +17177,7 @@ bdg56.site
 bdgdn.anonbox.net
 bdgstr.com
 bdigitalsignage.com
+bdjb.xyz
 bdkey.xyz
 bdm.ovh
 bdmobiles.com
@@ -18720,6 +18719,7 @@ bfg1yh.best
 bfgasdsd.site
 bfgop.anonbox.net
 bfhbrisbane.com
+bfig.xyz
 bfile.site
 bfj7q.anonbox.net
 bflcafe.com
@@ -21361,7 +21361,6 @@ bqv36.anonbox.net
 bqxt5.anonbox.net
 br-plat.com
 br588.fun
-br5l6.anonbox.net
 br5ns1.site
 br6qtmllquoxwa.cf
 br6qtmllquoxwa.ga
@@ -23036,6 +23035,7 @@ bybe.site
 bycdy.anonbox.net
 bycollective.com
 byconf.com
+bycy.xyz
 bydenyingh.icu
 bydey.lat
 byebyemail.com
@@ -40135,7 +40135,6 @@ expertcad.com
 expertcitywalk.xyz
 expertcoolservice.xyz
 expertgpt.page
-expertgpt.tech
 experthoney.com
 expertinstallationsdxb.xyz
 expertintel.com
@@ -46662,7 +46661,6 @@ ghainod.ru
 ghanalandbank.com
 ghania.site
 ghanun.info
-ghastlynursyahid.biz
 ghatefar.com
 ghdshophot.com
 ghdvw.icu
@@ -50773,7 +50771,6 @@ hastingsrealestateagents.com
 hastisub.xyz
 hastisub2.xyz
 hastnyi-dom.ru
-hastynurintan.io
 hat-geld.de
 hat-muzika.ru
 hatayantakyamobilya.xyz
@@ -54384,7 +54381,6 @@ hypteo.com
 hyqzvprb.site
 hyra-buss-stockholm.se
 hyservers.ru
-hysilens.store
 hyt45763ff.cf
 hyt45763ff.ga
 hyt45763ff.gq
@@ -58444,7 +58440,6 @@ jaringan.design
 jarlhwa.com
 jarraci.gq
 jarraci.tk
-jarsdigital.sbs
 jarswa.com
 jarszone.com
 jarszone.online
@@ -69418,7 +69413,6 @@ mailtrix.net
 mailtub.com
 mailtv.net
 mailtv.tv
-mailtwcom.xyz
 mailu.cf
 mailu.gq
 mailu.ml
@@ -99389,7 +99383,6 @@ silverseacruises.org
 silverstarmarine.com
 silverthornepavilion.org
 silviadistefano.it
-silvy.email
 silybor.com
 sim-simka.ru
 sim-sppg.com
@@ -107784,7 +107777,6 @@ themidwood-sg.com
 themigration.us
 themillionairenetworkmarketer.com
 themindfullearningpath.com
-themindshiftins.org
 themindsui.com
 theminimarriage.com
 theminimumviableteam.com
@@ -121206,7 +121198,6 @@ xgrxsuldeu.ga
 xgrxsuldeu.gq
 xgrxsuldeu.ml
 xgrxsuldeu.tk
-xgsj.xyz
 xgstabfbu.tk
 xguy.net
 xgyeco.us
@@ -123981,7 +123972,6 @@ yicaiwts.com
 yidaiyiluwang.com
 yidaolife.net
 yidongo.xyz
-yieldinstitute.org
 yieldiwogk.space
 yieldo.com
 yieldwillow.bond
