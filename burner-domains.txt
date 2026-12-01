@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261201T1227Z: 126664 domains.
+# Data version 20261201T1329Z: 126657 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -57137,7 +57137,6 @@ ipffans.xyz
 ipfs.ru
 ipgenerals.com
 iph-agaa.ru
-ipharchenko.ru
 iphd.online
 iphone.best
 iphone.gb.net
@@ -64437,7 +64436,6 @@ lavanamakeup.com
 lavastockrom.info
 lavazzaturkiye.net
 lavendel24.de
-lavenderresorts.com
 lavendettastadriadebesos.com
 lavern.com
 lavevojsnmt71366.ml
@@ -71074,7 +71072,6 @@ mclegends.ru
 mclipha.com
 mclub-test.com
 mcm.dev
-mcmillansmith.com
 mcmullenhomes.app
 mcnemarhouse.com
 mcoff.pro
@@ -87073,7 +87070,6 @@ postbx.ru
 postbx.store
 postcard.delivery
 postcards4change.net
-postcm.com
 postdated.email
 poste-it.xyz
 poste-recherche.xyz
@@ -99678,7 +99674,6 @@ sites4friends.com
 sitetechnician.com
 sitetosite.site
 sitetwass.fun
-sitik.site
 sitished.site
 sitkowskischool.com
 sitlicou.cf
@@ -109583,7 +109578,6 @@ tonigcrash.club
 toningtheflab.com
 tonirovkaclub.ru
 tonne.to
-tonneau-covers-4you.com
 tonno.cf
 tonno.gq
 tonno.ml
@@ -111691,7 +111685,6 @@ turekskursiya.ru
 turenbox.ru
 turfoptimization.com
 turfoptimizer.com
-turhelp.ru
 turihom.host
 turihom.space
 turis.lat
