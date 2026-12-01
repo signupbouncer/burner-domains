@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261201T1127Z: 126668 domains.
+# Data version 20261201T1227Z: 126664 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -2848,7 +2848,6 @@
 2yigoqolrmfjoh.ml
 2yigoqolrmfjoh.tk
 2yldy.biz
-2young4u.ru
 2yvxt8.us
 2z6vrd.online
 2zozbzcohz3sde.cf
@@ -53028,7 +53027,6 @@ hookah-love.ru
 hookb.site
 hookerbooker.site
 hookmono.click
-hooli.me
 hoomdesign.xyz
 hoonle.com
 hooooooo.store
@@ -54696,7 +54694,6 @@ ibabni.tk
 ibadan.site
 ibande.xyz
 ibanque.net
-ibantool.com
 ibaoju.com
 ibaxdiqyauevzf9.cf
 ibaxdiqyauevzf9.ga
@@ -120819,7 +120816,6 @@ x3mailer.com
 x3sbp.anonbox.net
 x3us.us
 x3w875ioakdvmst.com
-x4u.me
 x4y.club
 x522lm.xyz
 x58ff.com
