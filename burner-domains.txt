@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261202T0647Z: 126656 domains.
+# Data version 20261202T0849Z: 126656 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -104691,6 +104691,7 @@ swimmingpoolbuildersleecounty.com
 swimmingshop.life
 swimskivvies.com
 swimweear.ru
+swinefu.com
 swineokay.com
 swingclubs.online
 swingdonor.com
@@ -126274,7 +126275,6 @@ zonedigital.club
 zonedigital.online
 zonedigital.site
 zonedigital.xyz
-zonemail.info
 zonemail.monster
 zonemerah.net
 zonepyramid.com
