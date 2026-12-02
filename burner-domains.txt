@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261201T1329Z: 126657 domains.
+# Data version 20261202T0041Z: 126657 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -21973,6 +21973,7 @@ bsuakrqwbd.gq
 bsuakrqwbd.ml
 bsuakrqwbd.tk
 bsubd.anonbox.net
+bsyfc.anonbox.net
 bsylyp.shop
 bsz.us
 bt-bitcoin.ru
@@ -42837,7 +42838,6 @@ flatothout.gq
 flatothout.ml
 flatratecallanswering.com
 flatriverwrestling.com
-flatteringsandita.biz
 flavejmi.cf
 flavejmi.gq
 flavejmi.tk
@@ -61781,6 +61781,7 @@ khoiho.com
 khoinghiephalong.com
 khoke.nl
 khongsocho.xyz
+khonick69.com
 khonicksieure.com
 khorinis.org
 khorshidi.xyz
@@ -62272,6 +62273,7 @@ kiworegony.com
 kix-tioman.ru
 kixnewyork.com
 kiyastand.site
+kiyo-beauty.com
 kiyonna.ru
 kiyua.com
 kiz10.games
@@ -97913,7 +97915,6 @@ serenadethailand.com
 serenamaintenance.com
 serendipityloves.website
 serendipitysugarscrub.com
-serendora.net
 serenith.cfd
 serenitynorth.org
 serenitysjournal.com
@@ -98328,7 +98329,6 @@ sgm.ovh
 sgmsoffice365.com
 sgp-cu.online
 sgphoki.com
-sgqki.anonbox.net
 sgrddentalalumni.org
 sgsf5y.us
 sgskaters.com
@@ -100623,6 +100623,7 @@ smtp.bola389.top
 smtp.bringnode.xyz
 smtp.brownell150.com
 smtp.burakarda.xyz
+smtp.bycy.xyz
 smtp.ccvisal.xyz
 smtp.chokodog.xyz
 smtp.codeangel.xyz
@@ -102924,7 +102925,6 @@ statrep.com
 stats-on-time.com
 statsbet.ru
 statsbot.xyz
-statsbyte.com
 statson-time.com
 statsondemand.com
 statsontime.com
@@ -112353,6 +112353,7 @@ tyopitchsy.cf
 tyopitchsy.gq
 tyopitchsy.ml
 tyopitchsy.tk
+typeance.com
 typecho.asia
 typechocheck.xyz
 typery.com
@@ -117638,7 +117639,6 @@ walvoper.tk
 wam-blog7.site
 wam-blog8.site
 wamdabiz.com
-wameta.cloud
 wameta.xyz
 wanadoux.fr
 wanai.biz.id
