@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261202T0041Z: 126657 domains.
+# Data version 20261202T0647Z: 126656 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -21231,6 +21231,7 @@ boutiquehotelhanoi.com
 boutiquesaintjames.com
 boutsary.site
 bovegas.casino
+bovinefu.com
 bovitin.cf
 bovitin.ga
 bovitin.gq
@@ -26493,7 +26494,6 @@ cityguide.store
 cityhotelbergenopzoom.com
 cityhubz.tokyo
 cityhumdaily.buzz
-citylightsart.com
 citylightsbham.org
 cityliwgvq.online
 citymax.vn
@@ -50795,7 +50795,6 @@ hate.cloud
 hatechoice.com
 hatemature.xyz
 hatespam.org
-hathitrannhien.edu.vn
 hatiyangpatah.online
 hatmail.ir
 hatonly.shop
