@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261202T0849Z: 126656 domains.
+# Data version 20261203T0107Z: 126673 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -17247,6 +17247,7 @@ beadgolfper.gq
 beadgolfper.ml
 beadgolfper.tk
 beadscarbons.top
+beadtumblerowskip.lol
 beaivi.institute
 bealeadershipcoach.com
 bealector.com
@@ -18710,7 +18711,6 @@ bfagv.anonbox.net
 bfax.email
 bfbr6.us
 bfc67.anonbox.net
-bfcie.anonbox.net
 bfdsfgrg8bnvce.monster
 bfdwam.us
 bfdyn.com
@@ -21274,6 +21274,7 @@ boxlet.store
 boxmach.com
 boxmail.lol
 boxmail1.com
+boxmail1.name
 boxmailbox.club
 boxmy-files.online
 boxnexa.com
@@ -21778,6 +21779,7 @@ bronxarea.com
 bronxdentistny.com
 bronyfarm.com
 bronzebunsbikinis.org
+bronzeskimstrike.lol
 bronzevalve.com
 brookehorton.buzz
 brookewilson.buzz
@@ -23946,6 +23948,7 @@ caoew75.xyz
 caof1d2.xyz
 caofd21.xyz
 caogf1c.xyz
+caokbose.com
 caolh36.xyz
 caoliu33.app
 caomedge.ga
@@ -25272,6 +25275,7 @@ chackaut.com
 chacuo.net
 chadu8.com
 chaeumacademy.com
+chaffjinkjunctionhens.lol
 chaffyboater.icu
 chagacup.ru
 chahcyrans.com
@@ -33687,6 +33691,7 @@ disfkeenews.ga
 disfkeenews.gq
 disfkeenews.ml
 disfrazables.net
+disha-cre.shop
 dishcatfish.com
 dishmiss.com
 dishow.net
@@ -34974,6 +34979,7 @@ downloadvideo.biz
 downloadvideoig.app
 downloadvideotiktok.net
 downlowd.com
+downminglecablecupboard.lol
 downpoza.cf
 downpoza.ga
 downpoza.gq
@@ -36980,7 +36986,6 @@ editariation.xyz
 editengine.org
 edithis.info
 editingmagzines.live
-editoraprilianti.biz
 editorialize498ay.online
 editorialluz.com
 editory.design
@@ -50680,6 +50685,7 @@ harveynaylor.buzz
 harysetiabudi.site
 has.ninja
 hasamaro.com
+hasan-ytwg.shop
 hasanatilan.xyz
 hasanmail.ml
 hasansahin.info
@@ -53879,6 +53885,8 @@ huihuitu.club
 huikao.online
 huiledargane.com
 huitrebjjh.space
+huixue6.vip
+huixue8.vip
 huizely.com
 huizk.com
 hujert.tk
@@ -58148,6 +58156,7 @@ jaat.live
 jabatankopi.com
 jabbyhotel.online
 jabeen-ksa.com
+jaber-yytwuq.shop
 jabiruowners.org
 jabkagames.ru
 jabmag.com
@@ -59211,7 +59220,6 @@ jitenei6.site
 jitimarkets.site
 jitsi.space
 jitterx.com
-jitteryfajarwati.co
 jitulive.xyz
 jituloh.com
 jiu8cp.com
@@ -60186,6 +60194,7 @@ junaudio.site
 juncoarte.com
 juneedward.coach
 junemovo.com
+junes.cfd
 jungemode.site
 jungkamushukum.com
 jungle-experience-kp.com
@@ -68119,6 +68128,7 @@ lxupukiw4dr277kay.ga
 lxupukiw4dr277kay.gq
 lxupukiw4dr277kay.ml
 lxupukiw4dr277kay.tk
+lxvg6.anonbox.net
 lxwwp.icu
 lxydawang.top
 ly631c.com
@@ -68988,7 +68998,6 @@ mailc.tk
 mailcat.biz
 mailcatch.com
 mailcatch.xyz
-mailcbds.site
 mailcc.cf
 mailcc.ga
 mailcc.gq
@@ -71115,7 +71124,6 @@ mdaix.us
 mdbr6a.host
 mdd100.com
 mddatabank.com
-mdeftgds.store
 mdfoj0.info
 mdfwg.site
 mdfwg.space
@@ -84432,6 +84440,7 @@ pecmail.tk
 pecom-check.ru
 pecom-pay.su
 pecosdesign.com
+pectindippinkfoothills.lol
 pedalcallingreuse.site
 pedalenergygym.online
 pedangcompany.com
@@ -85202,6 +85211,7 @@ pheolutdi.cf
 pheolutdi.ga
 pheolutdi.ml
 pheolutdi.tk
+pheonixshop.store
 phgfve.us
 phi-crea.com
 phickly.site
@@ -87211,7 +87221,6 @@ pp-a7.lol
 pp-ai.lol
 pp-gua.top
 pp-mc.lol
-pp-n1.lol
 pp-n6.top
 pp-no.lol
 pp-tw.cc
@@ -93208,6 +93217,7 @@ richpoker88.org
 richsmart.pw
 richtoon.lawyer
 richtoon.net
+richtoon.org
 richtoonlaw.com
 richwidgets.com
 ricirich22.com
@@ -93436,6 +93446,7 @@ rioveli.cf
 rioveli.ga
 rioveli.ml
 rioveli.tk
+ripelane.com
 ripevines.com
 ripioutlets.site
 ripiste.cf
@@ -97208,6 +97219,7 @@ se223.buzz
 se668.net
 se7encityjlt.com
 seaavey.site
+seabakery.icu
 seabedharvesting.com
 seabillionradio.com
 seabreezeswaves.com
@@ -101029,6 +101041,7 @@ sociocrisio.com
 sociotasking.online
 sociotasking.site
 socitude.xyz
+socketfeintbrassgallery.lol
 sockpockers.com
 sockshare.watch
 soco7.com
@@ -103654,6 +103667,7 @@ studiouberhaupt.com
 studioverity.com
 studiovolpi.info
 studioworkflow.com
+studperchpocketfill.lol
 studsuccess24.ru
 study-advantage.site
 study-intentions.site
@@ -105452,6 +105466,7 @@ talmo.online
 talnarow.cf
 talnarow.ga
 talnarow.tk
+talondartoutfitshelf.lol
 talterat.site
 taluabushop.com
 talwellden.ga
@@ -105637,6 +105652,7 @@ tapmups.space
 tapourpower.com
 tapparade.click
 tappkins.com
+tappr.lat
 tapreport.net
 tapreta.cf
 tapreta.ga
@@ -111221,6 +111237,7 @@ trustnetsecurity.net
 trustoria.net
 trustpiiot.site
 trustsieg.us
+trusttravellive.biz
 trusttravellive.travel
 trustur.ru
 trustware.coach
