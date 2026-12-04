@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261204T0947Z: 126713 domains.
+# Data version 20261204T1048Z: 126701 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -24311,7 +24311,6 @@ casadimilano.com
 casahogarpsm.com
 casampiters.com
 casanova-up.pro
-casanovalar.com
 casar.website
 casaresgolfandcountryclub.com
 casaromatakeaway.com
@@ -38086,7 +38085,6 @@ emailtrain.ga
 emailuae.com
 emailure.net
 emailvb.pro
-emailvenue.com
 emailviet.com
 emailviettel.my
 emailvn.ga
@@ -43473,7 +43471,6 @@ fonte.lat
 fontivity.org
 fontspring.net
 fontspring.org
-fontzillion.net
 foo.ng
 foobarbot.net
 food-discovery.net
@@ -77460,7 +77457,6 @@ netawiki.com
 netaxistech.com
 netbonking.com
 netbookera.com
-netchilee.cl
 netclick82.click
 netcnet.uk
 netcol.club
@@ -82623,7 +82619,6 @@ outfurra.ga
 outfurra.gq
 outfurra.ml
 outgie.com
-outhere.com
 outhouse.best
 outikoumail.com
 outime.ru
@@ -87128,7 +87123,6 @@ posthectomie.info
 postheo.de
 posthet.stream
 posthoxnxx.space
-postimel.com
 postkaso.tk
 postlame.cf
 postlame.ga
@@ -91596,7 +91590,6 @@ realizerecords.net
 realjoe1.ru
 really.istrash.com
 reallymymail.com
-reallyneatgames.com
 reallyshittycoffee.com
 realmail.co
 realman.mywire.org
@@ -92982,7 +92975,6 @@ rewardsradar.net
 rewas-app-lex.com
 reweo.site
 rewermail.com
-rewet.com
 rewind.lat
 rewinfetu.xyz
 rewood.us
@@ -99874,7 +99866,6 @@ skadel.xyz
 skafi.xyz
 skagen.xyz
 skaipopia.space
-skalcongress.com
 skalith.xyz
 skalive.com
 skambil.com
@@ -106606,7 +106597,6 @@ tempemail.de
 tempemail.net
 tempemail.nyc.mn
 tempemail.pro
-tempemailco.com
 tempemailgen.com
 tempemaill.com
 tempemailo.org
@@ -109712,7 +109702,6 @@ top-shop24info.ru
 top-shopz.online
 top-start.ru
 top-store11.ru
-top-telechargement-sites.com
 top-trends.su
 top-trends1.ru
 top-veneers.ru
@@ -111274,7 +111263,6 @@ trustnetsecurity.net
 trustoria.net
 trustpiiot.site
 trustsieg.us
-trusttravellive.biz
 trusttravellive.travel
 trustur.ru
 trustware.coach
