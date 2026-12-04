@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261204T0035Z: 126713 domains.
+# Data version 20261204T0947Z: 126713 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -729,7 +729,6 @@
 100008544398863.online
 1000acres.co.uk
 1000kostumov.ru
-1000kti.xyz
 1000maketov.ru
 1000rebates.stream
 1000rub.com
@@ -1980,7 +1979,6 @@
 206757.com
 206762.com
 206763.com
-206773.com
 206790.com
 206802.com
 206806.com
@@ -12643,6 +12641,7 @@ aomrock.com
 aonadi.icu
 aoneie.site
 aonezippers.com
+aonhom.org
 aorecd.online
 aorl.com
 aorry.live
@@ -45743,6 +45742,7 @@ gatosk.net
 gatou.store
 gaubonghn.com
 gaudianosporthorses.com
+gaumontleblanc.com
 gauzemolv.space
 gav0.com
 gavail.site
