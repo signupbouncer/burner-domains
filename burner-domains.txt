@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261204T1354Z: 126686 domains.
+# Data version 20261204T1455Z: 126684 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -120026,7 +120026,6 @@ worldrabiesday.net
 worldrabiesday.tel
 worldrevolution.info
 worldsbestever.company
-worldsbestoliveoil.org
 worldsbestoliveoils.com
 worldsoccerclips.com
 worldsonlineradios.com
@@ -123968,7 +123967,6 @@ ygpa.autos
 ygquc.us
 ygrxw.com
 ygryiprodagi.ru
-yguh.com
 ygva12.info
 ygvz2n.site
 yh00028.com
