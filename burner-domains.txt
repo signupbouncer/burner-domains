@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261204T1151Z: 126696 domains.
+# Data version 20261204T1253Z: 126690 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -44890,7 +44890,6 @@ futureallstars.net
 futurebuckets.com
 futurecritical.xyz
 futuredior.com
-futurefestival.ru
 futureforkid.org
 futuregold68.com
 futuregood.pw
@@ -77716,7 +77715,6 @@ newcentglos.cf
 newcentglos.ga
 newcentglos.ml
 newcentglos.tk
-newcitystudent.org
 newclarkcity.guide
 newcoloringpage.club
 newcolumbiainc.com
@@ -87836,7 +87834,6 @@ prim1v.us
 primabananen.net
 primails.me
 primalhigh.click
-primaryale.com
 primaryct.com
 primaryvideos.com
 primasecure.cd
@@ -109655,7 +109652,6 @@ toolreviews.tech
 tools-capcut.com
 toolsequipment.cyou
 toolsshop.futbol
-toolswelove.com
 tooltackle.ru
 toomail.biz
 toomtam.com
@@ -115556,7 +115552,6 @@ vibzi.net
 vic-allen.com
 vicaqq.com
 vicceo.com
-vicdanhukuku.com
 vicdanhukuku.xyz
 vicecityproperty.com
 vicfoban.cf
@@ -124291,7 +124286,6 @@ yomuragroup.com
 yomuraholdings.com
 yomuraix.net
 yomurarefugee.com
-yomurarefugees.com
 yomuratransit.com
 yomurawifi.com
 yonaki.xyz
