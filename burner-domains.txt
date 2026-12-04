@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261204T1253Z: 126690 domains.
+# Data version 20261204T1354Z: 126686 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -67144,7 +67144,6 @@ londh.site
 london-bitcoin.com
 london-home.net
 london-live.info
-london2.space
 londonbridgefestival.com
 londonderryretirement.com
 londondesign.ru
@@ -120523,7 +120522,6 @@ wwrmails.com
 wwstockist.com
 wwsww.info
 wwtykkm.bond
-wwva.net
 wwvec.uno
 wwvhaosou.com
 wwvk.ru
@@ -120593,7 +120591,6 @@ wwweaglerider.com
 wwweb.cf
 wwweb.ga
 wwwerincondren.com
-wwwerr.com
 wwwfiserv.com
 wwwh567.com
 wwwhaodiaochui.com
@@ -126566,7 +126563,6 @@ zurtel.tk
 zutomayo.best
 zuvio.com
 zuya.store
-zv-mail.ru
 zv-ml.ru
 zv-send.ru
 zv35.icu
