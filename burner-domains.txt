@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261204T1048Z: 126701 domains.
+# Data version 20261204T1151Z: 126696 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -27644,7 +27644,6 @@ coduq.site
 codur.site
 codv.site
 codw.site
-codx.site
 codyting.com
 codywon.top
 codyxue.com
@@ -33678,7 +33677,6 @@ discovermanuals.com
 discovermystrengthsnow.com
 discoverportugaltravel.site
 discoverproblems.com
-discoveryparksofamerica.net
 discovino.com
 discreet-retreats.com
 discreet-romance.com
@@ -66484,7 +66482,6 @@ livfdr.tech
 liviahotel.net
 livingbeyondbethesdaministries.org
 livinggivingmore.com
-livinginsurance.co.uk
 livinginsurance.eu
 livingketostyle.com
 livinglegendsmaintenance.com
@@ -89373,7 +89370,6 @@ qag.us
 qagk.hair
 qaioz.com
 qaiwm.us
-qakexpected.com
 qalbi.ru
 qalirar.site
 qampxu.us
@@ -110428,7 +110424,6 @@ tradeelb.us
 tradeivo.icu
 tradelix.club
 trader-en-ligne.net
-trader-expert.ru
 trader-test.site
 tradercomputersspot.club
 traderlineapp.com
