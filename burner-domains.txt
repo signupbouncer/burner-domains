@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261205T0914Z: 126680 domains.
+# Data version 20261205T1118Z: 126680 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -56247,7 +56247,6 @@ inflavma.gq
 inflavma.ml
 inflavma.tk
 inflechgyc.space
-inflight.media
 infloo.biz
 infloo.global
 infloo.info
@@ -83312,6 +83311,7 @@ palauaquarium.org
 palauisy.info
 palaulifes.info
 palaveer.com
+palaxio.com
 palaze.cc
 palazzostorico.net
 palbibooo.club
@@ -88790,6 +88790,7 @@ pubs.ga
 pubt.site
 pubv.site
 pubw.site
+pubwarez.com
 pubx.site
 puby.site
 puchhimaa.com
@@ -112099,7 +112100,6 @@ twojbiznesowydziennik.online
 twojepromocje.online
 twojglos.online
 twolyn.com
-twooceanstours.com
 twood.tk
 tworiversbaptist.org
 tworkarbou.cf
