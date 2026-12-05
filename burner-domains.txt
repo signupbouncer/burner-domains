@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261205T0105Z: 126680 domains.
+# Data version 20261205T0814Z: 126681 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -9806,6 +9806,7 @@ afrahost.net
 afraidmc.club
 africa-council.com
 africabet184.com
+africalibrary.org
 african-mango-opinie-cena.xyz
 african3000.com
 africanmails.com
@@ -43461,6 +43462,7 @@ fongozg.com
 foninanator.com
 fonmail.com.br
 fonnection.org
+fonska.com
 fonsori.org
 fonsview.ml
 fontaccusefish.website
@@ -69116,7 +69118,6 @@ mailg.ml
 mailgano.com
 mailgate.shop
 mailgator.org
-mailgen.biz
 mailgen.club
 mailgen.io
 mailgen.xyz
