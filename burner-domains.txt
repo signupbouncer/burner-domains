@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261205T1826Z: 126679 domains.
+# Data version 20261206T0134Z: 126676 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -8603,7 +8603,6 @@ abhatil.ga
 abhatil.gq
 abhishek.site
 abhretyfo.site
-abibal.site
 abidinot.org
 abidot.me
 abigail11halligan.ga
@@ -20628,7 +20627,6 @@ bogotasound.ml
 bogotasound.tk
 bogsmail.me
 bogsmoutlet.com
-boh3n.anonbox.net
 bohani.cf
 bohani.ga
 bohani.gq
@@ -20793,7 +20791,6 @@ bondagesimulator.com
 bondatea.com
 bondbahis28.com
 bondbahis30.com
-bondjol.com
 bondlayer.net
 bondlayer.org
 bondmeadow.bond
@@ -22235,6 +22232,7 @@ buffemail.com
 bufferliajy.email
 buffy.cd
 buffysmut.com
+bufph.anonbox.net
 bufyrjkdhu.xyz
 bug.cl
 bugdomain9.com
@@ -25405,6 +25403,7 @@ chaolang45.com
 chaolang49.com
 chaonamdinh.com
 chaonhe.club
+chaos.lat
 chaos.ml
 chaosawa.fun
 chaosawful.com
@@ -33201,7 +33200,6 @@ digisamservice.com
 digisimpli.com
 digismail.com
 digisnaxxx.com
-digistatpure.com
 digital-bank.com
 digital-bootcamp.com
 digital-designs.ru
@@ -46809,7 +46807,6 @@ gidra-onion.club
 gids.site
 gidstomm.website
 gidtraveler.ru
-gidzdorov.ru
 giedewly.cf
 giedewly.gq
 giedewly.ml
@@ -46831,6 +46828,7 @@ gift-link.com
 gift-listed.online
 gift-listed.space
 gift-of-love-solidarity.org
+gift4prayers.de
 giftasdjafwer.online
 giftbasketinformation.com
 giftcardsgen.me
@@ -48509,6 +48507,7 @@ gptmail.us.ci
 gptmail.webredirect.org
 gptpluz.shop
 gptpluz2.shop
+gptpluz3.shop
 gptpremapp.me
 gptworkone.dev
 gpui.ru
@@ -61168,7 +61167,6 @@ kaymima.gq
 kaymima.ml
 kaynlab.com
 kayserigirls.com
-kayserilimusti.network
 kayserisucuklari.xyz
 kayvsj.us
 kayyra.tk
@@ -92667,6 +92665,7 @@ rescoatran.gq
 rescoatran.ml
 rescoatran.tk
 rescue-cash.com
+rescueence.com
 rescuemountain.org
 rescueroof911.com
 rescuewildlife.com
@@ -99640,7 +99639,6 @@ sirkelvip.com
 siroja.top
 sirostand.site
 sirplusplus.com
-sirprase.com
 sirr.de
 sis-informatique.com
 sis52.xyz
@@ -101345,7 +101343,6 @@ song18.cam
 song18.vip
 song88.xyz
 songbomb.com
-songhana.shop
 songiang.xyz
 songjiancai.com
 songjianglushi.info
@@ -103130,7 +103127,6 @@ steviagroothandel.com
 steviestephens.com
 stevyal.tech
 stewartscyclecity.com
-stewartsimmonsvfd.org
 stewartspokane.com
 stewarttalentchicago.com
 stexsy.com
@@ -111548,6 +111544,7 @@ tubidy9.com
 tubruk.trade
 tubzoos.info
 tucash1.icu
+tucita.lat
 tuckschool.com
 tucogough.cf
 tucogough.ga
