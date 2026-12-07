@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261207T1003Z: 126675 domains.
+# Data version 20261207T1104Z: 126670 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3478,7 +3478,6 @@
 3dinews.com
 3dkai.com
 3dmail.top
-3dmasti.com
 3doggrafx.com
 3dollarcafe.net
 3dots.click
@@ -32378,7 +32377,6 @@ desi-tashan.su
 design-42.ru
 design-doma.site
 design-generator.ru
-design-seo.com
 design.tours
 designable.info
 designagency.ooo
@@ -33175,7 +33173,6 @@ digibeast.my
 digibeast.store
 digibet.biz
 digibet.net
-digibet.org
 digibetbox.com
 digibetwetten.com
 digibrothers.online
@@ -43446,7 +43443,6 @@ fomorno.gq
 fomorno.ml
 fomorno.tk
 fonatel.ru
-fonbet-app.ru
 fonbet-faq.ru
 fonbetik.ru
 fondationdusport.org
@@ -95695,7 +95691,6 @@ sadehyd.cf
 sadehyd.gq
 sadehyd.tk
 sadesoru.net
-sadf.net
 sadfg.indevs.in
 sadfopp.gq
 sadfs145dfds3er.tk
