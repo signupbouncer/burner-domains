@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261207T0056Z: 126675 domains.
+# Data version 20261207T0903Z: 126674 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -16956,7 +16956,6 @@ bbqstore.org
 bbreghodogx83cuh.ml
 bbrightclubd.site
 bbrightflowe.site
-bbroot.com
 bbrowsechato.site
 bbruastripe.com
 bbryk.live
@@ -21164,7 +21163,6 @@ bostonplanet.com
 bostonquote.com
 bostontshirtclub.com
 bostonwebmedia.com
-bot.cd
 bot.nu
 botaksport.biz
 botaksport.net
@@ -21839,6 +21837,7 @@ brownricecooker.com
 brownsl.xyz
 brownslu.xyz
 brownsvillequote.com
+brownwoodtexasattorney.com
 browriter.world
 browse-movies.xyz
 browserflare.com
@@ -43068,6 +43067,7 @@ florevia.cfd
 floricckgq.space
 floridaaug.com
 floridabankinglawblog.com
+floridabookshop.com
 floridacims.com
 floridacnn.com
 floridacruiseinjury.com
@@ -56608,7 +56608,6 @@ inrim.gq
 inrim.ml
 inrim.tk
 inriverretreats.com
-ins.ooo
 insajderi.info
 insaneservers.com
 insanlarunutur.com
