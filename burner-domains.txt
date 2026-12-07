@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261207T1104Z: 126670 domains.
+# Data version 20261207T1205Z: 126663 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -10752,7 +10752,6 @@ alb-gaming.com
 albadefilippis.com
 albanychristianspirit.com
 albarshamaintenance.com
-albasmahart.com
 albasport.com
 albaziinlebanon.com
 albazzini.com
@@ -30353,7 +30352,6 @@ cyberdigital.site
 cyberdive.net
 cyberelites.com
 cybergamerit.ga
-cybergfl.com
 cybergroup.shop
 cyberguilds.org
 cyberhardening.com
@@ -56296,7 +56294,6 @@ infodatas.online
 infodaunemas.online
 infoembaixada.com
 infoembassy.com
-infoentertogel.com
 infofinacancas.com
 infofudge.com
 infogenshin.online
@@ -59149,7 +59146,6 @@ jiljadid.info
 jillgormley.com
 jilliangiardullomemorialfund.com
 jillshaver.com
-jilossesq.com
 jilyva.info
 jimal.com
 jimandalisandra.com
@@ -61845,7 +61841,6 @@ kibriscontinentalbank.com
 kibriscontinentalbank.xyz
 kibrisevtemizliksirketleri.com
 kibrishabertv.xyz
-kibrisilan.org
 kibrisliavci.com
 kibrisligazete.xyz
 kibristasirketkur.com
@@ -74802,7 +74797,6 @@ msjyd.com
 msk-cool.ru
 mskey.co
 mskey.net
-mskglobaltraining.com
 msladyloki.live
 msmwxc.site
 msn-mail-free-1.dynv6.net
@@ -84952,7 +84946,6 @@ pesele.ga
 pesele.gq
 pesele.ml
 pesiar4d.com
-pesiartoto.com
 peskdr.com
 pesna.com
 pesnibeez.ru
