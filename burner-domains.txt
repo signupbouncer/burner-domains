@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261207T1205Z: 126663 domains.
+# Data version 20261207T1306Z: 126657 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -69754,7 +69754,6 @@ man752.com
 man909.com
 man919.com
 mana-jp.com
-manab.site
 manabisagan.com
 manac.site
 manad.site
@@ -69913,7 +69912,6 @@ manor-motel.net
 manp.site
 manq.site
 manq.space
-manqoba.com
 manr.site
 mansion4d.net
 mansion4d.org
@@ -83671,7 +83669,6 @@ parimatchstart7.com
 parimatchstart8.com
 parimatchstart9.com
 parimatchstavka10.com
-parimatchstavki9.com
 parimatchtoday.com
 parimatchtop10.com
 parimatchtop7.com
@@ -87699,7 +87696,6 @@ pressciynn.site
 presslemon.ru
 presslov.icu
 presssei.xyz
-presster.com
 pressurecleaningperth.com
 pressurecookermadness.com
 pressuredell.com
@@ -114309,7 +114305,6 @@ uyx3rqgaghtlqe.ml
 uyx3rqgaghtlqe.tk
 uz6tgwk.com
 uz8.net
-uzbekbazaar.com
 uzbet.com
 uzgrthjrfr4hdyy.gq
 uziblt.us
@@ -126560,7 +126555,6 @@ zvkkihlo.shop
 zvnhkcpnq.shop
 zvookkolonka.ru
 zvtv.xyz
-zvukofon.ru
 zvuktver.ru
 zvvzuv.com
 zvwjfk.us
