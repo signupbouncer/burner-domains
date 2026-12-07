@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261206T1751Z: 126678 domains.
+# Data version 20261207T0056Z: 126675 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -15750,6 +15750,7 @@ b7ba4ef3a8f6.ga
 b7bpa.anonbox.net
 b7fk3.anonbox.net
 b7fqg.anonbox.net
+b7g6z.anonbox.net
 b7nsd.anonbox.net
 b7s.ru
 b7s42.anonbox.net
@@ -21645,7 +21646,6 @@ bridgetowneeast.com
 bridyk.monster
 briee.anonbox.net
 briefalpha.org
-brieffirst.com
 briefkasten2go.de
 brigachbreg.com
 brigadeofhonor.org
@@ -43756,7 +43756,6 @@ forumbens.xyz
 forumbisnis.org
 forumdoconsumo.org
 forumfi.xyz
-forumfreeai.com
 forumies.com
 forumk.net
 forumrou.com
@@ -49760,7 +49759,6 @@ h09yb.space
 h0nwrgppwk8ryyt.xyz
 h0t46e9.best
 h0tmaii.com
-h0tmal.com
 h1769.com
 h1775.com
 h1hecsjvlh1m0ajq7qm.cf
@@ -49935,6 +49933,7 @@ haberarena.com
 habere-maximus.info
 haberfa.com
 haberoku24.com
+habibhadiganteng-gmail.com
 habitnestguide.com
 habitosderico.com
 habitualferocity.com
@@ -53518,6 +53517,7 @@ howlpaw.top
 howm.site
 hown.site
 howoldis1.club
+howovur.com
 howp.site
 howq.site
 howquery.com
@@ -60210,6 +60210,7 @@ juncoarte.com
 juneedward.coach
 junemovo.com
 junes.cfd
+junes.fyi
 jungemode.site
 jungkamushukum.com
 jungle-experience-kp.com
@@ -60699,6 +60700,7 @@ kajaib.social
 kajaib.studio
 kajakaib.me
 kajgnpuan.shop
+kajiferrypremium.com
 kajsdtjksr14826.ga
 kajsdtjksr14826.ml
 kajsdtjksr14826.tk
@@ -72693,7 +72695,6 @@ mimispantry.org
 mimitale.online
 mimiuuu.com
 mimko.com
-mimlb.anonbox.net
 mimmospizzacubellescubelles.com
 mimo.agency
 mimo.click
@@ -75175,7 +75176,6 @@ multisourceproductsandservicesportals.com
 multispecialtyaestheticacademy.org
 multitip.email
 multitul-lath.ru
-multiwiseai.com
 multy-2019.ru
 mumajun.com
 mumba.website
@@ -76171,7 +76171,6 @@ mytanks.ru
 mytaxes.com
 mytdss.ru
 mytech-surprise.com
-mytemails.com
 mytemp-mail.com
 mytemp.email
 mytempdomain.tk
@@ -78148,7 +78147,6 @@ nguyentuanvu.asia
 nguyentuki.com
 nguyenusedcars.com
 nguyenvuquocanh.com
-nguyenxuandathd1994.win
 ngwsw.info
 nh3.ro
 nha.best
@@ -79695,6 +79693,7 @@ nursinkfky.space
 nurslist.com
 nursultancity.info
 nurturemeal.site
+nurturenatureshop.com
 nurturingrecipes.com
 nurularifin.art
 nurumassager.com
@@ -81241,6 +81240,7 @@ omnisent.cfd
 omnius-solutions.com
 omnivative.com
 omnivex.cfd
+omniwork.site
 omnyo.com
 omonomon.shop
 omoomn.host
@@ -87636,7 +87636,6 @@ premiumproductdiet.com
 premiumservisak.tk
 premiumsigma.shop
 premiumsmartphonebonus.bid
-premiumvns.com
 premiumvulkan.ru
 premiumwebanalytics.news
 premku.my.id
@@ -111129,7 +111128,6 @@ trucweedra.tk
 trud.media
 trudoc.net
 trudovpravo.xyz
-true-lovehub.lat
 true-portall1.club
 true-secure00.ru
 trueallergytesting.com
@@ -124362,7 +124360,6 @@ youbetcash.club
 youbid.auction
 youbid.network
 youbid.team
-youcap.site
 youcaresimple.com
 youcefchipshop.com
 youchat.ooo
