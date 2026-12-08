@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261208T1026Z: 126936 domains.
+# Data version 20261208T2140Z: 126939 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -31224,6 +31224,7 @@ dataaas.com
 dataarca.com
 dataazurro.com
 datab.info
+databasel.xyz
 databnk.com
 databootcamp.org
 datacenteritalia.cloud
@@ -54345,6 +54346,7 @@ hxhbnqhlwtbr.ga
 hxhbnqhlwtbr.ml
 hxhbnqhlwtbr.tk
 hximouthlq.com
+hxnz.xyz
 hxopi.ru
 hxopi.store
 hxqmail.com
@@ -60761,6 +60763,7 @@ kadokawa.tk
 kadokawa.top
 kadrajmagazin.xyz
 kadsh.com
+kadw.xyz
 kaefv.us
 kaengu.ru
 kaewvscnb.shop
@@ -70281,7 +70284,6 @@ marcachis.info
 marcela26.com
 marcela99.com
 marcellomarchese.com
-marceneiro.website
 marchguidesassociation.org
 marchguidesassociation.org.uk
 marchiapohan.art
@@ -113712,6 +113714,7 @@ unlofty.best
 unmadeinchina.net
 unmail.ru
 unmetered.se
+unmetv.com
 unmoeglich.love
 unnarf.icu
 unnitv.com
