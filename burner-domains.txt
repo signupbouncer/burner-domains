@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261207T1507Z: 126655 domains.
+# Data version 20261208T0016Z: 126645 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -12463,7 +12463,6 @@ antalex7.ru
 antalyaescortlar.site
 antalyamasajsalonutr.xyz
 antalyamatbaacilari.xyz
-antamdesign.site
 antamo.com
 antandiante.design
 antares-logistic.ru
@@ -17831,7 +17830,6 @@ bertiaxza.site
 bertisa-store.club
 berwie.com
 besasang.com
-besenica.com
 besguses.pro
 beshc.us
 beshox.fun
@@ -25182,7 +25180,6 @@ ceweknakal.ga
 ceweknakal.ml
 cewekonline.buzz
 cewektoge.xyz
-cexch.com
 cexkg50j6e.cf
 cexkg50j6e.ga
 cexkg50j6e.gq
@@ -56143,7 +56140,6 @@ indoliqueur.com
 indomacau88.com
 indomaed.pw
 indomina.cf
-indomitableadinegara.io
 indomovie21.me
 indonesiaberseri.com
 indongphuc.org
@@ -58219,7 +58215,6 @@ jad32.gq
 jade-as9.com
 jade.me
 jadecourtmeal.com
-jadecouture.shop
 jadenursery.top
 jades-garden.com
 jadikedi.club
@@ -87213,7 +87208,6 @@ poznakomstvy.ru
 pozunusec.com
 pp-a1.lol
 pp-a7.lol
-pp-ai.lol
 pp-gua.top
 pp-mc.lol
 pp-n6.top
@@ -88606,7 +88600,6 @@ psykosis.com
 psyonix.net
 pszxxh.us
 pt-bt.com
-pt-cc.lol
 pt-cto.net
 pt-cto.org
 pt062.site
@@ -93026,7 +93019,6 @@ rgb9000.net
 rgbeastcomputers.site
 rgbwinkel.shop
 rgcincy.com
-rgcpb.anonbox.net
 rgcufu.icu
 rgdoubtdhq.com
 rggmtoxv.tech
@@ -116466,7 +116458,6 @@ vmpsd.com
 vmrdn.anonbox.net
 vmv-msk.ru
 vmvmv.shop
-vmvzzmv.shop
 vmwgfaop.shop
 vmwin9.com
 vmy49.space
@@ -124459,7 +124450,6 @@ youreyestexas.com
 yourfast-prizehere9.life
 yourfirststeps.blog
 yourfreeflix.me
-yourfreegalleries.net
 yourfreemail.tk
 yourgrand-bonus-zone1.life
 yourhatchpedia.com
