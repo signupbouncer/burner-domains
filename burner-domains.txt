@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261208T0623Z: 126649 domains.
+# Data version 20261208T0724Z: 126648 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -2319,7 +2319,6 @@
 24hrcallmd.info
 24hrphoneadoc.info
 24hrphoneamd.info
-24hrsshipping.com
 24hschool.xyz
 24kcbd-plus.com
 24kcbd.net
