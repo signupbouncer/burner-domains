@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261208T0926Z: 126936 domains.
+# Data version 20261208T1026Z: 126936 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -60421,6 +60421,7 @@ justmysocks5.net
 justmysocks6.net
 justmysocks7.net
 justnapa.com
+justnowmail.com
 justoldschool.com
 juston-latinbeat.com
 justonetworks.site
@@ -79236,7 +79237,6 @@ northbrookcpa.net
 northcarolinaultimate.com
 northchicagoapartments.com
 northcmu.com
-northcoastbconline.com
 northdallas-plasticsurgeons.com
 northeastern-electric.com
 northentr.buzz
@@ -79964,6 +79964,7 @@ nwyorkpass.com
 nwytg.com
 nwytg.net
 nwz6q5.us
+nx-mail.com
 nx1.de
 nx1.us
 nx365.net
@@ -96643,7 +96644,6 @@ sapsan-go.com
 sapsan-russian.com
 sapsut.biz.id
 saptrangsuc.com
-sapu.me
 sapunda.com
 saqixe.info
 saqlamheyat.space
