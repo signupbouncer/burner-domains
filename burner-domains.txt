@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261208T0016Z: 126645 domains.
+# Data version 20261208T0623Z: 126649 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3291,6 +3291,7 @@
 3657she.com
 365890.com
 365boxmail.com
+365boxmail.fyi
 365boxmail.name
 365generators.com
 365mailvn.com
@@ -3632,6 +3633,7 @@
 3qpplo4avtreo4k.gq
 3qpplo4avtreo4k.ml
 3qpplo4avtreo4k.tk
+3qquk.anonbox.net
 3qxfar.us
 3qzcpn.us
 3r5onu.site
@@ -7199,6 +7201,7 @@
 8angue9wtjv4dwa9.com
 8avz.net
 8b05kwh1y2l90cw.xyz
+8ballengine.com
 8ballroulette.com
 8betslife.com
 8byjrn.info
@@ -42657,7 +42660,6 @@ fito.de
 fitofive.ru
 fitscapital.top
 fitshopp.space
-fitshot.xyz
 fitsport.shop
 fitwell.org
 fivanstore.shop
@@ -90631,6 +90633,7 @@ racsubsphar.gq
 racsubsphar.ml
 racsubsphar.tk
 racuacte.com
+racycli.com
 radade.com
 radardetectorshuck.site
 radarssalts.top
@@ -100417,6 +100420,7 @@ smarti2b2.org
 smartify.homes
 smartinbox.online
 smartinstaprint.online
+smartintelid.com
 smartintentions.site
 smartlinkeroffer.xyz
 smartlivingmadesimple.com
