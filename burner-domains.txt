@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261208T2140Z: 126939 domains.
+# Data version 20261209T0045Z: 126940 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -12055,6 +12055,7 @@ andia.services
 andinamotors.co
 andirinotel.xyz
 andlume.com
+andly.bond
 andmeatballs.com
 andoni-luis-aduriz.art
 andoniluisaduriz.art
@@ -12220,7 +12221,6 @@ anh123.ga
 anhala.com
 anhalim.me
 anhaysuka.com
-anheakao.xyz
 anhiqojkaq1.abrdns.com
 anhkhung.tk
 anhmaybietchoi.com
@@ -15982,7 +15982,6 @@ badboytractorpartsonline.com
 baddiefunz.com
 badebal.com
 badelync.com
-badfist.com
 badger.tel
 badgerbrushes.biz
 badgerbrushes.net
@@ -18769,6 +18768,7 @@ bg56n.anonbox.net
 bg5ld.anonbox.net
 bg613.top
 bg6i6.anonbox.net
+bg7ib.anonbox.net
 bgbed.anonbox.net
 bgboad.ga
 bgboad.ml
@@ -18932,7 +18932,6 @@ bia29939022.xyz
 bia29953894.xyz
 bia2baazi.com
 biai5.anonbox.net
-bialode.com
 bian.capital
 bianat.net
 bianco.cf
@@ -22117,7 +22116,6 @@ btrabbits.net
 btracker.date
 btrkwbtfclb89bd.xyz
 btrmp6.com
-btrvo.anonbox.net
 btry56.us
 bts-888.com
 bts-monitoring.com
@@ -28892,6 +28890,7 @@ costablubodrumotel.com
 costaricabestrips.com
 costco.tel
 costcompared.com
+costcrown.com
 costhewca.cf
 costhewca.gq
 costhewca.tk
@@ -31266,7 +31265,6 @@ datdiamh.shop
 datdonshopee.site
 dategalaxy.lat
 dateharbor.lat
-datehype.com
 dateligenu-confirmed.com
 dateligenu-meet-backup.com
 dateligenu-meet.com
@@ -34382,7 +34380,6 @@ docsc.site
 docsd.site
 docse.site
 docsf.site
-docsfy.com
 docsg.site
 docsh.site
 docsi.site
@@ -39226,6 +39223,7 @@ ertanrecep.ga
 ertanrecep123.tk
 erth.nl
 erti.de
+ertinc.com
 erttobacco.online
 erttobacco.xyz
 ertytyf.ml
@@ -41924,6 +41922,7 @@ fftjxfxn.shop
 fftube.com
 ffuqzt.com
 ffwebookun.com
+ffwy.xyz
 ffxw4i.site
 ffyf.fashion
 fg2cj7.us
@@ -43410,6 +43409,7 @@ fnuxu6.us
 fnwv73le26z90cz.xyz
 fnx65ktx4b98it7.xyz
 fnxm.xyz
+fnyt.xyz
 fo-sale.online
 fo588.com
 fo788.com
@@ -45501,6 +45501,7 @@ gamegowin.net
 gamegregious.com
 gamekingparlour.com
 gameloli.com
+gamelug.com
 gamemacao.site
 gamemanoidstore.com
 gameme.men
@@ -50157,6 +50158,7 @@ hainopalm.tk
 haiok.cf
 haioulaowu.com
 hair-band.com
+hair-deals.com
 hair-shoponline.info
 hair286.ga
 hairbeautysave.com
@@ -53866,7 +53868,6 @@ httplove.live
 https.www.shopify.com.sitemap.fpfc.tk
 httpsgreenwichmeantime.in
 httpsouq-dot.com
-httpsu.com
 httpswigsgoldtouchstore.net
 httpswwwjasongaophotography.com
 httpta.com
@@ -53970,6 +53971,7 @@ huerto.online
 huetreasure.com
 hugah.dev
 hugbenefits.ga
+hugeance.com
 hugemotorbikes.com
 hugesale.in
 huggsfeld.store
@@ -54417,6 +54419,7 @@ hydsw.info
 hyecourtdot.cf
 hyecourtdot.ga
 hyfw.club
+hyfw.xyz
 hygenicbrushes.org
 hygenicbrushes.us
 hygge.camp
@@ -55232,7 +55235,6 @@ idustres.online
 idustres.site
 idvisitor.online
 idvpn.me
-idwager.com
 idx4.com
 idxfinity.com
 idxue.com
@@ -58111,7 +58113,6 @@ iyapk.poker
 iyeni.com
 iyerb.com
 iyettslod.com
-iyfr.es
 iyikidevarim.com
 iying65.com
 iying67.com
@@ -60238,7 +60239,6 @@ jujuspot.com
 jujutata.com
 julaha.xyz
 julc4a.us
-juliachic.shop
 juliafinnegan.com
 julian.buzz
 juliaotilia.cloud
@@ -62750,6 +62750,7 @@ knw4maauci3njqa.cf
 knw4maauci3njqa.gq
 knw4maauci3njqa.ml
 knw4maauci3njqa.tk
+knyda.com
 knymue.xyz
 ko-pk.xyz
 koahtabronkoskopiktedavi.com
@@ -63047,6 +63048,7 @@ korvanta.cfd
 kosack.se
 kosam.tech
 kosamail.lol
+kosave.com
 kosgcg0y5cd9.cf
 kosgcg0y5cd9.ga
 kosgcg0y5cd9.gq
@@ -63322,6 +63324,7 @@ krtjrzdt1cg2br.ga
 krtjrzdt1cg2br.gq
 krtjrzdt1cg2br.ml
 krtjrzdt1cg2br.tk
+kruat.com
 kruay.com
 krugerreserve.com
 krunkosaurus.com
@@ -73254,6 +73257,7 @@ mitraprem.com
 mitraprem.online
 mitraprem.site
 mitretek.info
+mitsibishi.com
 mitssupppsych.cf
 mitssupppsych.ga
 mitssupppsych.gq
@@ -76374,7 +76378,6 @@ myzx.com
 myzx9.com
 myzygadoc.online
 myzygadoc.tech
-mzastore.com
 mzdhfv.info
 mzfactoryy.com
 mzfranchising.com
@@ -112325,7 +112328,6 @@ tworkarbou.cf
 tworkarbou.ga
 tworkarbou.ml
 twosale.ru
-twosouls.lat
 twoweirdtricks.com
 twpride.com
 twpsw.info
@@ -123124,7 +123126,6 @@ xumberleop.ru
 xumku.ru
 xun1314.com
 xunapcompany.us
-xuncoco.es
 xundayule.com
 xunfood.com
 xunika.uk
