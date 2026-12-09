@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261209T0350Z: 126939 domains.
+# Data version 20261209T0553Z: 126938 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -96405,7 +96405,6 @@ samprem.store
 samprem.world
 sampsave.tech
 samrise.name
-sams-dels.ru
 sams-gearfit2.site
 samsclass.info
 samslugas.cf
