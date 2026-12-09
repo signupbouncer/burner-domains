@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261209T0858Z: 126936 domains.
+# Data version 20261209T1203Z: 126937 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -93384,7 +93384,6 @@ richpoker88.org
 richslope.cyou
 richsmart.pw
 richtoon.lawyer
-richtoon.net
 richtoon.org
 richtoonlaw.com
 richwidgets.com
@@ -104372,6 +104371,7 @@ sup998.com
 supa4.com
 supaplex.site
 supappl.me
+supascan.com
 supb.site
 supc.site
 supd.site
@@ -125132,6 +125132,7 @@ yuese106.com
 yuese110.com
 yuese122.com
 yufu999.com
+yug-realty.ru
 yugasandrika.com
 yuge5189.xyz
 yugfbjghbvh8v67.ml
