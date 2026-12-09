@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261209T1203Z: 126937 domains.
+# Data version 20261209T1812Z: 126940 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -31954,6 +31954,7 @@ degydi.info
 dehalfpricelistings.com
 dehaopay.com
 dehoutfrezer.com
+dehustlr.com
 deiforce.com
 deifreegup.cf
 deifreegup.ga
@@ -40633,7 +40634,6 @@ fabook.com
 fabricmarsh.cfd
 fabricrebublic.store
 fabricsonmillst.com
-fabrum.ru
 fabstract.org
 fabtours.live
 fabtours.online
@@ -45045,6 +45045,7 @@ fw5pd.anonbox.net
 fw6m0bd.com
 fw90a4awyh.com
 fw9tkv.us
+fwca.xyz
 fwd2m.eszett.es
 fweurccje.shop
 fwgybr.us
@@ -54197,6 +54198,7 @@ husseinight.com
 hustlefitnessireland.com
 hustler.africa
 hustletussle.com
+hustlravenue.com
 hustq7tbd6v2xov.cf
 hustq7tbd6v2xov.ga
 hustq7tbd6v2xov.gq
@@ -62124,6 +62126,7 @@ kindpostcot.gq
 kindpostcot.ml
 kindpostcot.tk
 kindredpicnic.cyou
+kindtechgroup.net
 kindvenge.cf
 kindvenge.ga
 kindvenge.gq
