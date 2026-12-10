@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261210T0935Z: 126992 domains.
+# Data version 20261210T1035Z: 126989 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -2501,7 +2501,6 @@
 28c66.com
 28c777.com
 28c888.com
-28it.ru
 28musicbaran.us
 28onnae92bleuiennc1.cf
 28onnae92bleuiennc1.ga
@@ -28973,7 +28972,6 @@ couponcode.agency
 couponoff.com
 couponrook.me
 couponsdisco.com
-couponsmountain.com
 couponx.ru
 couponxzibit.com
 couponyes.ru
@@ -29585,7 +29583,6 @@ crowdmobile.org
 crowdpiggybank.com
 crowdpiggybank.org
 crowdpl.xyz
-crowdplea.xyz
 crowdpress.it
 crowdstoo.site
 crowdwi.xyz
