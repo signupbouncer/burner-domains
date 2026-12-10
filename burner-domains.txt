@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261210T1338Z: 126959 domains.
+# Data version 20261210T1438Z: 126957 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -53142,7 +53142,6 @@ hooooooo.store
 hooork.com
 hoopaholicscamps.com
 hoopaholicsclothing.com
-hoopwell.com
 hoosiereliteheat.com
 hoosuu.com
 hooters.org
@@ -93742,7 +93741,6 @@ rivervalleyrep.com
 riverview-takeaway.com
 riverviewanimal.net
 rivierawellnessretreat.org
-riwayeh.com
 riwutz-gmail.com
 rixcloud00010.xyz
 rixcloud00040.xyz
