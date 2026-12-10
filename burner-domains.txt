@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261210T0426Z: 126938 domains.
+# Data version 20261210T0935Z: 126992 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -6712,6 +6712,7 @@
 8355099.com
 8355399.com
 8355566.net
+8355699.com
 8355799.com
 8356099.com
 8356299.com
@@ -10159,6 +10160,7 @@ aicai8.biz
 aicai88.biz
 aicai88.org
 aicanada.xyz
+aicash.one
 aicasino.xyz
 aichao5.com
 aichou.org
@@ -14306,6 +14308,7 @@ atnight.me
 atomauto.vn
 atombomb.online
 atomq.org
+atomread.com
 atomtoys.ru
 atopticus.biz
 atourfinest.com
@@ -17018,6 +17021,7 @@ bccstudent.me
 bccto.cc
 bccto.me
 bcdick.best
+bcdmail.date
 bcdtrack.rocks
 bcedetyam.ru
 bcedetyam1.ru
@@ -18369,7 +18373,6 @@ betmarlo10.com
 betmars.net
 betmaru.com
 betmasterss2.ru
-betmax88.net
 betmelli20.com
 betmelli365.com
 betmili.ga
@@ -21703,6 +21706,8 @@ brilliantignite.com
 brilliantinventory.com
 brilliantledger.com
 brilliantnews.live
+brilliantstarsschool.com
+brilliantstarsschool.net
 brillionhistoricalsociety.com
 brillmed.com
 brilov.com
@@ -27656,6 +27661,7 @@ codua.site
 codub.site
 coduc.site
 codud.site
+codue.site
 coduf.site
 codug.site
 coduh.site
@@ -27779,6 +27785,7 @@ cokils.com
 cokling.com
 coksikildim.ml
 coksikildim.tk
+cokstore.id
 cokxj.us
 cola.cool
 colabcolibri.site
@@ -28701,6 +28708,7 @@ copticnn.net
 copyandart.de
 copycookbook.com
 copyhome.win
+copyrightdesk.com
 copytosh.com
 coracleansehelp.com
 coral-tour.space
@@ -31241,6 +31249,7 @@ datahoarderschool.club
 datakop.com
 dataleak01.site
 datalysator.com
+datamind.icu
 dataminors.com
 datamodelingwiki.com
 datamzone.com
@@ -37664,6 +37673,7 @@ elementalstorm.com
 elementalwellnesscare.com
 elementify.com
 elementosdejuicio.com
+elementsofartny.com
 elementsofjoy.org
 elenagolunova.site
 elenamiller-shop.ru
@@ -42365,6 +42375,7 @@ fimoulchoi.ga
 fimoulchoi.gq
 fimoulchoi.ml
 fimoulchoi.tk
+fin-ans.ru
 finacenter.com
 finalcredit.biz
 finaldes.com
@@ -46579,6 +46590,7 @@ gettygrowth.com
 gettysburgfoundation.info
 gettysburgleadership.org
 gettyscienceengineering.com
+getupagain.org
 getvid.me
 getvmail.net
 getvpn.net
@@ -46918,6 +46930,7 @@ gigaclick.tech
 gigacylydm.space
 gigaload.site
 gigantmass.ru
+gigapesen.ru
 giggit.com
 giggledoodle.net
 gigglefern.lol
@@ -48130,6 +48143,7 @@ goodfreshbook.site
 goodfreshfiles.site
 goodfreshtext.site
 goodfreshtexts.site
+goodhealthwater.com
 goodini1.site
 goodini3.site
 goodjzy.art
@@ -48159,6 +48173,7 @@ goods4home.ru
 goodseller.co
 goodsforyours.com
 goodsforyours.site
+goodshepherdclinic.com
 goodshepheredchurchseeta.com
 goodshowsco.com
 goodsmart.pw
@@ -50603,6 +50618,7 @@ happy-kz.club
 happy-new-year.top
 happy-relat.ru
 happy-times-sallynoggin.com
+happy-training.ru
 happy2023year.com
 happy4child.info
 happy9toy.com
@@ -50765,6 +50781,7 @@ hartlengles.ga
 hartlengles.ml
 hartlengles.tk
 hartmann-powermix.ru
+hartogbaer.com
 hartstonge-bar-restaurant.com
 hartyfarm.com
 harukana.press
@@ -53102,6 +53119,7 @@ hongshuhan.com
 hongthumobil.com
 hongyun-yule.com
 honid.live
+honk.network
 honl2isilcdyckg8.cf
 honl2isilcdyckg8.ga
 honl2isilcdyckg8.gq
@@ -53402,6 +53420,7 @@ hotmailpro.info
 hotmailproduct.com
 hotmailtrusted.com
 hotmailvip.tokyo
+hotmaisl.com
 hotmanpariz.com
 hotmao.live
 hotmcail.com
@@ -53427,6 +53446,7 @@ hotrokh.com
 hotrometa.com
 hotsell.icu
 hotselling.online
+hotshoptoday.com
 hotshotstockalerts.com
 hotshotvr.com
 hotsitews.icu
@@ -57811,6 +57831,7 @@ itgire.gq
 itgire.ml
 itgire.tk
 itgmusic.net
+itgracevvx.com
 itgunity.com
 ithacavineyard.com
 ithallamineparke.xyz
@@ -61279,6 +61300,7 @@ kayvsj.us
 kayyra.tk
 kazaf.ru
 kazan-elki.ru
+kazan-hotel.com
 kazansana47.com
 kazansana57.com
 kazava.tech
@@ -63583,6 +63605,7 @@ kunwojituan.com
 kuonicreative.com
 kuontil.buzz
 kupa.website
+kupeyka.com
 kupiarmaturu.ru
 kupidonapp.lat
 kupiprodaiauto.ru
@@ -64963,6 +64986,7 @@ lecz6s2swj1kio.ga
 lecz6s2swj1kio.gq
 lecz6s2swj1kio.ml
 lecz6s2swj1kio.tk
+led-bulb.org
 led-gadgets.com
 led-spb.ru
 led-trainers.com
@@ -65639,6 +65663,7 @@ liatranat.ml
 liatranat.tk
 liawaode.art
 liaz.fun
+libbywrites.com
 libeling328ei.online
 libenoun.cf
 libenoun.ga
@@ -66719,6 +66744,7 @@ llil.icu
 llkp.xyz
 llllll.com
 llllll.tech
+lllooch.ru
 llmuxetaw.gq
 llogin.ru
 llotfourco.ga
@@ -67804,6 +67830,7 @@ lrland.net
 lroid.com
 lroiub.online
 lroiub.ru
+lron0re.com
 lrsxk.live
 lrtax.online
 lrtndrdqk.shop
@@ -67947,6 +67974,7 @@ lucifunzgl.host
 lucigenic.com
 luck-bet.online
 luck-outside.tech
+luck-win.com
 luck8.com
 luckalott.com
 luckeyinvest.com
@@ -68163,6 +68191,7 @@ luxentra.cfd
 luxetrader.net
 luxiu2.com
 luxline.com
+luxmet.ru
 luxovira.cfd
 luxsev.com
 luxudata.com
@@ -68917,6 +68946,7 @@ mail.backflip.cf
 mail.bentrask.com
 mail.bestoption25.club
 mail.by
+mail.com.vc
 mail.dk16.xyz
 mail.duyismp.tk
 mail.endvad.tk
@@ -71244,6 +71274,7 @@ mcthomaslaw.com
 mctware.com
 mcudj.us
 mcunnm.ccwu.cc
+mcvip.es
 mcvzd.anonbox.net
 mcwanerd.com
 mcya.info
@@ -73844,6 +73875,7 @@ mockmyid.com
 mockup.express
 mockups.express
 mocpenthouse.ru
+mocw.ru
 modabet13.com
 modabet34.com
 modabet35.com
@@ -75716,6 +75748,7 @@ myanmar77.com
 myanmar88889.com
 myanmarems.info
 myanmartourismguide.com
+myannuityadvisors.com
 myanny.ru
 myanytimedr.com
 myapexevent.net
@@ -79887,6 +79920,7 @@ nuznqqjzt.tk
 nuzuoutlet.site
 nuzwz.com
 nv6ei2v.kozow.com
+nvana.xyz
 nvapplelab.com
 nvb467sgs.cf
 nvb467sgs.ga
@@ -82023,6 +82057,7 @@ opmania4.net
 opmania5.net
 opmania6.net
 opmbgdaes.com
+opmmail.com
 opmmedia.ga
 opmtr.online
 opmtr.xyz
@@ -82157,6 +82192,7 @@ optmails.xyz
 optobiotics.com
 optom-sumki.ru
 optometrist-jacksonville-fl.com
+optonlime.net
 optonlinr.net
 optoseo.com
 optph.ru
@@ -84772,6 +84808,7 @@ pennyagi.site
 pennyas.press
 pennyauctionwizards.com
 pennybag.com
+pennybank.org
 pennycl.xyz
 pennydram.icu
 pennyfre.xyz
@@ -85014,6 +85051,7 @@ perross.ml
 perrotravel.com
 perry-ellis.ru
 perryandterryautobodyandpaint.com
+perrybear.com
 perryboy.com
 perryms.com
 perryms.org
@@ -87440,6 +87478,7 @@ ppmoazqnoip2s.ml
 ppnncc.com
 ppodkeye.site
 ppodkeyr.site
+ppoet.com
 ppoker99.com
 ppoo.ccwu.cc
 ppp062.com
@@ -88629,6 +88668,7 @@ providier.com
 providkwtv.space
 provinceandstatepermitting.com
 provlst.com
+provmail.net
 provodow-net.ru
 provokedc47.tk
 provsoftprov.cf
@@ -92026,6 +92066,7 @@ redleuplas.gq
 redleuplas.tk
 redline-shimonoseki.com
 redmail.agency
+redmail.tech
 redmob.site
 redmp4.site
 rednissan.com.mx
@@ -92091,6 +92132,7 @@ redxxx.fun
 redyspot.com
 redyspots.com
 redza.online
+reebnz.com
 reecegiles.space
 reedy.rocks
 reedy.space
@@ -95789,6 +95831,7 @@ saagartakeaway.com
 saaheel.biz
 saalaram.com
 saalusna.site
+saas-sd.com
 saas.ong
 saasbackups.com
 saascity.asia
@@ -99600,6 +99643,7 @@ silviadistefano.it
 silybor.com
 sim-simka.ru
 sim-sppg.com
+sim25.com
 sim7k.fun
 simaenaga.com
 siman.lat
@@ -100002,6 +100046,7 @@ sjasd.net
 sjck.icu
 sjconsulting.name
 sjdh.xyz
+sjhsbridge.org
 sjl0ec.us
 sjmcfaculty.org
 sjnq9o.us
@@ -100899,6 +100944,7 @@ smtp.onedayyylove.xyz
 smtp.orthopathy.info
 smtp.paceforwarders.com
 smtp.parkers4events.com
+smtp.polyfox.xyz
 smtp.productsproz.com
 smtp.ptgurindam.com
 smtp.quebecstart.com
@@ -104289,6 +104335,7 @@ sundatips.com
 sundaylaura.com
 sundaymariska.com
 sundaymovo.com
+sundriesday.com
 sundtnutrition.info
 sundtnutrition.org
 sunflower-hotel.com
@@ -104827,6 +104874,7 @@ sw-mg.com
 sw2244.com
 sw8.dev
 sw8y2c.stream
+swagflavor.com
 swagpapa.com
 swakdesigns.info
 swalkinshaw.com
@@ -108077,6 +108125,7 @@ theorganiqera.biz
 theorientaltakeaway.com
 theoriginsprogram.com
 theoriginsprogram.net
+theorlandoblog.com
 theortolanoteam.com
 theoryphotoart.com
 theosullivanclan.info
@@ -110476,6 +110525,7 @@ tpfqxbot4qrtiv9h.gq
 tpfqxbot4qrtiv9h.ml
 tpfqxbot4qrtiv9h.tk
 tpfxnr.com
+tpg24.com
 tph.red
 tphqmdtqustuzptqu.ru
 tpib5y.us
@@ -111470,6 +111520,7 @@ trustnetsecurity.net
 trustoria.net
 trustpiiot.site
 trustsieg.us
+trusttravellive.net
 trusttravellive.travel
 trustur.ru
 trustware.coach
@@ -119400,6 +119451,7 @@ wikipedia-llc.ga
 wikipedia-llc.gq
 wikipedia-llc.ml
 wikipedia-llc.tk
+wikipedia.org.mx
 wikiplanet.space
 wikirefs.com
 wikiserie.online
@@ -121098,6 +121150,7 @@ x5wcbd.us
 x5wila.us
 x6z72z.com
 x77.club
+x777.icu
 x777x.host
 x78qp.com
 x7971.com
@@ -121469,6 +121522,7 @@ xgl4nb.com
 xglmedia.com
 xglorymu.online
 xgmail.bond
+xgmailoo.com
 xgng.skin
 xgoiuu.xyz
 xgqwpv.us
