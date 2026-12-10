@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261210T1035Z: 126989 domains.
+# Data version 20261210T1136Z: 126979 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3608,7 +3608,6 @@
 3nyyn.anonbox.net
 3obxa.anonbox.net
 3ohwhrgn.website
-3on.tech
 3ot4c.anonbox.net
 3p11.club
 3p30.club
@@ -19447,7 +19446,6 @@ birngames.site
 biro.gq
 biro.ml
 biro.tk
-biroistvan.eu
 birsanduskabin.com
 birsanmimarlik.com
 birtbannister.com
@@ -20661,7 +20659,6 @@ bohoupa.ml
 bohoupa.tk
 bohrer-shop.ru
 bohuilc.com
-boian.ru
 boigroup.ga
 boijitogel.net
 boikasedon.ga
@@ -37239,7 +37236,6 @@ effrvjpn.shop
 efhmerides.com
 efiterra.ru
 efitgro.shop
-eflstudyabroad.com
 efmitoc.cf
 efmitoc.ga
 efmitoc.ml
@@ -42758,7 +42754,6 @@ fiverme.ml
 fiverrfan.com
 fiverrfan.net
 fivestar-bootcamp.com
-fivestarclt.com
 fivmsinglebplayer.ml
 fivmsinglebplayer.tk
 fivoca.com
@@ -43373,7 +43368,6 @@ fmail.online
 fmail.ooo
 fmail.party
 fmailx.tk
-fman.site
 fmft.email
 fmicloud.tk
 fmiv2r.com
@@ -60812,7 +60806,6 @@ kaishinkaidojoseattle.com
 kaitook24.com
 kaiwh.us
 kaizenga.com
-kaizengames.com
 kaj3goluy2q.cf
 kaj3goluy2q.ga
 kaj3goluy2q.gq
@@ -85136,7 +85129,6 @@ pesele.cf
 pesele.ga
 pesele.gq
 pesele.ml
-pesiar4d.com
 peskdr.com
 pesna.com
 pesnibeez.ru
@@ -100181,7 +100173,6 @@ skincareit.com
 skindu.xyz
 skingkong.com
 skinnyhandw.com
-skinnyskinnysoaps.com
 skinoodle.xyz
 skinrustz.fun
 skinsboom.xyz
@@ -106906,7 +106897,6 @@ tempmail101.com
 tempmail2.com
 tempmail247.top
 tempmail5.com
-tempmailapp.com
 tempmailco.com
 tempmaildemo.com
 tempmailer.com
