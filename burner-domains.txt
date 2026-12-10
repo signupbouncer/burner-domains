@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261210T1237Z: 126968 domains.
+# Data version 20261210T1338Z: 126959 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -20112,7 +20112,6 @@ blogondemand.com
 blogos.net
 blogosfer.com
 blogoworke.ru
-blogpartner.com
 blogpartnership.com
 blogpay.com
 blogperks.com
@@ -29698,7 +29697,6 @@ cryptomelli.net
 cryptomoments24.com
 cryptone.market
 cryptone.tel
-cryptonet.top
 cryptonews24h.xyz
 cryptontrade.ga
 cryptopatron.org
@@ -62348,7 +62346,6 @@ kiss1688.com
 kiss918bet.info
 kiss918vip.com
 kissgy.com
-kisshq.com
 kissicicle.club
 kissmum.store
 kissmyapps.store
@@ -90922,7 +90919,6 @@ rahabionic.com
 rahasia.bagidata.id
 rahasia.makira.id
 rahavpn.men
-rahimis.com
 rai88.net
 raiasu.cf
 raiasu.ga
@@ -105668,7 +105664,6 @@ talamovieww.xyz
 talaskayadibi.xyz
 talduken.com
 taledhosting.online
-taleem.life
 talemarketing.com
 talenastemerick.com
 talent-ohio.com
@@ -105948,7 +105943,6 @@ targetqq.live
 targo.lat
 tarifmanya.com
 tariksaldo.net
-tariqa-burhaniya.com
 tarisjohn.cf
 tarisjohn.ga
 tarisjohn.gq
@@ -106801,7 +106795,6 @@ tempatmainpoker.online
 tempatmainpoker.xyz
 tempblockchain.com
 tempcloud.in
-tempcloud.info
 tempdukviet.click
 tempdukviet.site
 tempe-mail.com
@@ -113463,7 +113456,6 @@ umrent.com
 umrn.ga
 umrn.gq
 umrn.ml
-umrohdulu.com
 umss.de
 umtmusic.com
 umtutuka.com
@@ -116648,7 +116640,6 @@ vkrr.store
 vksaver-pc.ru
 vksmartparadise.com
 vkstiker.fun
-vkusnosam.ru
 vkusnyj-recept-foto.ru
 vkusup.ru
 vkvhod.ru
