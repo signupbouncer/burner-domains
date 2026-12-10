@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261210T1136Z: 126979 domains.
+# Data version 20261210T1237Z: 126968 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -9917,7 +9917,6 @@ agen-casino.net
 agen-domino.top
 agen-poker.top
 agen45.biz
-agen45.com
 agen45.org
 agenciaemdigital.com
 agenciasviajesrepublicadominicana.com
@@ -16986,7 +16985,6 @@ bbse195.com
 bbse198.com
 bbse199.com
 bbsmoodle.com
-bbswordiwc.com
 bbtotobet.online
 bbubblecubed.site
 bbuzzwares.site
@@ -17942,7 +17940,6 @@ bestchoiceroofingnewportnews.com
 bestchoiceusedcar.com
 bestcloudhostingforasp.com
 bestcoasthomes.app
-bestcodingbooks.com
 bestcoins.xyz
 bestcommercialmortgagerates.com
 bestcontractorumbrella.com
@@ -19089,7 +19086,6 @@ bigcrazystore.com
 bigdansells.com
 bigdat.fun
 bigdat.site
-bigddrywall.com
 bigdeal.media
 bigdealinc.co
 bigdeficit.com
@@ -20117,13 +20113,11 @@ blogos.net
 blogosfer.com
 blogoworke.ru
 blogpartner.com
-blogpartners.com
 blogpartnership.com
 blogpay.com
 blogperks.com
 blogpersonals.com
 blogpetition.com
-blogpinmag.xyz
 blogplanet.com
 blogplus.com
 blogpoints.com
@@ -34625,7 +34619,6 @@ domainsayaoke.art
 domajabro.ga
 domamulet.ru
 domapress.ru
-domast.ru
 domavnegoroda.ru
 dombio.ru
 dombrugova.ru
@@ -45490,6 +45483,7 @@ gamecofffer.ml
 gamecredits.shop
 gamecrook.net
 gamecrook.org
+gamedeal.ru
 gamedevshop.ru
 gamedistri.com
 gamedistribution.app
@@ -48829,7 +48823,6 @@ gravedag.tk
 gravexia.cfd
 gravit-e.dev
 gravitcraft.ru
-gravitio.info
 gravitio.net
 gravitio.us
 gravityengine.cc
@@ -57489,6 +57482,7 @@ irr.kr
 irreproductive.best
 irssi.tv
 irtoto.net
+irtrade.org
 irtranslate.net
 irum6v.info
 irussoturisto.ru
@@ -65839,7 +65833,6 @@ lifestyle24x7.com
 lifestyleretail.website
 lifestylerunsbig.com
 lifestyletraders.live
-lifestyleunrated.com
 lifesupportband.com
 lifetalkrc.com
 lifetalkrc.org
@@ -70572,11 +70565,9 @@ martinatesela.art
 martincondosvegas.com
 martinezfamilia.com
 martinmarch.shop
-martinocreative.com
 martinopodcasts.com
 martinoscabinteely.com
 martinospodcast.com
-martlet.site
 martynakubiak.com
 martysparadox.net
 martystahl.com
@@ -78043,7 +78034,6 @@ newstudio48.xyz
 newsunrisedublin7.com
 newtivilebonza.com
 newtmail.com
-newtogel.com
 newtogel.xyz
 newtonius.net
 newtopian.org
@@ -79851,7 +79841,6 @@ nurturemeal.site
 nurturenatureshop.com
 nurturingrecipes.com
 nurularifin.art
-nurumassager.com
 nuruvi.com
 nusabet.info
 nusamart.site
@@ -87185,7 +87174,6 @@ portaleanimali.com
 portaleanimali.net
 portalgateway.org
 portalninjas.com
-portalprimavera.xyz
 portalt5.com
 portaltrendsarena.com
 portalweb.icu
@@ -89737,6 +89725,7 @@ qgheoyttp.ga
 qgrscz.ru
 qhb092.com
 qhdpyzm.com
+qhesnwv.com
 qhfc48-mail.xyz
 qhgs.com
 qhhqtaqi.shop
