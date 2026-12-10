@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261209T1812Z: 126940 domains.
+# Data version 20261210T0020Z: 126935 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -21355,7 +21355,6 @@ bper.tk
 bpesb.anonbox.net
 bpfgaypi.shop
 bpghmag.com
-bph4i.anonbox.net
 bpham.info
 bphwk.anonbox.net
 bpihh.anonbox.net
@@ -62012,7 +62011,6 @@ kiepy.fun
 kierafranklin.buzz
 kieranasaro.com
 kieranharte.dev
-kierastyle.shop
 kierko.com
 kiev-lottery.net
 kiev-lottery.org
@@ -71528,7 +71526,6 @@ meet45us.com
 meet908now.com
 meetandf.com
 meetandseed.com
-meetaura.lat
 meetfellini.com
 meethornygirls.top
 meetingpoint-point.com
@@ -102014,7 +102011,6 @@ sparkgrowthteam.com
 sparklepuzzles.app
 sparkles.rocks
 sparkletoc.com
-sparkmate.lat
 sparkmobile.xyz
 sparkofone.com
 sparkpensions.com
@@ -116721,7 +116717,6 @@ vmpanel.shop
 vmpsd.com
 vmrdn.anonbox.net
 vmv-msk.ru
-vmvmv.shop
 vmwgfaop.shop
 vmwin9.com
 vmy49.space
