@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261211T0049Z: 126961 domains.
+# Data version 20261211T0150Z: 126960 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -103773,7 +103773,6 @@ strivenational.org
 strixed.website
 strkt.website
 strmail.site
-stroemka.ru
 stroi-pro.store
 stroiitelstvo.ru
 stroimfasad.ru
