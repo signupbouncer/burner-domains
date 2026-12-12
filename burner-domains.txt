@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261212T0018Z: 127205 domains.
+# Data version 20261212T0934Z: 127220 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -11815,6 +11815,7 @@ amkursk.ru
 aml5egjiu8af.xyz
 amlodipin.website
 amlopedia.com
+ammafortech.site
 amman.site
 ammnbabdbeguw.online
 ammolite.biz
@@ -46154,6 +46155,7 @@ geleti.cf
 geleti.gq
 geleti.ml
 geleti.tk
+gelezki.ru
 gelitik.in
 gelnhausen.net
 gelomart.site
@@ -51754,6 +51756,7 @@ henriettanychildcare.com
 henrikoffice.us
 henry-mail.ml
 henrydady1122.cc
+henrykreel.space
 henrylin.xyz
 henrymfpfx.website
 henryripplingergallery.com
@@ -56573,6 +56576,7 @@ ingfo.online
 inggo.org
 ingles90dias.space
 ingleswinner.net
+inglosh.com
 ingltech.com
 ingradmap.ru
 ingredients.email
@@ -60759,6 +60763,7 @@ k60.info
 k6556.com
 k6g4mvd5.xyz
 k6l0gy.us
+k6lr7.anonbox.net
 k78qp.com
 k7bet.org
 k7bets.com
@@ -67965,6 +67970,7 @@ lsmcae.com
 lsmpic.com
 lsnttttw.com
 lsone.site
+lsos.xyz
 lspforev.ru
 lsrtsgjsygjs34.gq
 lssu.com
@@ -71019,6 +71025,7 @@ matureprofiles.com
 maturevirgin.club
 mauiland.net
 maumeehomesforsale.net
+mauo.xyz
 mauricegleiser.com
 mauriciobento.top
 mauritzujn.space
@@ -71151,6 +71158,7 @@ mayaaaa.gq
 mayaaaa.ml
 mayaaaa.tk
 mayacaroline.art
+mayak-travel.ru
 mayamode.shop
 mayantrainmap.com
 mayatv.org
@@ -77364,6 +77372,7 @@ ndvigenie-ru.site
 ndxgokuye98hh.ga
 ndxmails.com
 ndy6f.anonbox.net
+ndyj.xyz
 ndzalo.africa
 ne-rp.online
 ne4382.com
@@ -79766,6 +79775,7 @@ ntb9oco3otj3lzskfbm.gq
 ntb9oco3otj3lzskfbm.ml
 ntb9oco3otj3lzskfbm.tk
 ntdx.pw
+ntdx.xyz
 ntdxx.com
 ntdy.icu
 ntdz.club
@@ -85442,6 +85452,7 @@ pgu.us
 pgwb1u.us
 pgxh.skin
 pgxrx.com
+pgyu.xyz
 ph-shop.pro
 ph0jt.us
 ph6xhw.us
@@ -87114,6 +87125,7 @@ polycast-suzhou.com
 polycoco.com
 polyfaust.com
 polyfaust.net
+polyfox.xyz
 polymnestore.co
 polymorph.icu
 polynoxe.ru
@@ -87687,6 +87699,7 @@ pradipmodi.website
 prado-mail.ru
 praemj.us
 praetorianguardcanecorso.com
+prafessur.com
 pragati.org
 pragbet7.com
 pragmatic.rocks
@@ -90491,6 +90504,7 @@ quetronis.tk
 queuegr.icu
 queuem.com
 queueplan.xyz
+quichebedext.freetcp.com
 quick-mail.cc
 quick-mail.club
 quick-mail.info
@@ -95642,6 +95656,7 @@ rycz2fd2iictop.ga
 rycz2fd2iictop.gq
 rycz2fd2iictop.ml
 rycz2fd2iictop.tk
+rydh.xyz
 rydjfs.site
 rye6mi.us
 ryen15ypoxe.ga
@@ -111709,7 +111724,6 @@ trustnetsecurity.net
 trustoria.net
 trustpiiot.site
 trustsieg.us
-trusttravellive.net
 trusttravellive.travel
 trustur.ru
 trustware.coach
@@ -114557,6 +114571,7 @@ ustabilbettingsnap.xyz
 ustabilbettsnapp.xyz
 ustabilitybettingsnapp.xyz
 ustayapisoke.xyz
+usteel.lat
 ustins.ru
 ustolur131.com
 ustorp.com
