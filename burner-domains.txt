@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261212T0934Z: 127220 domains.
+# Data version 20261212T1136Z: 127221 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -33755,6 +33755,7 @@ discovermanuals.com
 discovermystrengthsnow.com
 discoverportugaltravel.site
 discoverproblems.com
+discoveryparksofamerica.net
 discovino.com
 discreet-retreats.com
 discreet-romance.com
@@ -60291,7 +60292,6 @@ juarabola.site
 juarakiukiu.com
 jubaer1.licensezone.top
 jubilate.site
-jucky.net
 judabla.cf
 judabla.ga
 judabla.gq
@@ -76593,6 +76593,7 @@ n2snow.com
 n3dzpn.host
 n3n1cq.com
 n43bwg.us
+n4445.com
 n4fd.com
 n4hvqy.us
 n4paml3ifvoi.cf
@@ -102923,7 +102924,6 @@ ssabmocon.ga
 ssabmocon.gq
 ssabmocon.ml
 ssabmocon.tk
-ssahgfemrl.com
 ssakda2.net
 ssande.site
 ssangyong.cf
@@ -111724,6 +111724,7 @@ trustnetsecurity.net
 trustoria.net
 trustpiiot.site
 trustsieg.us
+trusttravellive.biz
 trusttravellive.travel
 trustur.ru
 trustware.coach
