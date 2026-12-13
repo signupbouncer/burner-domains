@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261213T1102Z: 127220 domains.
+# Data version 20261213T1203Z: 127216 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -6877,7 +6877,6 @@
 858585o.com
 858585p.com
 858585r.com
-858585t.com
 858585v.com
 858585w.com
 858585x.com
@@ -50948,7 +50947,6 @@ hashtocash.net
 hashwiki.com
 hasold.store
 hassle-me.com
-hasslemail.top
 hasslex.com
 hassyaku.tk
 hastana.com
@@ -58880,7 +58878,6 @@ jde53sfxxbbd.ga
 jde53sfxxbbd.gq
 jde53sfxxbbd.ml
 jde53sfxxbbd.tk
-jdecorz.com
 jdefiningqt.com
 jdfqxtap.shop
 jdgang.com
@@ -73387,6 +73384,7 @@ mitiz.site
 mitmona.com
 mitnian.xyz
 mitobet.com
+mitom.online
 miton.lat
 mitori.org
 mitrabisa.com
@@ -80625,7 +80623,6 @@ octalmoltenquasi.site
 octanepistol.com
 octareputation.com
 octetresearch.info
-octobermovo.com
 octolive.xyz
 octomba.info
 octopoos.news
@@ -92265,7 +92262,6 @@ redvid.space
 redvid.tk
 redvideo.ga
 redvideo.site
-redviet.com
 redvwap.fun
 redwoodrehab.org
 redwoodscientific.co
