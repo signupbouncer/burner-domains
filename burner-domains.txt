@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261212T1136Z: 127221 domains.
+# Data version 20261213T0053Z: 127219 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3596,6 +3596,7 @@
 3milyoner365.com
 3movierulzz.club
 3mwdev.com
+3mx.biz
 3ndbw8.host
 3nn0y.site
 3ntiqo.info
@@ -11833,7 +11834,6 @@ amoran.icu
 amorazone.lat
 amoremfoto.com.br
 amoria.lat
-amorlink.lat
 amornino.com
 amourafrique-mali.org
 amourafrique.org
@@ -15753,6 +15753,7 @@ b6xufbtfpqco.ga
 b6xufbtfpqco.gq
 b6xufbtfpqco.ml
 b6xufbtfpqco.tk
+b6yql.anonbox.net
 b6yule.biz
 b6zel.anonbox.net
 b6zui.anonbox.net
@@ -37852,7 +37853,6 @@ elmenormi.tk
 elmexicanodebcn.com
 elmhurstdentalcare.com
 elmontaitocaceres.com
-elmos.es
 elmoust.ru
 elmundillodental.com
 elobits.com
@@ -39950,7 +39950,6 @@ evil.download
 evilcomputer.com
 evilcore.tk
 evilempire.website
-evilgodshop.com
 evilgodshop.uk
 evilgodshop1.uk
 evilgodshop2.uk
@@ -61476,7 +61475,6 @@ kdmail.xyz
 kdpgzzh.com
 kdpsl.org
 kdpxae.com
-kds55.anonbox.net
 kdswdg.host
 kdtuo.live
 kdublinstj.com
@@ -82546,6 +82544,7 @@ orresponsibleserving.com
 orrgzn.tokyo
 ors.ong
 orsbap.com
+orsg.xyz
 ortadogupanelim.xyz
 ortaklartl.com
 orteganow.com
@@ -107302,7 +107301,6 @@ terluboul.tk
 termakan.com
 termallo.site
 termezy.com
-termgame.net
 terminate.tech
 termitecontrolchandler.com
 termuxtech.tk
@@ -112443,7 +112441,6 @@ tvoyryukzak.ru
 tvoyshoping.ru
 tvparatv.site
 tvprivado.net
-tvsch.site
 tvshare.space
 tvst.de
 tvtaxcos.info
@@ -125249,6 +125246,7 @@ ysavvides.com
 ysbjwg.info
 ysc.co.in
 yscape.net
+ysdsmail.com
 ysfuddr.top
 ysgdjd.fun
 ysgjzhjeos6f.best
