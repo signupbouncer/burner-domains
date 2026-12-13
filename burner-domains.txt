@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261213T1607Z: 127195 domains.
+# Data version 20261213T1910Z: 127195 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -14939,7 +14939,6 @@ avtoservis-suzuki.ru
 avtoservis-v-podolske.ru
 avtoservisrus.ru
 avtoshkolaexpert.ru
-avtoshtorka.ru
 avtospasatel39.ru
 avtosputnik.ru
 avtostiker.ru
@@ -16650,6 +16649,7 @@ bards.net
 bardsdadgas.space
 barebackedtsc.website
 bareburgers.com
+bareck.net
 bareed.ws
 barefootcook.com
 baregyal.com
