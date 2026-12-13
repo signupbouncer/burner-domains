@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261213T1405Z: 127203 domains.
+# Data version 20261213T1506Z: 127196 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -59466,7 +59466,6 @@ jj8848.com
 jj9827.com
 jjabberifye.site
 jjabbervine.site
-jjchoosetp.com
 jjdong15.com
 jjdong16.com
 jjdong17.com
@@ -83957,7 +83956,6 @@ parimatch-stavki8.com
 parimatch-stavki9.com
 parimatch-top10.com
 parimatch-top7.com
-parimatch-top8.com
 parimatch-top9.com
 parimatchchance10.com
 parimatchchance7.com
@@ -87406,7 +87404,6 @@ postacin.com
 postbox.cyou
 postbx.ru
 postbx.store
-postcard.delivery
 postcards4change.net
 postdated.email
 poste-it.xyz
@@ -88182,7 +88179,6 @@ primevaluenutrition.com
 primevaluevitamins.com
 primevista.it.com
 primewire-movies.biz
-primex.club
 primotor.com
 primres.ru
 primtech.cn
@@ -95427,7 +95423,6 @@ runningreal.com
 runningreel.com
 runninnqey.space
 runnox.com
-runonwords.com
 runpebble.me
 runqx.com
 runsarahrun.com
@@ -115442,7 +115437,6 @@ vegemite.xyz
 veggdekorasjon.site
 veggiephiles.com
 veglobal.net
-vegly.app
 vegly.club
 vegly.life
 vegly.network
@@ -123642,7 +123636,6 @@ xxxs.buzz
 xxxs.site
 xxxs.website
 xxxshort.com
-xxxsn.site
 xxxstars.site
 xxxsweet.site
 xxxsx.site
