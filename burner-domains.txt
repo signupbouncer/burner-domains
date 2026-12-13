@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261213T1304Z: 127207 domains.
+# Data version 20261213T1405Z: 127203 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -64268,7 +64268,6 @@ lakesidde.com
 lakesofthenorthwinterfest.com
 laketerrace.sbs
 lakevilleapartments.com
-lakewater.org
 lakeworthfarming.co.uk
 lakexbetpinup.ru
 lakibaba.com
@@ -67393,7 +67392,6 @@ long-blog.space
 long-blog24.host
 long-differ.xyz
 long-sin-takeaway.com
-longaitylo.com
 longandshorthairstyles.com
 longanltd.info
 longanltd.net
@@ -81877,7 +81875,6 @@ onpilj.art
 onpointjobs.org
 onpotencialex.ru
 onqin.com
-onqus.com
 onr.cloud
 onsailbooking.net
 onsailbooking.org
@@ -123642,7 +123639,6 @@ xxxred.fun
 xxxred.site
 xxxred.xyz
 xxxs.buzz
-xxxs.online
 xxxs.site
 xxxs.website
 xxxshort.com
