@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261213T0053Z: 127219 domains.
+# Data version 20261213T0900Z: 127221 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3484,6 +3484,7 @@
 3dpen-msk01.ru
 3dporte.site
 3dprinter-vl.ru
+3dsculpter.com
 3dsimulator.ru
 3dstartups.net
 3dtovari.ru
@@ -57097,7 +57098,6 @@ intervuse.me
 interwin.mobi
 interwin1.net
 interwin99.info
-interwin99.org
 intexcamp.ru
 intheatrepops.xyz
 inthenhuahanoi.com
@@ -101818,6 +101818,7 @@ sony4d.best
 sony4d.xyz
 sonybet.live
 sonyclub.online
+sonytoto.org
 soodbet.site
 soodbt.club
 soodmail.com
@@ -107723,6 +107724,7 @@ thangberus.net
 thangcambietnoi.com
 thanhbaohan.com
 thanhhoagroup.com
+thanhhoaonline.com
 thanhnhontienbao.com
 thanhscam100k.com
 thankams.com
