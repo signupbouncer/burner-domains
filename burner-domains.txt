@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261213T1203Z: 127216 domains.
+# Data version 20261213T1304Z: 127207 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -31411,7 +31411,6 @@ davuboutique.site
 davutkavranoglu.com
 dawaa.xyz
 dawang777.org
-dawcraft.com
 dawetgress72njx.cf
 dawin.com
 dawn-smit.com
@@ -31824,7 +31823,6 @@ debutalk.com
 debute.cyou
 debutqx.com
 deby.site
-decabg.eu
 decantr.com
 decao88.org
 decasino.ru
@@ -34848,7 +34846,6 @@ doom-metal.cd
 doom898.xyz
 doomein.com
 doomsdayapocalypse.com
-doomsdayprep.org
 doonung2u.com
 doonungonlinefree.com
 doorbloq.biz
@@ -37067,7 +37064,6 @@ edgenet.dev
 edgenet.monster
 edgenet.today
 edgepodlab.com
-edgeseeker.com
 edgeserviceworkers.net
 edgetoedge.tech
 edgetopgrid.com
@@ -61044,7 +61040,6 @@ kangenlifetime.com
 kangenshui.com
 kangentruewealth.com
 kangenwaterpilipinas.com
-kangirl.com
 kangkunk44lur.cf
 kangmipon.cf
 kangmipon.ga
@@ -77950,7 +77945,6 @@ newairconpro.xyz
 newairmail.com
 newajitglobal.com
 newakie.space
-newappsusa.com
 newarktribune.com
 newatarivcs.com
 newattacks.com
@@ -103376,7 +103370,6 @@ statsontime.com
 stattech.info
 statuaxkwo.space
 status.vote
-statusa.shop
 statusinforming.xyz
 statuspage.ga
 statusqm.biz
@@ -109160,7 +109153,6 @@ timeleone.info
 timelytrims.com
 timenetwork.online
 timepad.com
-timepod.net
 timesharerentalorlando.com
 timesms.com
 timesua.com
@@ -111089,7 +111081,6 @@ trashmail.lol
 trashmail.me
 trashmail.net
 trashmail.org
-trashmail.pw
 trashmail.se
 trashmail.tk
 trashmail.top
