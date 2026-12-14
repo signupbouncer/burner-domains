@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261213T1910Z: 127195 domains.
+# Data version 20261214T0016Z: 127185 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -15697,7 +15697,6 @@ b4xfzg.us
 b4ygw.anonbox.net
 b514qgly.buzz
 b51wc.space
-b534b.anonbox.net
 b536jxzf.buzz
 b540zoes.buzz
 b543hdgl.buzz
@@ -24939,7 +24938,6 @@ ceftvhxs7nln9.ga
 ceftvhxs7nln9.gq
 ceftvhxs7nln9.ml
 ceftvhxs7nln9.tk
-cegil.site
 cegisau.space
 cegll.site
 cehage.ga
@@ -26738,7 +26736,6 @@ clapryocon.gq
 clapryocon.ml
 clapsoyasecrets.com
 claracosmo.com
-claratrend.shop
 clare-smyth.art
 claresguide.com
 claresmyth.art
@@ -38176,7 +38173,6 @@ emailvb.pro
 emailviet.com
 emailviettel.my
 emailvn.ga
-emailvnpt.online
 emailwarden.com
 emailwww.pro
 emailx.at.hm
@@ -44329,7 +44325,6 @@ freeneurons.com
 freeoptics-els.site
 freeoptics.site
 freeourstreets.com
-freepalestine.id
 freeparur.cf
 freeparur.ga
 freeparur.gq
@@ -46868,7 +46863,6 @@ gi-mel.web.id
 gi816.space
 gi9z54.us
 giabbse.com
-giachic.shop
 giacht.com
 giacmosuaviet.info
 giadoni.com
@@ -79584,7 +79578,6 @@ now-fleet.com
 now.im
 now.mefound.com
 nowaittrend.com
-nowbuyway.com
 nowdigit.com
 nowdrafo.site
 nowemail.ga
@@ -89382,7 +89375,6 @@ puyenkgel50ccb.ml
 puzzlebirch.me
 puzzledotter.lol
 puzzlefolk.biz
-puzzlepro.es
 puzzspychmusc.cf
 puzzspychmusc.ga
 puzzspychmusc.tk
@@ -114498,7 +114490,6 @@ usfai.xyz
 usfeu-nich.ru
 usgifter.com
 usgov.org
-usgpeople.es
 usgtl.org
 ushijima1129.cf
 ushijima1129.ga
@@ -118720,7 +118711,6 @@ webex.expert
 webfilm.online
 webfin.top
 webfreemanual.asia
-webfu.nl
 webgameawards.com
 webgamesclub.com
 webgenic.online
