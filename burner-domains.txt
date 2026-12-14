@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261214T1232Z: 127190 domains.
+# Data version 20261214T1333Z: 127190 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -89042,6 +89042,7 @@ pubiu.site
 pubiv.site
 pubiw.site
 pubix.site
+pubiy.site
 pubiz.site
 pubj.site
 pubjye.us
@@ -124239,7 +124240,6 @@ ydkscoyun.shop
 ydns.eu
 ydnwgkulh.shop
 ydouthink.com
-ydpggbwe.shop
 ydpq.site
 ydpt.site
 ydsbinai.com
