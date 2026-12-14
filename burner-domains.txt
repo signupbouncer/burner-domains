@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261214T1131Z: 127191 domains.
+# Data version 20261214T1232Z: 127190 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -69949,7 +69949,6 @@ malukuutara.net
 malurl.com
 malvolion.com
 malware.icu
-malwarehub.org
 mama-bag-sochi.ru
 mama11mart.com
 mama3.org
