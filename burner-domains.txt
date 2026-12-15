@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261215T0902Z: 127175 domains.
+# Data version 20261215T1002Z: 127173 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3224,7 +3224,6 @@
 360.furniture
 360.gives
 360.hosting
-360.industries
 360.institute
 360.irish
 360.lgbt
@@ -68261,7 +68260,6 @@ luxentra.cfd
 luxetrader.net
 luxiu2.com
 luxline.com
-luxmet.ru
 luxovira.cfd
 luxsev.com
 luxudata.com
