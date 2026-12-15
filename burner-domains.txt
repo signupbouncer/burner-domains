@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261214T1333Z: 127190 domains.
+# Data version 20261214T2350Z: 127193 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -1474,7 +1474,6 @@
 19pink.com
 19q.ru
 1abvote.com
-1ac.xyz
 1adir.com
 1afbwqtl8bcimxioz.cf
 1afbwqtl8bcimxioz.ga
@@ -17048,6 +17047,7 @@ bcmail.pro
 bcnet.store
 bcnetlite.xyz
 bcnsc.online
+bcnu2.anonbox.net
 bcodes.site
 bcompiled3.com
 bconsbee.com
@@ -34990,6 +34990,7 @@ dotvu.net
 dotzi.net
 doublecommas.com
 doublemail.de
+doublerconstructionllc.net
 doublescanner.com
 doublewave.ru
 doubleyourappointments.com
@@ -109139,6 +109140,7 @@ timeleone.info
 timelytrims.com
 timenetwork.online
 timeout1ms.buzz
+timeout1ms.xyz
 timepad.com
 timesharerentalorlando.com
 timesms.com
@@ -111778,6 +111780,7 @@ ts93crz8fo5lnf.tk
 tsa8ii.us
 tsapplications.com
 tsassoo.shop
+tsba.xyz
 tsbyj.live
 tscamp.ru
 tscasalnt.top
