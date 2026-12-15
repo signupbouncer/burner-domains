@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261215T0051Z: 127178 domains.
+# Data version 20261215T0255Z: 127178 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -106402,6 +106402,7 @@ tcua9bnaq30uk.ml
 tcua9bnaq30uk.tk
 tcwlm.com
 tcwlx.com
+tcxd.xyz
 tcyjbuild.cd
 tcyl78.com
 td.com.mx
@@ -123814,7 +123815,6 @@ y1zwny.us
 y20acz.com
 y20pq.site
 y20pt.site
-y2d.xyz
 y2emu.us
 y2kpz7mstrj.cf
 y2kpz7mstrj.ga
