@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261215T1002Z: 127173 domains.
+# Data version 20261215T1205Z: 127173 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -73867,7 +73867,6 @@ mobilhondasidoarjo.com
 mobiliddaa21.com
 mobiliddaakayit.com
 mobility.camp
-mobility.energy
 mobility.fitness
 mobilj.site
 mobilk.site
@@ -75046,6 +75045,7 @@ msjyd.com
 msk-cool.ru
 mskey.co
 mskey.net
+mskglobaltraining.com
 msladyloki.live
 msmwxc.site
 msn-mail-free-1.dynv6.net
