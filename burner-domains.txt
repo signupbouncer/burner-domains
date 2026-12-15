@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261214T2350Z: 127193 domains.
+# Data version 20261215T0051Z: 127178 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -189,7 +189,6 @@
 01144488.com
 01144499.com
 01155555.com
-0123.website
 01234.space
 0124445.com
 0134445.com
@@ -3129,7 +3128,6 @@
 333vk.com
 333yeye.com
 334206.com
-3344.online
 334488211.com
 335588211.com
 336688211.com
@@ -13597,7 +13595,6 @@ artprophoto.ru
 artresources.website
 artrit.info
 artroodex.site
-artropad.net
 artrovex-dealer.ru
 arts-3d.net
 artsdigi.store
@@ -16399,7 +16396,6 @@ banair.cd
 banana.linkpc.net
 banana18.com
 bananabreadrecipes.xyz
-bananacc.site
 bananacomet.lol
 bananacompany.us
 bananadream.site
@@ -16662,7 +16658,6 @@ barfdastbloc.tk
 bargainbrowser.net
 bargainho.com
 bargainthc.com
-bargay.space
 bargesa.cf
 bargesa.gq
 bargesa.ml
@@ -41729,7 +41724,6 @@ feignmedal.recipes
 feikamjue.cf
 feikamjue.ml
 feilongyule.net
-feiqilai.lol
 feirujlingnad.tk
 feiyujingxuan.top
 feizhailol.xyz
@@ -53499,7 +53493,6 @@ hotresults.com
 hotroactive.tk
 hotrodglossary.com
 hotrokh.com
-hotrometa.com
 hotsell.icu
 hotselling.online
 hotshoptoday.com
@@ -58655,7 +58648,6 @@ jarraci.gq
 jarraci.tk
 jarswa.com
 jarszone.com
-jarszone.online
 jartiyericgiyim.online
 jarxs-vpn.ml
 jasa4d.online
@@ -59890,7 +59882,6 @@ jonlippincott.com
 jonnyoid.com
 jonrepoza.ml
 jonrichardsalon.com
-jonsens.cc
 jonsjav.cc
 jonslabaugh.com
 jonsmailbox.tk
@@ -87846,7 +87837,6 @@ predatorrat.gq
 predatorrat.ml
 predatorrat.tk
 predeathblog.com
-predictoraviator.xyz
 prediksihkjitu.online
 predilectionaz.com
 predizot.cf
@@ -97574,7 +97564,6 @@ sdqbbj.info
 sdqlz.us
 sdrmyshop.com
 sdryg.anonbox.net
-sds-a-gff.xyz
 sds-awe.top
 sdsas.xyz
 sdsd88.cc
@@ -105504,7 +105493,6 @@ t60222.com
 t60444.com
 t60555.com
 t60999.com
-t63uz.anonbox.net
 t6ixy.us
 t6khsozjnhqr.cf
 t6khsozjnhqr.ga
@@ -105957,7 +105945,6 @@ tampicobrushes.com
 tampicobrushes.us
 tams.codes
 tamsaoko.com
-tamsholdings.com
 tamtam-buzz.xyz
 tamtam-info.site
 tamtam-info.xyz
@@ -121589,7 +121576,6 @@ xdbdqkkxbb.xyz
 xdbdqnkxbb.xyz
 xdbdqskxbb.xyz
 xdbdqxkxbb.xyz
-xdderetronline.xyz
 xdeyegrymfw0w0e.xyz
 xdfrms.fun
 xdigit.top
@@ -122907,7 +122893,6 @@ xn--o38h.abrdns.com
 xn--o39a10at55b6sdcrf.com
 xn--ob0br3r1td81o8tc.com
 xn--obyv86a.xn--6qq986b3xl
-xn--oi-jia8q.vn
 xn--ok0bo94b1pav74c.com
 xn--ols953a1q2ahkk.xn--j6w193g
 xn--oor44ec8j0t3d.xn--j6w193g
