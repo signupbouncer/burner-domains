@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261215T0255Z: 127178 domains.
+# Data version 20261215T0902Z: 127175 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -61360,7 +61360,6 @@ kayvsj.us
 kayyra.tk
 kazaf.ru
 kazan-elki.ru
-kazan-hotel.com
 kazansana47.com
 kazansana57.com
 kazava.tech
@@ -71353,7 +71352,6 @@ mcthomaslaw.com
 mctware.com
 mcudj.us
 mcunnm.ccwu.cc
-mcvip.es
 mcvzd.anonbox.net
 mcwanerd.com
 mcya.info
@@ -89854,6 +89852,7 @@ qgfkslkd1ztf.ml
 qghdqj.icu
 qgheoyttp.ga
 qgrscz.ru
+qguc.xyz
 qhb092.com
 qhdpyzm.com
 qhesnwv.com
@@ -101784,7 +101783,6 @@ sony4d.best
 sony4d.xyz
 sonybet.live
 sonyclub.online
-sonytoto.org
 soodbet.site
 soodbt.club
 soodmail.com
@@ -110690,7 +110688,6 @@ tpfqxbot4qrtiv9h.gq
 tpfqxbot4qrtiv9h.ml
 tpfqxbot4qrtiv9h.tk
 tpfxnr.com
-tpg24.com
 tph.red
 tphqmdtqustuzptqu.ru
 tpib5y.us
