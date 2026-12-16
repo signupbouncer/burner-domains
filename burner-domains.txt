@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261216T1534Z: 127768 domains.
+# Data version 20261216T1634Z: 127765 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -92201,7 +92201,6 @@ readyttoloveyouforever.com
 readyu.site
 readyv.site
 readyw.site
-readyx.site
 readyy.site
 readz.site
 reakisynch.cf
@@ -95212,7 +95211,6 @@ rq1h27n291puvzd.gq
 rq1h27n291puvzd.ml
 rq1h27n291puvzd.tk
 rq4oid.us
-rq6668f.com
 rqaxih.com
 rqhpce.us
 rqjjf.live
@@ -96548,7 +96546,6 @@ safepla.online
 safer.gq
 saferidehealth.co
 safermail.info
-saferoomstogo.com
 safersignup.de
 safeschoolalert.com
 safeschoolsalerts.com
