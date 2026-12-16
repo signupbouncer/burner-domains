@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261216T1333Z: 127790 domains.
+# Data version 20261216T1433Z: 127775 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -23538,7 +23538,6 @@ cacoink.ru
 cacto.ru
 cad-forum.ru
 caddegroup.co.uk
-caddegroup.com
 caddie.co
 caddoazga.space
 cade.org.uk
@@ -25383,7 +25382,6 @@ chaffjinkjunctionhens.lol
 chaffyboater.icu
 chagacup.ru
 chahcyrans.com
-chahojoon.com
 chahuacun.com
 chaibehu.cf
 chaibehu.ga
@@ -26686,7 +26684,6 @@ ckc9du.xyz
 ckcarpetcare.com
 ckcltd.ru
 ckcmzm.fun
-ckentuckyq.com
 cketrust.org
 ckfibyvz1nzwqrmp.cf
 ckfibyvz1nzwqrmp.ga
@@ -27193,7 +27190,6 @@ clonemailgiare.com
 clonemailsieure.com
 clonemoi.tk
 clonenpa.com
-clonequick.com
 clonere.net
 cloneroad.com
 cloneshop24h.com
@@ -38631,7 +38627,6 @@ endodonticassociate.com
 endohost.com
 endoscopicweightlosssoluctions.com
 endosferes.ru
-endozogkqq.site
 endpoint-hosting.online
 endritravels.com
 endrix.org
@@ -42879,7 +42874,6 @@ fitcommons.com
 fitepito.me
 fitfoodieindia.com
 fitforme.app
-fitgy.com
 fithikerchick.com
 fitiguera.space
 fitil-dmc.com
@@ -54402,7 +54396,6 @@ hungtyma.com
 hungwandublin.com
 hungyuans.com
 hunnur.com
-hunredy.site
 hunrtiace.club
 hunsaongki.com
 huntclubindoors.com
@@ -57801,7 +57794,6 @@ isbgpsafe.com
 isblip.com
 isc2.ml
 isccall.com
-isccomics.com
 iscfrc.com
 iscover.press
 isdaq.com
@@ -63961,7 +63953,6 @@ kusaomachi.com
 kusaomachi.net
 kusaomachihotel.com
 kusaousagi.com
-kush.academy
 kuskonmazciftligi.com
 kusrc.com
 kusyuvalari.com
@@ -69217,7 +69208,6 @@ mail-address.live
 mail-amazon.us
 mail-app.net
 mail-apps.com
-mail-apps.net
 mail-burn.com
 mail-c.cf
 mail-c.ga
@@ -73182,7 +73172,6 @@ miloras.fr.nf
 milosbet100.com
 milosbet1000.com
 milosbet68.com
-milouikn2.site
 milpitas.net
 milsaborespuertollano.com
 miluscasno.best
@@ -106256,7 +106245,6 @@ taitaiyijia.com
 taitophu.xyz
 taitro.asia
 taitz.gq
-taiv8.fun
 taiv8.vin
 taiv8.win
 taiv8.xyz
@@ -108874,7 +108862,6 @@ therednecklipstick.com
 thereefbarandmarket.com
 thereefbarandmarketgrill.com
 thereichick.com
-theresearchleague.com
 theresolvegrp.com
 theresorts.ru
 therestaurantstore.info
@@ -121855,7 +121842,6 @@ x0q.net
 x0zj6k8.com
 x1-payfree.info
 x1-payfree.site
-x1000000.site
 x1069x.com
 x13.dev
 x13.email
@@ -122841,7 +122827,6 @@ xn----7sbbagnxfoeb3b5a0p.xn--p1ai
 xn----7sbbagu5abnaht2d.xn--p1ai
 xn----7sbbaohxcapcngdub6cgc3b.xn--p1ai
 xn----7sbbay2aja7a.xn--p1ai
-xn----7sbbbhs5bru4i0be.xn--p1ai
 xn----7sbbc2akvnhbkkcrp2a.xn--p1acf
 xn----7sbbd5biaefsc.xn--p1ai
 xn----7sbbd7ddw.xn--p1ai
