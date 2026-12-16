@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261216T1231Z: 127800 domains.
+# Data version 20261216T1333Z: 127790 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -13852,7 +13852,6 @@ asiaunited.network
 asiaunited.online
 asiavpn.me
 asiawin77.asia
-asifboot.com
 asik2in.biz
 asik2in.com
 asiki2in.com
@@ -24357,7 +24356,6 @@ carrolltonpersonalinjurylawyer.com
 carrygian.xyz
 carrygr.icu
 carrygran.xyz
-carrys.site
 carrystore.online
 carrytough.com
 cars.cd
@@ -29181,7 +29179,6 @@ cozyboomerangllc.com
 cp0730.com
 cp668y.com
 cpaawards.ru
-cpabn.com
 cpacartago.site
 cpafhd.us
 cpamail.net
@@ -31359,7 +31356,6 @@ datacion.top
 datacion.xyz
 dataclick66.click
 datacoeur.com
-datacogin.com
 datadudi.com
 datafundcapital.com
 dataharga.org
@@ -40048,7 +40044,6 @@ everyusb.org
 everywear-store.online
 everywhen.best
 evesage.com
-evesmobile.com
 evetdogrudurnm33349.cf
 evetdogrudurnm33349.ml
 evgaumgfh.shop
@@ -46265,7 +46260,6 @@ gefpmjsfq.shop
 gegealabama.com
 gegealaska.com
 gegearizona.com
-gegearkansas.com
 gegedanbasi.tk
 geggon.ru
 gehensiemirnichtaufdensack.de
@@ -48659,7 +48653,6 @@ gp2858.com
 gp2cache.info
 gp5155.com
 gp66gvwi.xyz
-gp69mos.com
 gp7777.com
 gp9ghb.us
 gpa.lu
@@ -53048,7 +53041,6 @@ hoerhelfer.com
 hoesmistreatgut.website
 hoeson.top
 hofato.info
-hofffe.site
 hoffmaneyecare.net
 hoffmanicon.com
 hofitol.ru
@@ -79744,7 +79736,6 @@ notabackdoor.xyz
 notable.de
 notapokemon.info
 notapokemon.live
-notaryaccounting.com
 notatempmail.info
 notboxletters.com
 notcuttsgifts.com
@@ -109319,7 +109310,6 @@ threatstreams.com
 threatvectorsecurity.org
 thredbo60.com
 three-fellas-pizza-waterford.com
-threeday.site
 threedollarcafe.net
 threeeight.ru
 threeframes.ru
