@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261216T1433Z: 127775 domains.
+# Data version 20261216T1534Z: 127768 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -55688,7 +55688,6 @@ igra-na-stavke.site
 igrai999.ru
 igrat-v-igrovie-avtomati.com
 igraysega.com
-igri.cc
 igros.fun
 igrounehb.com
 igrovoi-avtomat.ru
@@ -61915,7 +61914,6 @@ kernigh.org
 kernscapital.com
 kerotu.com
 kerrfamilyfarms.com
-kerrilid.win
 kerrytonys.info
 kershostter.cf
 kershostter.ga
@@ -76085,7 +76083,6 @@ myabbruzzo.com
 myacc.codes
 myadsfactory.com
 myadvertising.website
-myafricanherbaloils.xyz
 myaibos.com
 myairconpro.xyz
 myakapulko.cf
@@ -106128,7 +106125,6 @@ tachnuqia.com
 tacipek.com
 tacipekyazma.com
 tackleplain.com
-tacodelphia.com
 tacomail.de
 tacomaquote.com
 tacomf.com
@@ -118416,7 +118412,6 @@ w47al.space
 w47rl.space
 w4bii.anonbox.net
 w4files.xyz
-w4iaj.us
 w4ms.ga
 w4ms.ml
 w50h.com
@@ -123037,7 +123032,6 @@ xn--80aalfzekf3cg.xn--p1ai
 xn--80aamqhktnjjbm.xn--p1ai
 xn--80aanzpjadly.xn--p1ai
 xn--80aaoa1amfllc8g1cc.xn--p1ai
-xn--80aapgggcf2a2a6a7b7d.xn--p1ai
 xn--80aapkpad1a9d.xn--p1ai
 xn--80aapsceeqftcrd4m.xn--p1ai
 xn--80aartii4c.xn--p1ai
@@ -126683,7 +126677,6 @@ zentaiji.biz
 zentaiji.info
 zentaiji.name
 zentaiji.net
-zentaiji.us
 zenthara.cfd
 zenthira.cfd
 zenthranet.com
