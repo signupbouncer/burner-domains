@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261216T0727Z: 127803 domains.
+# Data version 20261216T1231Z: 127800 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -6827,7 +6827,6 @@
 847187.com
 847194.com
 847225.com
-847262.com
 847263.com
 847331.com
 847391.com
@@ -8199,7 +8198,6 @@ a0txa.icu
 a0ywhm.us
 a10mail.com
 a15jh.site
-a1678991.xyz
 a1aemail.win
 a1b2.cf
 a1b2.cloudns.ph
@@ -24203,6 +24201,7 @@ carati02.online
 carati03.online
 caratsjewelry.com
 carautoinjury.com
+caravan-express.com
 carazfi.cf
 carazfi.ga
 carazfi.ml
@@ -28672,7 +28671,6 @@ cookeraccessories.company
 cookie007.fr.nf
 cookiecollector.com
 cookiers.tech
-cookingbooko.club
 cookingclassesnapavalley.com
 cookinghelpsite.com
 cookingonthecar.com
@@ -33118,6 +33116,7 @@ dhungtai2.com
 dhwilp.com
 dhy.cc
 di9yy.info
+dia-rus.ru
 diaaline.ru
 diabasil.com
 diabet4k.top
@@ -43840,7 +43839,6 @@ forestbeekeeping.com
 forestbeekeeping.us
 forestguardspro.info
 foresthope.com
-forestonline.top
 forestwards.best
 foreveriptv.host
 forevermarkcabinetrycatalog.xyz
@@ -46823,7 +46821,6 @@ gfcnet.com
 gfdbnmy21.info
 gfdbnmy21.website
 gfdc-bfdvd-dvs.online
-gfdyhrtyre.site
 gfe83.space
 gffcqpqrvlps.cf
 gffcqpqrvlps.ga
@@ -49010,7 +49007,6 @@ graphiclean.tokyo
 graphiclens.site
 graphiclever.site
 graphicmen.site
-graphictee.store
 graphoconsult.com
 graphriro.cf
 graphriro.ml
@@ -70970,6 +70966,7 @@ marutv9.fun
 marvelcomicssupers.online
 marvelpress.com
 marvetos.com
+marvinlee.net
 marvinoka.com
 marwelax.com
 marwellhard.cf
@@ -87584,6 +87581,7 @@ popcrime.com
 popcultreview.com
 popculturekeys.com
 popculturetopics.com
+popdrunk.com
 popeorigin.pw
 popesodomy.com
 popeyeserver.ml
@@ -100105,7 +100103,6 @@ sigmabestshop.online
 sign-in.social
 sign-up.website
 signal.best
-signal.sale
 signal.tools
 signaled.live
 signaled.pro
