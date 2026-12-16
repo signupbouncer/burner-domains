@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261215T1814Z: 127802 domains.
+# Data version 20261216T0019Z: 127791 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -189,7 +189,6 @@
 01144488.com
 01144499.com
 01155555.com
-01234.space
 0124445.com
 0134445.com
 01428570.xyz
@@ -3530,7 +3529,6 @@
 3gz6v.anonbox.net
 3h6tey.us
 3hdmku.us
-3hqjp.anonbox.net
 3hvp5pvdzamlkpj.xyz
 3i6vxc.us
 3ib54k5n.space
@@ -10428,7 +10426,6 @@ aisupply.click
 aisushigranada.com
 aiswitzerland.xyz
 aitaiwan.xyz
-aitecleco.com
 aitraffic.xyz
 aitravel.xyz
 aitu.asia
@@ -29603,7 +29600,6 @@ critcijo.cf
 critcijo.ga
 critcijo.gq
 critcijo.ml
-criteriourbano.es
 critical-studies.info
 criticalcaremonthly.com
 criticallythink.com
@@ -29721,7 +29717,6 @@ crowsv2.ml
 crowsv2.tk
 croxleypartners.net
 crpotu.com
-crsay.com
 crscreditapi.tech
 crsea.ru
 crsqdy.info
@@ -33829,7 +33824,6 @@ discos4.com
 discosubjectfixed.site
 discotechearoma.com
 discotlanne.site
-discounp.com
 discount-medical-books.com
 discount-stock-factory.ru
 discount-undersell-wow.space
@@ -66291,7 +66285,6 @@ lightvid.ru
 lightvids.com
 lightvivo.ru
 lighvanrau.ga
-ligit.shop
 ligobet56.com
 ligobet59.com
 ligsb.com
@@ -68012,7 +68005,6 @@ lovebitan.site
 lovebitan.xyz
 lovebite.net
 lovecalculatorname.org
-loveconnects.lat
 lovecv.cn
 loveday1.info
 lovee.club
@@ -88352,7 +88344,6 @@ presaper.tk
 presblok.ru
 presci22ahkekstra.xyz
 prescriptionbagimprints.com
-prescriptionbyphone.com
 prescriptiondeliveryservice.org
 presence.red
 presences.me
@@ -102156,7 +102147,6 @@ solviagens.store
 somaderm.health
 somadethcdk.site
 somalipress.com
-somanav.space
 somans.site
 sombra-company.ru
 sombracorporation.ru
@@ -122239,7 +122229,6 @@ xemrelim.ml
 xemrelim.tk
 xen-bypass.com
 xenakenak.xyz
-xenamode.shop
 xendrobasy.space
 xenfun.net
 xenloria.cfd
