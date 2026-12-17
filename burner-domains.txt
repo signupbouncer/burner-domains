@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261216T1634Z: 127765 domains.
+# Data version 20261217T0043Z: 127760 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -10919,7 +10919,6 @@ alexeymalyamov.ru
 alexforseth.com
 alexhero.com
 alexhorton.ru
-alexida.com
 alexinbox.site
 alexisfawx.best
 alexkyro.info
@@ -11161,6 +11160,7 @@ allev.net
 alleviam.asia
 alleviam.org
 allevium.org
+allexboutique.online
 allez.io.vn
 allfamus.com
 allfordfocus.biz
@@ -13385,6 +13385,7 @@ arkansasquote.com
 arkansasschw.com
 arkansasvalentine.com
 arkas.site
+arkasa.lat
 arkatech.ml
 arkehr.info
 arkhamgame.com
@@ -19721,6 +19722,7 @@ bjxinshili.com
 bjxr4.anonbox.net
 bjxt.ml
 bjxtech.com
+bjz36.anonbox.net
 bjzshw.com
 bjzxb.com
 bk19e6.us
@@ -19917,7 +19919,6 @@ blazercast.com
 blazestreamz.xyz
 blazinrod.com
 blbecek.ml
-blbt5.anonbox.net
 bldg77.org
 bldrogy.ru
 bleactordo.xyz
@@ -37744,6 +37745,7 @@ elearningjournal.org
 elearningtopia.net
 elearntopia.com
 elearnuk.co
+elecling.com
 electcr.icu
 electcra.xyz
 electdesean.com
@@ -51588,7 +51590,6 @@ heartgrantsimple.com
 heartland-arnone.xyz
 heartland-trauma-institute.org
 heartlandrv4life.com
-heartlink.lat
 heartmcanof.ga
 heartmcanof.gq
 heartmcanof.ml
@@ -64927,7 +64928,6 @@ lawcenter-1.ru
 laweemx.ga
 lawfia.com
 lawicon.com
-lawior.com
 lawioutlets.site
 lawlita.com
 lawlz.net
@@ -70883,6 +70883,7 @@ marsellas-takeaway.com
 marsellasrathcoole.com
 marsellastraditionaltakeaway.com
 marshahickeydds.com
+marshaldecor.com
 marshalheadphones.com
 marshallheadphone.com
 marshch.icu
@@ -77192,7 +77193,6 @@ napthex4.com
 napthex55.net
 napwa.org
 naquke.info
-naqulu.com
 narad.pro
 naradi.online
 naraket.biz
@@ -82775,7 +82775,6 @@ oriverahomes.com
 orjinalkafur.club
 orjinalvirfort.space
 orjm.ru
-orkaled.es
 orkida.com
 orlandofleldercare.com
 orlandoforeclosurelistings.com
@@ -94508,7 +94507,6 @@ roar.capital
 roargame.com
 roastermachines.org
 roastfuelpump.ml
-roastic.com
 roastortoast.us
 roastpig.app
 roastscreen.com
@@ -94791,7 +94789,6 @@ romail9.com
 romails.net
 romaitaliantakeaway.com
 romana.site
-romancelane.lat
 romaneibdo.xyz
 romanfitnesssytems.com
 romania-news.space
@@ -103115,7 +103112,6 @@ spotify.best
 spotifygenerator.com
 spotifyupgrade.life
 spotistic.com
-spotitidku.me
 spotiy.site
 spotlessmamma.online
 spotlightdiary.com
@@ -109189,7 +109185,6 @@ this.gallery
 thischarmlessgirl.com
 thisdont.work
 thisemailis.absolutelyleg.it
-thisgarry.xyz
 thisisatrick.com
 thisisfamilytree.net
 thisisfashion.net
