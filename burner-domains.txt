@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261217T0852Z: 127792 domains.
+# Data version 20261218T0007Z: 127788 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -17919,6 +17919,7 @@ best-temp-mail.com
 best-vavada48.ru
 best-vpn.xyz
 best-womennow2.com
+best121adultdates.com
 best1x.site
 best3dgames.com
 best46.xyz
@@ -35778,7 +35779,6 @@ ds-3.tk
 ds-love.space
 ds-lover.ru
 ds24.media
-ds4cz.anonbox.net
 ds4kojima.com
 ds8vmg-mail.xyz
 dsad.de
@@ -58783,7 +58783,6 @@ jandetin.tk
 jandjfloorcovering.com
 janestore.xyz
 janeweb.ru
-jangandek.space
 janganiri.online
 janganjadiabu1.tk
 janganjadiabu10.gq
@@ -63798,7 +63797,6 @@ kudaponiea.tk
 kudaterbang.gq
 kudefu.info
 kudeha.info
-kudimi.com
 kudlatamewa.se
 kue747rfvg.cf
 kue747rfvg.ga
@@ -72147,7 +72145,6 @@ meltedbrownies.com
 meltmail.com
 meltp.com
 meltwaterdrive.cd
-melyshop.es
 membed.xyz
 member.lat
 memberblog.com
@@ -112128,7 +112125,6 @@ trueoasis.cyou
 trueplume.cyou
 truesimplesoft.com
 truestar.cyou
-truevibe.lat
 trueyoueats.com
 trufficial.com
 truffleproducers.com
