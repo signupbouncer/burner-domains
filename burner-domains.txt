@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261218T0007Z: 127788 domains.
+# Data version 20261218T0917Z: 127792 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -19732,6 +19732,7 @@ bk19e6.us
 bk2010.club
 bk3un.anonbox.net
 bk5er.anonbox.net
+bk65q.anonbox.net
 bk73d.anonbox.net
 bk7vw.anonbox.net
 bkbmfb.fun
@@ -37383,6 +37384,7 @@ effff.site
 efficientiurisfrb.com
 effiemena.com
 effobe.com
+effort.lat
 effortance.xyz
 effrvjpn.shop
 efhmerides.com
@@ -57235,6 +57237,7 @@ internet-v-orle.ru
 internet-v-rostove.ru
 internet-v-ryazani.ru
 internet-v-samare.ru
+internet-v-saratove.ru
 internet-v-shakhti.ru
 internet-v-stavropole.ru
 internet-v-volgograde.ru
@@ -68307,7 +68310,6 @@ lucifunzgl.host
 lucigenic.com
 luck-bet.online
 luck-outside.tech
-luck-win.com
 luck8.com
 luckalott.com
 luckeyinvest.com
@@ -88661,6 +88663,7 @@ privywhois.org
 prixfor.com
 priyaanjalirai.us
 priyo-mail.com
+priyo.email
 priyo.ovh
 priyo.site
 priyoemail.site
@@ -92337,6 +92340,7 @@ reapermachine.com
 reapersociety.com
 reapsa.com
 rearepe.shop
+rearised.com
 reasons-to-use-3ds-max.com
 reasontocelebrate.org
 reasystabilitybetsnupp20.xyz
