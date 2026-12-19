@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261219T1352Z: 127778 domains.
+# Data version 20261219T1454Z: 127772 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -44793,7 +44793,6 @@ fshncgoqn.shop
 fshopping.site
 fsht3b.site
 fsiot.anonbox.net
-fsist.org
 fsitip.com
 fsjautohub.com
 fskatt.se
@@ -52934,7 +52933,6 @@ hnyl67.com
 hnyl69.com
 hnyl96.com
 ho-365.com
-ho-555.com
 ho-707.com
 ho-mvp.com
 ho2zgi.host
@@ -55926,7 +55924,6 @@ illistnoise.com
 illnessth.com
 illubd.com
 illumbolighus.com
-illuminatedmotion.com
 illuminatist.best
 ilmadia.site
 ilmiogottino.com
@@ -66261,7 +66258,6 @@ lightofasia.ml
 lightognivo.ru
 lightplut.ru
 lightrumo.xyz
-lightsdownstarsup.com
 lightseekers.chat
 lightseekers.games
 lightseekers.stream
@@ -87874,7 +87870,6 @@ powerscrews.com
 powerssmo.com
 powertaser.tk
 powerwashchemicals.com
-powerwashcompany.org
 powerwashersmd.com
 powerwashersmd.xyz
 powerz.org
@@ -98144,6 +98139,7 @@ secrets.name
 secretsaiyan.xyz
 secretsdepeou.com
 secsforall.com
+secsforall.org
 secti.ga
 sectormediastrategies.org
 secularized818mw.online
@@ -99961,7 +99957,6 @@ si7kuh5p7hghha7.xyz
 si94ve.com
 siai.com
 siam-orchidee-ratingen.com
-siambretta.com
 siameducationalexperience.com
 siamhd.com
 sianautocentre.com
@@ -120108,7 +120103,6 @@ wicked-game.gq
 wicked-game.ml
 wicked-game.tk
 wicked-teens.com
-wicked.cricket
 wickeddvdsales.com
 wickedgames.net
 wickedhipstribal.com
