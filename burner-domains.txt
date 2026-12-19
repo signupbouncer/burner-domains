@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261218T1424Z: 127792 domains.
+# Data version 20261219T0038Z: 127791 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -22501,6 +22501,7 @@ buphisti.ga
 buphisti.gq
 buphisti.tk
 buppel.com
+buqkd.anonbox.net
 buqre.online
 buqre.xyz
 burakarda.xyz
@@ -35364,6 +35365,7 @@ drakor.pro
 drakorfor.me
 draktar.online
 dralselahi.com
+dralyx.lat
 dram.network
 drama2tv.com
 dramabt.com
@@ -35784,7 +35786,6 @@ ds4kojima.com
 ds8vmg-mail.xyz
 dsad.de
 dsaevents.com
-dsantoro.es
 dsas.de
 dsatpv.ru
 dsatrack.ru
@@ -37604,7 +37605,6 @@ eitherium.com
 eithern.website
 eitude.xyz
 eiveg.com
-ejby3.anonbox.net
 ejerciciossalud.com
 ejh3ztqvlw.cf
 ejh3ztqvlw.ga
@@ -58786,7 +58786,6 @@ jandetin.tk
 jandjfloorcovering.com
 janestore.xyz
 janeweb.ru
-janganiri.online
 janganjadiabu1.tk
 janganjadiabu10.gq
 janganjadiabu2.ml
@@ -64574,7 +64573,6 @@ lampsbeautiful.mobi
 lampsbeautiful.net
 lampsbeautiful.org
 lampshynesslimp.website
-lamshop.site
 lamudi.cd
 lamutuelle.net
 lamutuelle.online
@@ -91974,7 +91972,6 @@ raymondvase.com
 raynaman.com
 rayrayactive.com
 raywvjt.space
-rayyanta.com
 razbor54.ru
 razemail.com
 razeny.com
@@ -94313,6 +94310,7 @@ rivervalleyrep.com
 riverview-takeaway.com
 riverviewanimal.net
 rivierawellnessretreat.org
+riwayeh.com
 riwutz-gmail.com
 rixcloud00010.xyz
 rixcloud00040.xyz
@@ -114518,6 +114516,7 @@ unsoilnwyr.space
 unspeakablebeauty.com
 unspokendad.com
 unstcdskz.shop
+unstonco.com
 untaggableapp.com
 untech.biz
 untehal.cf
@@ -120810,6 +120809,7 @@ wodulaw.com
 wody.site
 wofa0.com
 wofeshops.site
+woffi.lat
 wofsrm6ty26tt.cf
 wofsrm6ty26tt.ga
 wofsrm6ty26tt.gq
@@ -125829,7 +125829,6 @@ yspk.online
 yspwhc.us
 ysuhd.art
 ysvit7.online
-ysweb.id
 ysyl000.com
 ysyl03.com
 ysyl09.com
