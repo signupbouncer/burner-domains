@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261219T1252Z: 127784 domains.
+# Data version 20261219T1352Z: 127778 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -23580,7 +23580,6 @@ cafejomo.com
 cafemilano-toomevera.com
 cafepure.com
 cafeqrmenu.xyz
-caferagout.ru
 cafergot.website
 cafergot247.video
 caferomatakeaway.com
@@ -50625,7 +50624,6 @@ hampanel.com
 hampel.co
 hamptonsmvp.com
 hampusidan.com
-hamroagro.com
 hamrobeema.com
 hamsagiftshop.com
 hamsemc.org
@@ -103922,7 +103920,6 @@ stels26.ru
 stemcca123.xyz
 stemfor.ru
 stemmly.com
-stempmail.com
 stemsurgery.com
 stendsad.gq
 stenglertv.com
@@ -105459,7 +105456,6 @@ suzki.us
 suzuki-50.ru
 suzukilab.net
 sv-rs.org
-svadba-city.ru
 svaekrut.ru
 svaffshop.store
 sval-ka.ru
@@ -105503,7 +105499,6 @@ svipcun.eu.org
 svisp.com
 svk.jp
 svlg.hair
-svmail1.clonechatluong.net
 svmpc.com
 svobodaototnoshenii.ru
 svobodnayapressa.ru
@@ -106795,7 +106790,6 @@ taxfilingsite.com
 taxi-bonus.ru
 taxi-evpatoriya.ru
 taxi-france.com
-taxi-telefon.ru
 taxi-transfer.ru
 taxi2malagaairport.com
 taxiaugsburg.de
