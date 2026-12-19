@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261219T1657Z: 127767 domains.
+# Data version 20261219T1900Z: 127766 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -45662,7 +45662,6 @@ gambrush.shop
 gamdspot.com
 game-plus.online
 game-rus.com
-game-stock.ru
 game-with.com
 game-zakup.ru
 game.dnsiskinky.com
