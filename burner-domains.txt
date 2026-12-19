@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261219T0949Z: 127788 domains.
+# Data version 20261219T1050Z: 127788 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -64412,6 +64412,7 @@ lagerarbetare.se
 lageris.cf
 lageris.ga
 lageris.tk
+laggybit.com
 lagiapa.online
 lagify.com
 lagniappe-restaurant.com
@@ -89968,7 +89969,6 @@ q1fdsfrtu.xyz
 q1lqeo.info
 q1zx2zj.camdvr.org
 q27uo.com
-q2b.ru
 q2gfiqsi4szzf54xe.cf
 q2gfiqsi4szzf54xe.ga
 q2gfiqsi4szzf54xe.gq
