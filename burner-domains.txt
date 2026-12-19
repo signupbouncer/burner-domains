@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261219T1050Z: 127788 domains.
+# Data version 20261219T1252Z: 127784 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -8466,7 +8466,6 @@ aasgashashashajh.gq
 aaskin.fr
 aaspeptide.com
 aastabettingsnupp.xyz
-aatch.net
 aautostabilbetsnup.xyz
 aavaceroo.site
 aayulifesciences.com
@@ -61952,7 +61951,6 @@ kerupukmlempem7.ga
 kerupukmlempem8.ga
 kerupukmlempem9.cf
 kervunio.store
-kesehatantubuh.com
 kesepara.com
 kesetpremium.store
 kesfiru.cf
@@ -76485,7 +76483,6 @@ mymailto.ga
 mymaily.lol
 mymanual.fun
 mymanual.online
-mymanual.site
 mymanual.space
 mymanual.website
 mymarkpro.com
@@ -82073,6 +82070,7 @@ onlinecasino-x.ru
 onlinecasinobonus6167.net
 onlinecasinostop.ru
 onlinecasinosunion.com
+onlineclever.com
 onlineclub.website
 onlinecmail.com
 onlinecomputerhelp.net
@@ -91379,7 +91377,6 @@ radicalizes637qv.online
 radicalsecurity.info
 radicorn.com
 radika.online
-radinex.com
 radioastronomynet.com
 radiocbb.com
 radiodale.com
@@ -111146,7 +111143,6 @@ towtravels.info
 toxini.ru
 toxtalk.org
 toy-me.ru
-toy-tech.ru
 toy68n55b5o8neze.cf
 toy68n55b5o8neze.ga
 toy68n55b5o8neze.gq
