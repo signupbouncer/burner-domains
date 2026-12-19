@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261219T1454Z: 127772 domains.
+# Data version 20261219T1555Z: 127768 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -51618,7 +51618,6 @@ heatherabe.org
 heatherandrandy.com
 heathercapture.co.uk
 heatherviccaro.net
-heatingandplumbingnearme.com
 heatroosterinfo.website
 heatssova.cf
 heatssova.ga
@@ -60321,7 +60320,6 @@ jq882.site
 jqblog.com
 jqgarden.com
 jqj03.com
-jqjlb.com
 jqkaemail.tk
 jqkpoker.info
 jqkpoker.net
@@ -114386,7 +114384,6 @@ unitedasia.marketing
 unitedasia.network
 unitedasia.online
 unitedcharitiesosm.org.uk
-uniteditcare.com
 unitedjiu-jitsu.com
 unitedmartialartskaty.com
 unitednpeace.org
@@ -121140,7 +121137,6 @@ worrywh.xyz
 worshipartscamp.com
 worstautos.info
 wort.cd
-worthitmarketing.com
 worthniza.cf
 worthniza.ga
 worthniza.gq
