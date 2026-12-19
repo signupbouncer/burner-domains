@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261219T0038Z: 127791 domains.
+# Data version 20261219T0949Z: 127788 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -43414,7 +43414,6 @@ flucteausonc.ga
 flucteausonc.gq
 flucteausonc.ml
 flucteausonc.tk
-fluefix.com
 fluenthealthspot.com
 flufarm.com
 fluffsac.com
@@ -89771,7 +89770,6 @@ pvo-korf.ru
 pvokhu.shop
 pvoqwm.com
 pvqotb.com
-pvtnetflix.com
 pvvfir2emwv8yoz.xyz
 pw-mail.cf
 pw-mail.ga
@@ -117077,7 +117075,6 @@ vipuskakcii.xyz
 vipvipcj10.ml
 vipvolvos.info
 vipweinisiren.com
-vipwxb.com
 vipxm.net
 vipxtest.com
 viracochastore.xyz
