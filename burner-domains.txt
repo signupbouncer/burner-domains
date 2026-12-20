@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261219T1900Z: 127766 domains.
+# Data version 20261220T0104Z: 127765 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -14895,6 +14895,7 @@ avpai.video
 avq69cb.loseyourip.com
 avrbo.net
 avrbo.org
+avrothix.online
 avrupabet151.com
 avrupabet153.com
 avrupabet154.com
@@ -22051,6 +22052,7 @@ bspex.com
 bspin.club
 bspooky.com
 bsquochoai.ga
+bsr4o.anonbox.net
 bss19.space
 bss3d.anonbox.net
 bsservice.info
@@ -24876,7 +24878,6 @@ ccimran.buzz
 ccisnorth.org
 cckuy.com
 cckuy.site
-cckuy.space
 cclend.website
 ccm8klz.camdvr.org
 ccmail.uk
@@ -29194,6 +29195,7 @@ cpaycard.asia
 cpb-online.com
 cpc.cx
 cpcjobfair.com
+cpcut.shop
 cpederal.com
 cpelws.tokyo
 cpeo3.anonbox.net
@@ -30731,7 +30733,6 @@ d5ipveksro9oqo.ga
 d5ipveksro9oqo.gq
 d5ipveksro9oqo.ml
 d5ipveksro9oqo.tk
-d5ljl.anonbox.net
 d5qlcz.us
 d5xb7.us
 d62f78c.club
@@ -45946,7 +45947,6 @@ garudaesports.com
 garudafocus.my.id
 garyburge.net
 garykruegerdds.com
-garyoliver.es
 garyshaw.net
 gasdjklwe.online
 gasech.xyz
@@ -63347,7 +63347,6 @@ korma-at-home-dunboyne.com
 korneliavidovic.com
 korona-nedvizhimosti.ru
 koronaviruss.com
-korrect.cfd
 korrichttur.cf
 korrichttur.ga
 korrichttur.ml
@@ -106084,7 +106083,6 @@ tabcomons.tk
 tabcupen.ml
 tabcupen.tk
 tabelon.com
-tabgs-sg.xyz
 tabienkorat.com
 tabienrayong.com
 tablebla.icu
@@ -118916,6 +118914,7 @@ wasptemo.ml
 wasptemo.tk
 wasse-asxzer.ru
 wastecrea.xyz
+wasted.lat
 wastefunds.online
 wastesli.xyz
 wasteslic.xyz
