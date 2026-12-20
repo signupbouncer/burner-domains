@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261220T0104Z: 127765 domains.
+# Data version 20261220T0911Z: 127767 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3649,6 +3649,7 @@
 3spraut.ru
 3sprauts.ru
 3steam.digital
+3suisses-3pagen.com
 3sw17d.us
 3tcini.info
 3tfnnk.us
@@ -4222,7 +4223,6 @@
 4heat.ru
 4heats.com
 4hilton.net
-4homesafety.com
 4homeschooling.com
 4hsxniz4fpiuwoma.ga
 4hsxniz4fpiuwoma.ml
@@ -25845,6 +25845,7 @@ chevrolet-aveo.club
 chevrolet-tahoe.club
 chevybizs.info
 chew-on-this.org
+chewcow.com
 chewmumma.com.au
 chewnchat.com
 chewydonut.com
@@ -37762,6 +37763,7 @@ electricalchemy.org
 electricalpowertransmissiononlineclasses.com
 electricbikemotor.org
 electriccarvehicle.com
+electriccityrw.com
 electrician-colchester.com
 electricianhelp.site
 electricistas.cat
