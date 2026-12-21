@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261221T0739Z: 127760 domains.
+# Data version 20261221T0839Z: 127759 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -70948,7 +70948,6 @@ marutv9.fun
 marvelcomicssupers.online
 marvelpress.com
 marvetos.com
-marvinlee.net
 marvinoka.com
 marwelax.com
 marwellhard.cf
