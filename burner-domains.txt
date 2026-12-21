@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261221T0031Z: 127755 domains.
+# Data version 20261221T0739Z: 127760 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -27971,6 +27971,7 @@ coloradospringsheroinrehab.com
 colorcastmail.com
 colorflower.net
 colorflowers.net
+colorhey.com
 colorists889fc.online
 colorworld.info
 colosgods.ru
@@ -31023,6 +31024,7 @@ dalianshunan.com
 dalis-kursu.xyz
 dallaisd.org
 dallas-ix.org
+dallas.lat
 dallas4d.com
 dallasbuzz.org
 dallascheapdrinks.com
@@ -36915,6 +36917,7 @@ ebizblog.com
 ebiztimes.net
 ebjza.space
 ebkrobots.com
+ebkws.anonbox.net
 ebloodbanking.org
 ebm7.com
 ebmail.co
@@ -88045,6 +88048,7 @@ pranobun.ml
 pranobun.tk
 prapto.host
 prasannasafetynets.com
+prasenor.com
 prass.me
 pratikmail.com
 pratikmail.net
@@ -89234,6 +89238,7 @@ psgr579online.com
 psgsro.xyz
 psh.me
 psh15.info
+pshow.lat
 psikologyesimcaylakli.com
 psilocmezv.space
 psilocybindispensary.com
@@ -95948,6 +95953,7 @@ rvkazino.com
 rvneous.com
 rvrentalsatlanta.org
 rvrentalsinatlanta.com
+rvseice.com
 rvslideout.com
 rvspedals.com
 rvstep.com
@@ -101301,7 +101307,6 @@ smartvds.xyz
 smartvineyards.net
 smartvp.xyz
 smartvps.xyz
-smartvs.xyz
 smartwatch-9.ru
 smartwavle.cyou
 smartwillow.cyou
