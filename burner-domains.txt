@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261220T0911Z: 127767 domains.
+# Data version 20261221T0031Z: 127755 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -18908,7 +18908,6 @@ bhzdqb.us
 bi-meca.com
 bi0qq.us
 bi456.com
-bi5zg.anonbox.net
 bia.digital
 bia20446216.xyz
 bia20645613.xyz
@@ -23699,6 +23698,7 @@ calisfei.ga
 calisfei.gq
 calisfei.tk
 caliskanofis.store
+calismak.xyz
 call-aide.com
 call-direct.net
 call-rick.com
@@ -24100,7 +24100,6 @@ capcutku.com
 capcutku.io
 capcutmeflo.shop
 capcutmm.shop
-capcutnihbos.site
 capcutpro.click
 capcutpro.dev
 capcutpro.mom
@@ -29991,7 +29990,6 @@ csvlark.me
 csvpubblicita.com
 csw4s.anonbox.net
 csweihua.com
-csx-1.store
 csys.host
 cszbl.com
 ct345fgvaw.cf
@@ -35872,7 +35870,6 @@ dthlxnt5qdshyikvly.ga
 dthlxnt5qdshyikvly.gq
 dthlxnt5qdshyikvly.ml
 dthlxnt5qdshyikvly.tk
-dtigr.xyz
 dtkrcs.us
 dtkursk.ru
 dtlx.us
@@ -40353,7 +40350,6 @@ expatjourney.app
 expatjourney.world
 expatmama.net
 expectationsmusic.com
-expecters.site
 expectingvalue.com
 expeditionunderdog.com
 expensa.com
@@ -61789,7 +61785,6 @@ kelec.cf
 kelec.ga
 kelec.gq
 kelec.tk
-kelecn.monster
 kelenson.com
 kelev.store
 kelime.space
@@ -62238,7 +62233,6 @@ khruyu.us
 khtextile.com
 khtyler.com
 khucongnghecao.com
-khuong.store
 khuong899.ml
 khuongdz.club
 khuyenmai.asia
@@ -67998,7 +67992,6 @@ loveenit.com
 lovefall.ml
 lovegirls.club
 lovegivingsadaqah.org
-lovehaven.lat
 loveknitting.website
 lovelacelabs.net
 lovelakeview.com
@@ -76450,7 +76443,6 @@ mylondonaccountants.com
 mylove55.com
 mylovepale.store
 mylovetrack.ru
-mylovezya.my.id
 myltqa.com
 myluxurybeijing.com
 mymacaulay.org
@@ -82012,7 +82004,6 @@ onhfcridg.shop
 onhide.com
 onhoonhe.shop
 oni49.space
-onick.tech
 onion.ee.eu.org
 onionc.ru
 onionred.com
@@ -82321,7 +82312,6 @@ ope5566.com
 opeasdeeacredla.space
 opel.g-mail.co.com
 opelkun.net
-opelkun.online
 opemails.com
 open-active-future.ru
 open-info-outlet.ru
@@ -98131,7 +98121,6 @@ secretgardenonline.com
 secretlenders.online
 secretmilllionairesclub.com
 secretmovie.online
-secretreview.net
 secrets.name
 secretsaiyan.xyz
 secretsdepeou.com
@@ -98780,7 +98769,6 @@ server-rus-v.ru
 server.ms
 server7.site
 server8.site
-serverboosts.net
 serverfor.email
 servergal.com
 servergem.com
