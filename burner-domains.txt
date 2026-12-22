@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261222T1509Z: 127739 domains.
+# Data version 20261222T1610Z: 127735 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -27850,7 +27850,6 @@ coinzone.pro
 coinzs.us
 coiosidkry57hg.gq
 coiphim.online
-cojqh5.com
 cok.org.uk
 cokbilmis.site
 cokeandket.tk
@@ -68197,7 +68196,6 @@ lsyx24.com
 lt7n4p.us
 ltaffshop.store
 ltc5ro.com
-ltcorp.org
 ltdtab9ejhei18ze6ui.cf
 ltdtab9ejhei18ze6ui.ga
 ltdtab9ejhei18ze6ui.gq
@@ -69985,7 +69983,6 @@ maintenancecitywalk.xyz
 maintenancedamachills.xyz
 maintenancedso.xyz
 maintenancejaddaf.xyz
-maintenances.us
 maintenancevictory.xyz
 maintmudon.xyz
 maintsportshub.xyz
@@ -127123,7 +127120,6 @@ zivvwh.com
 zixaha.info
 zixnnupt.shop
 zixoa.com
-ziyap.com
 ziyaratarbaeen1437.com
 ziyoupi.asia
 ziyungj.com
