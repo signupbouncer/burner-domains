@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261222T1409Z: 127749 domains.
+# Data version 20261222T1509Z: 127739 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -18546,7 +18546,6 @@ betpara38.com
 betpara43.com
 betpara44.com
 betpara46.com
-betpara500.com
 betpara51.com
 betpara52.com
 betpara53.com
@@ -18556,7 +18555,6 @@ betpara56.com
 betpara57.com
 betpara59.com
 betpara60.com
-betpara600.com
 betpara63.com
 betpara67.com
 betpara69.com
@@ -70174,7 +70172,6 @@ malrekel.gq
 malrekel.tk
 malt.lol
 maltacentralbank.org
-maltacp.com
 maltepeingilizcekurslari.com
 maltepelisesi.xyz
 maltiy.space
@@ -78422,7 +78419,6 @@ newtuber.info
 newulife.global
 newunionnyc.com
 newuserdev.org
-newviral.fun
 newvol.info
 newway-sy.com
 newwinterrss.com
@@ -84806,7 +84802,6 @@ pcmnt.live
 pcmo.de
 pcmylife.com
 pcoop.ru
-pcqasought.com
 pcrc.de
 pcshe.com
 pcspeedcare2.com
@@ -87231,7 +87226,6 @@ poiuuiop23.xyz
 pojangmacha.net
 pojieyuanma.com
 pojok.ml
-pokeett.site
 pokemail.net
 pokemon-video.ru
 pokemongocoins.website
@@ -108782,7 +108776,6 @@ thephambino.com
 thephillycalendar.com
 thepichuleiros.com
 thepieter.com
-thepieteronline.com
 thepill360.com
 thepirate.download
 thepiratebay.cloud
@@ -116514,7 +116507,6 @@ vibupis.gq
 vibupis.ml
 vibupis.tk
 vibzi.net
-vic-allen.com
 vicaqq.com
 vicceo.com
 vicdanhukuku.xyz
@@ -121559,7 +121551,6 @@ wwordcluba.site
 wworddogn.site
 wwparaverlain.ml
 wwparaverlain.tk
-wwpshop.com
 wwqysw.com
 wwrmails.com
 wwstockist.com
@@ -122856,7 +122847,6 @@ xn----gx4b3uz78acpijqe7td1rbc05m5yg.xn--j6w193g
 xn----htbbcpth8bc6f.xn--p1ai
 xn----htbkcy0a0f.xn--p1ai
 xn----htbqakn6b.xn--p1ai
-xn----itbbjdheklh7afjf4k.xn--p1ai
 xn----jtbaw2ae1c.xn--p1ai
 xn----jtbhaxvl7g.xn--p1ai
 xn----jtbhjkdhcklur4hk4a.xn--p1ai
