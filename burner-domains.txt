@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261222T1108Z: 127763 domains.
+# Data version 20261222T1208Z: 127763 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -570,7 +570,6 @@
 0mfs0mxufjpcfc.tk
 0mixmail.info
 0n0ff.net
-0n24.com
 0nb9zti01sgz8u2a.cf
 0nb9zti01sgz8u2a.ga
 0nb9zti01sgz8u2a.gq
@@ -43690,6 +43689,7 @@ fomorno.gq
 fomorno.ml
 fomorno.tk
 fonatel.ru
+fonbet-app.ru
 fonbet-faq.ru
 fonbetik.ru
 fondationdusport.org
