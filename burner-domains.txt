@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261222T1005Z: 127763 domains.
+# Data version 20261222T1108Z: 127763 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -69262,6 +69262,7 @@ mail-w.tk
 mail-z.gq
 mail-z.ml
 mail-z.tk
+mail.202y.cn
 mail.a1.wtf
 mail.anhthu.org
 mail.ankokufs.us
@@ -96960,7 +96961,6 @@ samateochiropracticclinic.com
 sambabebe.com
 samblad.ga
 samblad.ml
-samblogs.nett.to
 samblogs.zone.id
 sameaccountmanage765.com
 samefeed.com
