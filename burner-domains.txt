@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261222T1309Z: 127757 domains.
+# Data version 20261222T1409Z: 127749 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -10291,7 +10291,6 @@ air-inbox.com
 air.stream
 air2token.com
 air3d.icu
-airadding.com
 airaegeans.info
 airaf.site
 airandheat.contractors
@@ -11621,7 +11620,6 @@ amarandnikita.com
 amarilloquote.com
 amark-carpet-cleaning.com
 amarkbo.com
-amarshow.com
 amasyaeotegitimi.xyz
 amasyamucerentacar.xyz
 amateur.monster
@@ -16771,7 +16769,6 @@ basicmov.xyz
 basicseo.top
 basicsofinternetmarketing.com
 basitcappuccino.com
-basius.club
 basjoker.ga
 basjoreb.site
 basketandbath.com
@@ -18545,10 +18542,7 @@ betoob.online
 betopcrossoversonthemarketok.live
 betpab50.club
 betpapel.info
-betpara200.com
-betpara300.com
 betpara38.com
-betpara400.com
 betpara43.com
 betpara44.com
 betpara46.com
@@ -33699,7 +33693,6 @@ directorynicetext.site
 directoryofbooks.site
 directoryrarebooks.site
 directoryrarelib.site
-directphp.com
 directproductinvesting.com
 directsea.icu
 directtoguest.com
@@ -57542,7 +57535,6 @@ ipledges.info
 iplusworld.com
 ipmaximus.ru
 ipmonline.online
-ipnfo.com
 ipo-network.com
 ipofnmicrocap.com
 ipofnnewissues.com
@@ -81349,7 +81341,6 @@ okbayarea.com
 okbiloxi.com
 okbimini.com
 okbismarck.com
-okbody.pw
 okboston.com
 okbradenton.com
 okbrookhaven.com
@@ -84558,7 +84549,6 @@ patrix1.com
 patro.space
 patronage-365.ru
 patronage-msk.ru
-patronmail.club
 patronmail.icu
 patronmail.online
 patronmail.press
@@ -115272,6 +115262,7 @@ uyx3rqgaghtlqe.ml
 uyx3rqgaghtlqe.tk
 uz6tgwk.com
 uz8.net
+uzbekbazaar.com
 uzbet.com
 uzgrthjrfr4hdyy.gq
 uziblt.us
@@ -124799,6 +124790,7 @@ ydkscoyun.shop
 ydns.eu
 ydnwgkulh.shop
 ydouthink.com
+ydpggbwe.shop
 ydpq.site
 ydpt.site
 ydsbinai.com
