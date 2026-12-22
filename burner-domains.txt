@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261222T1610Z: 127735 domains.
+# Data version 20261222T1711Z: 127733 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -92453,7 +92453,6 @@ redalbu.gq
 redalbu.ml
 redalbu.tk
 redapplecasino.com
-redarrowcorp.com
 redbahis22.com
 redbahis23.com
 redbarnfleamarket.net
@@ -122274,7 +122273,6 @@ xh4388.com
 xh5ef.info
 xh8954.com
 xh8988.com
-xhamster.ltd
 xhamstergirls.club
 xhamsterhotx.club
 xhamsterxxx.club
