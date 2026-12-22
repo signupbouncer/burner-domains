@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261222T1208Z: 127763 domains.
+# Data version 20261222T1309Z: 127757 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -18545,7 +18545,6 @@ betoob.online
 betopcrossoversonthemarketok.live
 betpab50.club
 betpapel.info
-betpara1000.com
 betpara200.com
 betpara300.com
 betpara38.com
@@ -24931,7 +24930,6 @@ cdnlagu.com
 cdnmia.com
 cdnplayvideos.xyz
 cdnripple.com
-cdntunnel.com
 cdoza.live
 cdp6.com
 cdpa.cc
@@ -31127,7 +31125,6 @@ danhenry.watch
 danhlienminh.com
 danhpro.top
 daniarturos.club
-danica1121.club
 daniel-lorencic.com
 danielabrousse.com
 danielcisar.com
@@ -45574,7 +45571,6 @@ gajjmorit.ru
 gakbec.us
 gakhum.com
 gaki-osaka-si.xyz
-gakkurang.com
 gal5.com
 gal8.com
 galabettv22.com
@@ -45924,7 +45920,6 @@ garmineshop.com
 garmingpsmap64st.xyz
 garnavia.xyz
 garnettinvestmentstrategies.com
-garnettmailer.com
 garod1.xyz
 garoth.com
 garpit.eu
@@ -108925,7 +108920,6 @@ thesimpletraders.com
 thesinandtonics.com
 thesingaporemajor.com
 thesio.net
-thesio.org
 thesipcalculator.com
 thesistersvn.icu
 theskymail.com
