@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261223T1233Z: 128649 domains.
+# Data version 20261223T1740Z: 128648 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -117863,7 +117863,6 @@ vipxm.net
 vipxtest.com
 viracochastore.xyz
 viraginous.xyz
-viral-hub.xyz
 viral-science.fun
 viral-update.xyz
 viralchoose.com
