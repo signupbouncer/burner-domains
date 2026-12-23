@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261222T1711Z: 127733 domains.
+# Data version 20261223T0018Z: 127731 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -23006,7 +23006,6 @@ buzzsocial.tk
 buzzvirale.xyz
 buzzzyaskz.site
 bv2mpm.us
-bv3su.anonbox.net
 bv9dec.us
 bvbeh.anonbox.net
 bvbwi.anonbox.net
@@ -126266,7 +126265,6 @@ zainapi.tech
 zainhaidermusic.com
 zainmax.net
 zainoyen.online
-zaixmeigy.my.id
 zakatdimas.site
 zakatharta.net
 zakaz-ber.space
