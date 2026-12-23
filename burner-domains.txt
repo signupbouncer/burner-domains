@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261223T0825Z: 127743 domains.
+# Data version 20261223T0928Z: 127743 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -4960,6 +4960,7 @@
 5mi3rb.us
 5minutemail.net
 5mot.ru
+5music.info
 5music.top
 5muvf9cd4.xyz
 5n9f1.xyz
@@ -81968,7 +81969,6 @@ onetm.jp
 onetonco2.com
 onetopclick.online
 onetouchllc.com
-onetouchtv.com
 oneultimatehealth.com
 oneummahorg.uk
 onewalldecorblog.website
