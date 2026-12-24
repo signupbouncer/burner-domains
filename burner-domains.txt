@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261224T1506Z: 128721 domains.
+# Data version 20261224T1910Z: 128720 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -119655,7 +119655,6 @@ wareka.com
 warepool.com
 wareznulled.com
 wareztalk.org
-warfile.ru
 warfingers.xyz
 wargabaru.my.id
 wargravepreschool.uk
