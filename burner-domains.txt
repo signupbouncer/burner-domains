@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261225T0016Z: 128716 domains.
+# Data version 20261225T1130Z: 128720 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3494,6 +3494,7 @@
 3eu2hy.com
 3fb7to.best
 3fdn.com
+3fduj.anonbox.net
 3fih4.anonbox.net
 3fkq7b.us
 3fsv.site
@@ -42087,7 +42088,6 @@ feljackpun.ga
 feljackpun.ml
 feljackpun.tk
 fellow-me.pw
-fellowme.pw
 fellowtravelers.com
 felmoca.best
 felpega.cf
@@ -47511,6 +47511,7 @@ girlgear.us
 girlkiss.site
 girlmail.win
 girlmanss.info
+girlmogulmagazine.com
 girlncool.com
 girlorgy.site
 girlpower2022.com
@@ -59813,6 +59814,7 @@ jhrseykjerl71731.tk
 jhtzu.live
 jhuf.net
 jhxl.org
+jhyf6d64dfff.sbs
 ji-a.cc
 ji4zwf.site
 ji5.de
@@ -79082,6 +79084,7 @@ ng9rcmxkhbpnvn4jis.ml
 ng9rcmxkhbpnvn4jis.tk
 ngab.email
 ngabarin.ga
+ngainitr.com
 ngalasmoen.xyz
 ngancuk.online
 ngaydi.xyz
@@ -89178,6 +89181,7 @@ pristinenaturecourse.com
 pristineused.com
 pristupozhireniya.ru
 prity.org
+priv-mail.com
 priv.beastemail.com
 priv8dns.net
 privacy-mail.top
@@ -91436,6 +91440,7 @@ quetronis.tk
 queuegr.icu
 queuem.com
 queueplan.xyz
+quichebedext.freetcp.com
 quick-mail.cc
 quick-mail.club
 quick-mail.info
@@ -108452,7 +108457,6 @@ tenipen.tk
 tenkkeys.site
 tenmiensieure.com
 tenmin.app
-tennbuilder.com
 tenndoe.com
 tennisportintl.com
 tennisshop.live
