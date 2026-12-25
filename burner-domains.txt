@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261225T1433Z: 128695 domains.
+# Data version 20261225T1534Z: 128680 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -43829,7 +43829,6 @@ fobsos.ml
 fobunbindeel.website
 focallhprj.space
 focavas.info
-foclient.com
 focus-proxy.com
 focus-proxy.net
 focusapp.com
@@ -47516,7 +47515,6 @@ girosgriegozaragoza.com
 girrlowballrush.lol
 girth.xyz
 girtipo.com
-gisella.herbert1818.site
 gishpuppy.com
 gislinghamsilverband.com
 gismoshopping.com
@@ -55338,7 +55336,6 @@ iazhy.com
 ib0ixy.site
 ib48.xyz
 ib49.xyz
-ib4f.com
 ib50.xyz
 ib55.xyz
 ib57.xyz
@@ -62164,7 +62161,6 @@ kemailuo.com
 kemampuan.me
 kemanngon.online
 kematary.ru
-kembangpasir.website
 kembung.com
 kemeneur.org
 kemerhanotel.xyz
@@ -62381,7 +62377,6 @@ kevu.site
 kewrg.com
 kewupy.info
 kexi.info
-kexukexu.xyz
 key--biscayne.com
 key-mail.net
 key2funnels.com
@@ -69456,7 +69451,6 @@ maedys.ru
 maep-ua.org
 maep-unionafricaine.org
 maerdaifuyule0.com
-maerdevol.com
 maerds.ru
 maestrodelaroza.com
 maestroqq.com
@@ -69693,7 +69687,6 @@ mail.atomeca.com
 mail.aws910.com
 mail.backflip.cf
 mail.bentrask.com
-mail.bestoption25.club
 mail.by
 mail.com.vc
 mail.dk16.xyz
@@ -71416,7 +71409,6 @@ masasih.loan
 masbahlil.xyz
 mascarenha.com
 mascarenhaspro.com
-maschinodance.com
 mascpottho.ga
 mascpottho.gq
 mascpottho.ml
@@ -86637,7 +86629,6 @@ pigeonor.com
 pigeonprotocol.com
 piggybankcrypto.com
 piggybankcrypto.net
-piggybankcrypto.org
 piggybankcryptosavings.net
 piggycoins.info
 piggyvest.tech
@@ -91113,7 +91104,6 @@ qqowl.club
 qqpj.org
 qqpstudios.com
 qqq.xyz
-qqqwwwil.men
 qqrss.net
 qqservice.com
 qqspot.com
@@ -92151,7 +92141,6 @@ rajarajut.co
 rajas-grill-athlone.com
 rajaserverpkv.club
 rajasgrill-athlone.com
-rajasoal.online
 rajatalenan.com
 rajatharshada.shop
 rajavivobet.org
@@ -102134,7 +102123,6 @@ smtownv.online
 smtp.11thhourgospelgroup.com
 smtp.24hschool.xyz
 smtp.4445jinsha.com
-smtp.45kti.xyz
 smtp.91sedh.xyz
 smtp.advertmix85.xyz
 smtp.affogatgaroth.com
@@ -102221,7 +102209,6 @@ smtp.productsproz.com
 smtp.ptgurindam.com
 smtp.quebecstart.com
 smtp.raanank.com
-smtp.rabihtech.xyz
 smtp.randomseantheblogger.xyz
 smtp.rapidbeos.net
 smtp.rawscored.com
@@ -117719,7 +117706,6 @@ vincilamusica.shop
 vincitop.com
 vinclub.win
 vincode24.ru
-vinde.ru
 vinder-life.ru
 vineal.xyz
 vinecool.bond
@@ -123901,7 +123887,6 @@ xn--80aaacoue2coi.xn--p1ai
 xn--80aaadcsvqdhbw8a2av3km0d.xn--p1ai
 xn--80aaadgjf4bhpienxlvq.xn--p1ai
 xn--80aaah3bqlqbqf6j.xn--p1ai
-xn--80aaahb7al3ajo.xn--p1ai
 xn--80aaahd5acjjnapdcfjrce0mwg.xn--p1ai
 xn--80aaalgubaobmgdsb3cgc1b.xn--p1ai
 xn--80aaapmrywy.xn--p1ai
