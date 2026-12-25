@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261225T1636Z: 128671 domains.
+# Data version 20261225T1738Z: 128668 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -93957,7 +93957,6 @@ researchmob.com
 researchsafety.org
 researchstage.com
 reseauparlementairegenre.cd
-resellermurah.me
 resellhotel.site
 resellking.ru
 resepantigagal.site
@@ -113272,7 +113271,6 @@ tubeyes.site
 tubi-tv.best
 tubidu.com
 tubidy9.com
-tubruk.trade
 tubzoos.info
 tucash1.icu
 tucita.lat
@@ -115554,7 +115552,6 @@ urcarfresheners.irish
 urchatz.ga
 urdubbc.us
 uredemail.com
-ureee.us
 ureforp.com
 uremno.ga
 uremno.gq
