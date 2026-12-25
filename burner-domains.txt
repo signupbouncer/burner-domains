@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261225T1130Z: 128720 domains.
+# Data version 20261225T1230Z: 128715 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -741,7 +741,6 @@
 100bet.online
 100bet.store
 100bet.xyz
-100beteto.com
 100bets.info
 100bets.pro
 100biz.ru
@@ -750,7 +749,6 @@
 100exchange.ru
 100female.ru
 100guanya.com
-100hot.ru
 100kkk.ru
 100kti.xyz
 100likers.com
@@ -30431,7 +30429,6 @@ customerplaner.online
 customersupportdepartment.ga
 customerwant.com
 customframingby2vets.com
-customice.app
 customizedsolar.com
 customizing225ll.online
 custommaxima.com
@@ -30627,7 +30624,6 @@ cyber-audit.com
 cyber-host.net
 cyber-innovation.club
 cyber-phone.eu
-cyber-punk.ru
 cyber-security-career.com
 cyber-team.us
 cyber-tron.ru
@@ -32381,7 +32377,6 @@ demail3.com
 demalasprontas.net
 demand56.website
 demanddawgs.info
-demandfull.date
 demandrelationship.com
 demandsxz.com
 demantly.xyz
