@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261225T1230Z: 128715 domains.
+# Data version 20261225T1331Z: 128711 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -14022,7 +14022,6 @@ assamsales.com
 assayplate.com
 assecurity.com
 assembleareus.info
-assertiongame.com
 asset-val.com
 assetactech.xyz
 assetaircon.xyz
@@ -43958,7 +43957,6 @@ foodhallimburg.com
 foodhat.net
 foodics.store
 foodiesandiet.com
-foodiesforum.com
 foodinnballyfermot.com
 foodlabelling.info
 foodpre.sbs
@@ -52494,7 +52492,6 @@ hgwdjx.com
 hgxin44.com
 hgxw9k.us
 hgxxsycdj.shop
-hh-ee.com
 hh5608.com
 hh7f.com
 hh8058.com
@@ -63017,6 +63014,7 @@ kiss1688.com
 kiss918bet.info
 kiss918vip.com
 kissgy.com
+kisshq.com
 kissicicle.club
 kissmum.store
 kissmyapps.store
@@ -63609,7 +63607,6 @@ konkursoteka.com
 konno.tk
 konnyaku.ml
 konoha.asia
-konsept.ru
 kontak-whats.app
 kontaktniy-centr.ru
 kontanr1.pl
@@ -71020,7 +71017,6 @@ mapadeavellaneda.com
 mapadebuenosaires.com
 mapadeconocimiento.info
 mapadels.info
-mapadeonce.com
 mapamayas.info
 mapark.website
 mapfnetpa.gq
@@ -80724,6 +80720,7 @@ nurturemeal.site
 nurturenatureshop.com
 nurturingrecipes.com
 nurularifin.art
+nurumassager.com
 nuruvi.com
 nusabet.info
 nusamart.site
@@ -111444,7 +111441,6 @@ top4bum.com
 top4butt.com
 top50.cd
 top5heelinsertscom.com
-top5news.fun
 top5rating.org
 top5znakomstv.space
 top777.site
