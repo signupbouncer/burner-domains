@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261225T1331Z: 128711 domains.
+# Data version 20261225T1433Z: 128695 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -10249,7 +10249,6 @@ aimupset.com
 ainbz.com
 aineapi.com
 ainebalara.com
-aing.tech
 ainixx.xyz
 aink.gq
 aink.ml
@@ -28143,7 +28142,6 @@ combrotech77rel.gq
 combustore.co
 comcapfactoring.org
 comdotslashnet.com
-come-on-day.pw
 comebacktere.site
 comeclosertojesus.com
 comectrix.com
@@ -29642,7 +29640,6 @@ cremasmediterraneas.com
 cremcalsult.cf
 cremcalsult.gq
 cremcalsult.tk
-creo.site
 creou.dev
 crepeau12.com
 cresquiju.cf
@@ -31888,7 +31885,6 @@ ddlg.info
 ddllkg.info
 ddload3.xyz
 ddlre.com
-ddmail.win
 ddmotos.com
 ddnkinvestglobal.com
 ddns.ml
@@ -42081,7 +42077,6 @@ feljackpun.cf
 feljackpun.ga
 feljackpun.ml
 feljackpun.tk
-fellow-me.pw
 fellowtravelers.com
 felmoca.best
 felpega.cf
@@ -52702,7 +52697,6 @@ highpointspineandjoint.com
 highprice.store
 highregardmerchantprocessing.com
 highroller.ninja
-highsite.store
 highsouvro.tk
 highspace.store
 highspeedt.club
@@ -63030,7 +63024,6 @@ kitchenanddining.company
 kitchenbloom.lol
 kitchencraft39.ru
 kitchenjudo.com
-kitchenlean.fun
 kitchenplatforms.com
 kitchensandbaths-clients.com
 kitchenshop.futbol
@@ -69600,7 +69593,6 @@ maharadg.ru
 maharajahtakeaway.com
 mahatqeo.online
 mahazai.com
-mahiidev.site
 mahinaaah.ml
 mahjonggameadventure.com
 mahjonggplayzone.com
@@ -75162,7 +75154,6 @@ moodleworkplace.info
 moodleworkplace.org
 moodmatter.buzz
 moodyone.store
-mooecofficail.club
 moogtones.com
 moogtrailerparts.shop
 mooiamsterdamevents.online
@@ -76857,7 +76848,6 @@ mykem.ru
 mykickassideas.com
 mykonosbet17.com
 mykqsp.shop
-mylapak.info
 mylaserlevelguide.com
 mylastdomainname.cf
 mylastdomainname.ga
@@ -80864,7 +80854,6 @@ nwyorkpass.com
 nwytg.com
 nwytg.net
 nwz6q5.us
-nx-mail.com
 nx1.de
 nx1.us
 nx365.net
@@ -83735,7 +83724,6 @@ outlook.sbs
 outlooka.ml
 outlookapp.tech
 outlookbox.me
-outlookkk.online
 outlookpro.net
 outlooks.bond
 outlooks.media
@@ -88524,7 +88512,6 @@ ppx225.com
 ppx237.com
 ppx240.com
 ppx299.com
-ppymail.win
 pq6fbq3r0bapdaq.cf
 pq6fbq3r0bapdaq.ga
 pq6fbq3r0bapdaq.gq
@@ -102295,7 +102282,6 @@ smtp.xilinous.xyz
 smtp.yahoa.top
 smtp.yonaki.xyz
 smtp.yourbrandsites.com
-smtp.yourssecuremail.com
 smtp.zdpuppyiy.com
 smtp2-dein-shop.accountant
 smtp6-dein-shop.accountant
@@ -106603,7 +106589,6 @@ system-2123.com
 system-2125.com
 system-765.info
 system-962.com
-system-962.org
 system-sicherung-nutzer-pruefung-2356442-ssl-save.ru
 system573.org
 systematicians.com
@@ -112695,7 +112680,6 @@ trindepcomm.gq
 trindepcomm.ml
 trindepcomm.tk
 tringle.online
-trinidad.nyc
 trinilive.com
 trinity.com
 trinityfellowshipchurches.org
