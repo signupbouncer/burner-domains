@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261224T1910Z: 128720 domains.
+# Data version 20261225T0016Z: 128716 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -18860,7 +18860,6 @@ bgyfr.anonbox.net
 bgyiacczy.top
 bgzbbs.com
 bh4qt.anonbox.net
-bh5zr.anonbox.net
 bhadoomail.com
 bhag.us
 bhakti-tree.com
@@ -62144,7 +62143,6 @@ kek.institute
 kekita.com
 kekote.xyz
 keks.page
-kelangthang.com
 kelantanfresh.com
 kelasio.website
 kelebekcorap.xyz
@@ -103784,7 +103782,6 @@ sporthitmilkt.ru
 sporthitrockt.ru
 sporthittutcrown.ru
 sporthittutmilk.ru
-sportifyku.me
 sportingbit.com
 sportinize.icu
 sportiotdyhvmeste.ru
@@ -124876,7 +124873,6 @@ xunfood.com
 xunika.uk
 xunixiaozhan.com
 xunlei.ml
-xuongdam.com
 xuora.com
 xupace.info
 xuseca.cloud
