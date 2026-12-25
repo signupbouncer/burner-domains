@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261225T1534Z: 128680 domains.
+# Data version 20261225T1636Z: 128671 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -42918,7 +42918,6 @@ fiordivegan.com
 fiqueisemdividas.com
 fir.hk
 fira.my
-firamax.club
 firasbizzari.com
 firatsari.cf
 firatsari.ga
@@ -62576,7 +62575,6 @@ khoigame.com
 khoiho.com
 khoinghiephalong.com
 khoke.nl
-khongsocho.xyz
 khonick69.com
 khonicksieure.com
 khorinis.org
@@ -84360,7 +84358,6 @@ paito.news
 paito.ninja
 paiucil.com
 pajamaprofits.com
-pajarillamail.club
 pajazzos.online
 pajjys.com
 pak-ab.company
@@ -87247,7 +87244,6 @@ plantbasedvaccines.com
 plantcab.xyz
 plantcarbs.com
 plantchocolate.com
-plantcream.com
 planteralatt.nu
 planteralatt.se
 plantfashion.com
@@ -95534,7 +95530,6 @@ roskaltprec.ga
 roskaltprec.ml
 roskaltprec.tk
 roslit.pro
-roslit.site
 rosmillo.com
 rosnefl.ru
 rospravosudie.info
@@ -102553,7 +102548,6 @@ socialtalker.com
 socialtrash.online
 socialtroopers.com
 socialventuresglobal.com
-socialviplata.club
 socialxbounty.info
 sociative.xyz
 sociefan.com
@@ -106574,7 +106568,6 @@ syssnaapbet.xyz
 systechmail.com
 system-2123.com
 system-2125.com
-system-765.info
 system-962.com
 system-sicherung-nutzer-pruefung-2356442-ssl-save.ru
 system573.org
@@ -120105,7 +120098,6 @@ webfilm.online
 webfin.top
 webfreemanual.asia
 webgameawards.com
-webgamesclub.com
 webgenic.online
 webgirlsinternational.com
 webgmail.info
@@ -126562,7 +126554,6 @@ youw88.com
 youweb.solutions
 youwillenjoythis.com
 youwinbahis.info
-youwinhair.com
 youwinturkiye.info
 youxi.moe
 youxi88.club
