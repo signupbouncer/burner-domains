@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261225T1738Z: 128668 domains.
+# Data version 20261225T1841Z: 128667 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -124695,7 +124695,6 @@ xsbetter20.xyz
 xsbyby.com
 xscrape.com
 xsdolls.com
-xsecrt.com
 xsellize.xyz
 xseo.forum
 xsgb2v.host
