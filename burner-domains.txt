@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261225T1941Z: 128666 domains.
+# Data version 20261226T0049Z: 128666 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -8149,6 +8149,7 @@
 a--i.top
 a-1.site
 a-action.ru
+a-ay.com
 a-b.co.za
 a-bc.net
 a-cottage.ru
@@ -24649,6 +24650,7 @@ catanybooks.site
 catanyfiles.site
 catanytext.site
 cataratafortuna.com
+catastrophically.online
 cataumetclubcamp.com
 catawesomebooks.site
 catawesomefile.site
@@ -62570,7 +62572,6 @@ khoahochot.com
 khoantuta.com
 khoatoo.net
 khocongnghe.net
-khoigame.com
 khoiho.com
 khoinghiephalong.com
 khoke.nl
@@ -75928,6 +75929,7 @@ mtdalmshouse.fitness
 mtdalmshouse.uk
 mtdog.xyz
 mte5.net
+mtfmi.anonbox.net
 mtgbvfxn.com
 mthalfpricelistings.com
 mtlcz.com
@@ -91083,7 +91085,6 @@ qqipgthtrlm.gq
 qqipgthtrlm.ml
 qqipgthtrlm.tk
 qqj84n.us
-qqjpd.anonbox.net
 qqketua.com
 qqkronos.com
 qqmahir.com
@@ -103536,7 +103537,6 @@ spicesncurry.com
 spicethainj.com
 spick.club
 spicy-grill-kebabish.com
-spicy.photo
 spicybites-clonmel.com
 spicycartoons.com
 spicyhutindian.com
