@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261226T0858Z: 128665 domains.
+# Data version 20261226T1000Z: 128659 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -34251,7 +34251,6 @@ diziizle.tube
 dizinmarket.online
 dizinmarket.xyz
 dizy.gay
-dizymail.com
 dizz.website
 dizzydesigngirl.com
 dj5882.com
@@ -38047,7 +38046,6 @@ eligou.store
 elijahgray.pro
 eliksir.foo
 elilind.info
-elimam.org
 elimidebtconsultants.com
 eliminategout.com
 eliminatetrend.info
@@ -38582,7 +38580,6 @@ emiratestravelslk.com
 emiratiacpro.xyz
 emiratirepairs.xyz
 emirmail.ga
-emiro.ru
 emissarycsr.com
 emisser.ru
 emitirfacil.com
@@ -63961,7 +63958,6 @@ kromeem.com
 kromosom.ml
 krompakan.xyz
 krone-24.ru
-kronedigits.ru
 kronen-zeitung.site
 kronoparkenspizzeria.se
 kross-outlets.ru
@@ -76267,7 +76263,6 @@ musictracker.ru
 musicvideo.africa
 musicyou.tube
 musiiday.com
-musikayok.ru
 musikprojektet.se
 musikqqpoker.com
 musiku.studio
@@ -82440,7 +82435,6 @@ oneshot63.com
 onesiewereld.online
 onesixdevelopments.com
 onesjoy.com
-onespeles.ru
 onestarlight.xyz
 onestepaboveclean.org
 onestepgpt.tech
