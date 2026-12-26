@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261226T1000Z: 128659 domains.
+# Data version 20261226T1100Z: 128658 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -51666,7 +51666,6 @@ hdc9.us
 hdcp345.com
 hdcp456.com
 hdcroom.us
-hdcvolosy.ru
 hdczu7uhu0gbx.cf
 hdczu7uhu0gbx.ga
 hdczu7uhu0gbx.gq
