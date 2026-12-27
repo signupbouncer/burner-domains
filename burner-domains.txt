@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261227T0922Z: 128657 domains.
+# Data version 20261227T1227Z: 128659 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -38729,7 +38729,6 @@ emule.cf
 emule.ga
 emule.gq
 emuvig.us
-emuwarez.com
 emvil.com
 emvnf.live
 emvr.net
@@ -41315,6 +41314,7 @@ famisanar.com
 fammix.com
 famousfamigliauae.com
 famoustwitter.com
+fampec.com
 famsend.com
 famsunny.com
 famytown.club
@@ -57668,6 +57668,7 @@ invistechitsupport.com
 inviteevbzw.email
 invitepal.com
 invizair.com
+invoicing.page
 involvementpractice.com
 invopeo.org
 invql.com
@@ -120415,6 +120416,7 @@ wencyphrasepedia.com
 wenders.online
 wenders.shop
 wenders.world
+wenders.xyz
 wendyalper.net
 wendyalper.org
 wendygoodhealthblog.com
