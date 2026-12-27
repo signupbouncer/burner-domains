@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261227T1227Z: 128659 domains.
+# Data version 20261227T2139Z: 128661 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -8467,6 +8467,7 @@ aasgashashashajh.gq
 aaskin.fr
 aaspeptide.com
 aastabettingsnupp.xyz
+aatch.net
 aautostabilbetsnup.xyz
 aavaceroo.site
 aayulifesciences.com
@@ -56202,6 +56203,7 @@ illistnoise.com
 illnessth.com
 illubd.com
 illumbolighus.com
+illuminatedmotion.com
 illuminatist.best
 ilmadia.site
 ilmiogottino.com
@@ -95514,7 +95516,6 @@ roseofwind.ru
 rosepokers.com
 rosequartzglow.beauty
 rosetrimmers.com
-rosewoodguild.com
 roshaveno.com
 rosiemorton.buzz
 roskaltprec.cf
@@ -104598,6 +104599,7 @@ stels26.ru
 stemcca123.xyz
 stemfor.ru
 stemmly.com
+stempmail.com
 stemsurgery.com
 stendsad.gq
 stenglertv.com
