@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261227T0013Z: 128654 domains.
+# Data version 20261227T0922Z: 128657 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -20450,6 +20450,7 @@ bmteach.info
 bmtjokqa.shop
 bmtrestoration.com
 bmtx47.com
+bmut.nl
 bmvak.anonbox.net
 bmvcfp.us
 bmw-ag.cf
@@ -45549,6 +45550,7 @@ fyov.email
 fyronex.cfd
 fytbkx.icu
 fyvdetayq.cf
+fyvqy.anonbox.net
 fyvznloeal8.cf
 fyvznloeal8.ga
 fyvznloeal8.gq
@@ -52989,6 +52991,7 @@ hjgh545rghf5thfg.gq
 hjhs777.com
 hjhvj.beer
 hjios.us
+hjirnbt56g.xyz
 hjkcfa3o.com
 hjkhgh6ghkjfg.ga
 hjkkb.host
@@ -91395,7 +91398,6 @@ quetronis.tk
 queuegr.icu
 queuem.com
 queueplan.xyz
-quichebedext.freetcp.com
 quick-mail.cc
 quick-mail.club
 quick-mail.info
@@ -124648,6 +124650,7 @@ xqzsale.top
 xr232.com
 xrap.de
 xrbsgv.us
+xrealitygateway.com
 xreiesx.club
 xrerlf.us
 xret.com
