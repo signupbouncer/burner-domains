@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261226T1302Z: 128657 domains.
+# Data version 20261227T0013Z: 128654 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -15686,7 +15686,6 @@ b374fkbz.buzz
 b38oa.com
 b397myqg.buzz
 b3apn.anonbox.net
-b3cev.anonbox.net
 b3duvn.us
 b3ed96a.club
 b3j3z.anonbox.net
@@ -56337,7 +56336,6 @@ imdisappointed.com
 imecjunior.org
 imeil.tk
 imelhouse.co
-imeng.store
 imerchantinternational.com
 imeretinskiyhotel.ru
 imerys-indonesia.com
@@ -57151,7 +57149,6 @@ inmisli.gq
 inmisli.ml
 inmisli.tk
 inmobis.ru
-inmolaryx.es
 inmoldtech.ru
 inmolilla.biz
 inmonorsk.com
@@ -82418,6 +82415,7 @@ oneoffmail.com
 onepack.systems
 onepageaway.live
 onepageaway.org
+onepay.cyou
 onepays.club
 onepiece-vostfr.stream
 oneplan.pics
@@ -110085,7 +110083,6 @@ thuducnhadat.com
 thuehost.net
 thuelike.net
 thueotp.net
-thuexedulichhanoi.com
 thuexemay.top
 thug.pw
 thuguimomo.ga
