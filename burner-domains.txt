@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261228T1603Z: 128633 domains.
+# Data version 20261228T1704Z: 128630 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -58925,7 +58925,6 @@ jadewind.cyou
 jadewood.cyou
 jadezenith.bond
 jadikedi.club
-jadiraja.com
 jadku.icu
 jadwalbola.link
 jaeinkspeaks.com
@@ -75621,7 +75620,6 @@ mrblacklist.gq
 mrcaps.org
 mrcasino25.com
 mrcheannko45k.io.vn
-mrchinh.com
 mrclipper.com
 mrcoolbro16.gq
 mrcraftyconsultant.com
@@ -84003,7 +84001,6 @@ ozsoymesrubat.online
 ozsoymesrubat.xyz
 oztasmermer.com
 oztemizlikmalzemeleri.xyz
-ozumz.com
 ozuturkisg.com
 ozuygunemlak.com
 ozvmail.com
