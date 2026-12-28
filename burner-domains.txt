@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261228T1501Z: 128644 domains.
+# Data version 20261228T1603Z: 128633 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -64221,7 +64221,6 @@ kunghourpa.ga
 kunghourpa.tk
 kungsaotylab.com
 kungshuma.com
-kunimedesu.com
 kunitzsch-kfz-service.de
 kunrong.info
 kunseller.top
@@ -72715,7 +72714,6 @@ mepf1zygtuxz7t4.ga
 mepf1zygtuxz7t4.gq
 mepf1zygtuxz7t4.ml
 mepf1zygtuxz7t4.tk
-mephistore.co
 mepost.pw
 meprorlai.com
 mepubnai.cf
@@ -74086,7 +74084,6 @@ mitsubishi2.ml
 mitsubishi2.tk
 mittidikhushboo.com
 mittrykte.se
-mituvn.com
 miucce.com
 miumiubags.site
 miupdates.org
@@ -76960,7 +76957,6 @@ myonevanillaus.com
 myonlinemobilesubapplication.site
 myopang.com
 myotpp.xyz
-myoverlandtandberg.com
 myp2p.cd
 mypacks.net
 mypadestates.com
@@ -84488,7 +84484,6 @@ pandorabet95.com
 pandoramaps.com
 pandoraorderonline.com
 pandorasboxproductions.org
-pandostore.co
 pandtrk.site
 panduanliga88.com
 pandushka.info
@@ -96535,7 +96530,6 @@ rvjtudarhs.ga
 rvjtudarhs.gq
 rvjtudarhs.ml
 rvjtudarhs.tk
-rvkazino.com
 rvneous.com
 rvrentalsatlanta.org
 rvrentalsinatlanta.com
@@ -98677,7 +98671,6 @@ seawgame168.com
 seawgame66.com
 seawgame77.com
 seawgame88.com
-seawgame99.com
 seaworld.asia
 seazrem.com
 sebastanoperero.com
@@ -106553,7 +106546,6 @@ systemcart.systems
 systemchange.me
 systemcloud.me
 systeminfo.club
-systemnet.club
 systemoases.com
 systempete.site
 systemslender.com
@@ -114346,7 +114338,6 @@ uchan.lat
 uchasim.shop
 uchastiesro.xyz
 uchiyazik.ru
-ucho.top
 ucibackoffice.com
 ucibingslamet.art
 ucitelka.info
@@ -119555,7 +119546,6 @@ warcandde.gq
 warcandde.ml
 warcraftwallpapers.com
 wardbroscarpet.com
-wardcabinetworks.com
 wardenrant.com
 wardlile.cf
 wardlile.ga
@@ -121777,7 +121767,6 @@ woofbtqw.ru
 woofee.ru
 woofgl.email
 woofidog.fr.nf
-wooh.site
 woojun.com
 wooljumper.co.uk
 woolki.xyz
