@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261228T0044Z: 128660 domains.
+# Data version 20261228T1159Z: 128664 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -10246,6 +10246,7 @@ aimetrics.co
 aimexico.xyz
 aimhire.me
 aimodel.xyz
+aimserv.com
 aimupset.com
 ainbz.com
 aineapi.com
@@ -17013,7 +17014,6 @@ bbmtl.anonbox.net
 bbn.cloud
 bborddd.live
 bbov9y.us
-bboygarage.com
 bboys.fr.nf
 bbpsc.anonbox.net
 bbq-nation.net
@@ -19196,6 +19196,7 @@ bigtoken.cryptolovers.id
 bigtonehorsens.com
 bigtuyul.me
 bigtw.at
+bigvalleybingo.com
 bigvalleydesign.com
 bigvietnam.online
 bigwhoop.co.za
@@ -58180,6 +58181,7 @@ ismykek.xyz
 ismyspecialist.com
 isnapbet2020.xyz
 isobelcarter.buzz
+isocar.ru
 isochor.site
 isocials.online
 isolationideas.info
@@ -62863,6 +62865,7 @@ kings-chance.com
 kings-game.ru
 kings-garden-dublin.com
 kings33.com
+kingsbbq.biz
 kingsbeachclub.com
 kingsbythebay.com
 kingschancecampaign.net
@@ -73370,6 +73373,7 @@ micronews.debian.org
 micronti.xyz
 micropaleontologies453wm.online
 micropaleontology867pf.online
+micropanier.com
 micropaste.com
 micros-solutions.live
 microsaledirect.com
