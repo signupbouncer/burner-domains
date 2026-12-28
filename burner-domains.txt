@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261228T1159Z: 128664 domains.
+# Data version 20261228T1300Z: 128663 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -1484,7 +1484,6 @@
 1aujk9.host
 1ayj8yi7lpiksxawav.cf
 1ayj8yi7lpiksxawav.ga
-1ayj8yi7lpiksxawav.gq
 1ayj8yi7lpiksxawav.ml
 1ayj8yi7lpiksxawav.tk
 1bahisno1.com
