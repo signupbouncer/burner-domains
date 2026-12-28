@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261228T1401Z: 128660 domains.
+# Data version 20261228T1501Z: 128644 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -6629,7 +6629,6 @@
 813zf.com
 81462.site
 81512c.com
-816206.com
 816qs.com
 8179927.com
 8187222.com
@@ -11307,7 +11306,6 @@ almostfamous.it
 almostic.ru
 almovie.info
 almresort-nassfeld.info
-almubaroktigaraksa.com
 alneboklima.com
 alnewcar.co.uk
 alnieser.cf
@@ -12149,7 +12147,6 @@ andwe.site
 andweightlosshelpsok.live
 andwl.us
 andyes.net
-andynugraha.net
 andysairsoft.com
 andywestphotography.com
 andyx.com
@@ -12430,7 +12427,6 @@ anonmails.de
 anonmart.com
 anonpop.com
 anonsocks.xyz
-anontee.com
 anonymagic.icu
 anonymail.dk
 anonymbox.com
@@ -26887,7 +26883,6 @@ clashcasts.com
 clashkings.ru
 clashlive.com
 clashofclanshackdeutsch.xyz
-clashroyale-br.com
 clashybomby.xyz
 clasicoloto.ru
 clasponoti.gq
@@ -31830,7 +31825,6 @@ dcndiox5sxtegbevz.ml
 dcndiox5sxtegbevz.tk
 dcnlive.com
 dcodesign.com
-dcom.space
 dcomp.lat
 dconpla.biz
 dcpa.net
@@ -40110,7 +40104,6 @@ euwettensy.info
 eux6oep.space
 ev-ee.com
 ev-mc.ru
-ev1.nl
 evacuator-bronnitcy.ru
 evaelfie.mobi
 evafan.com
@@ -41559,7 +41552,6 @@ fashionturktv.com
 fashionturktv.info
 fashionturktv.org
 fashond.com
-fask1300.info
 faskoss.website
 fasl4kas3.site
 faspoto.ga
@@ -46246,7 +46238,6 @@ gayluspjex.ru
 gaymail2020.com
 gaymoskva.net
 gaynewworkforce.com
-gayoranges.com
 gayrimenkuluniversitesi.com
 gaytag.club
 gayun.lat
@@ -48506,7 +48497,6 @@ gonationmedia.com
 goncangan.com
 gonde.lat
 gondiel.space
-gondskumis69.me
 gone-fishing.xyz
 gonebox.email
 gonemobilebootcamp.com
@@ -62508,7 +62498,6 @@ khachsankimngan.com
 khachsanthanhhoa.com
 khada.vn
 khadem.com
-khafaga.com
 khagate.xyz
 khaibn.com
 khaihoansk86.click
@@ -74571,7 +74560,6 @@ mobilex.sbs
 mobilf.site
 mobilg.site
 mobilh.site
-mobilhondasidoarjo.com
 mobiliddaa21.com
 mobiliddaakayit.com
 mobility.camp
@@ -76995,7 +76983,6 @@ mypethealh.com
 mypetsrecipes.com
 myphantomemail.com
 myphototimeline.com
-mypietergroup.com
 mypieteronline.com
 mypilotsupply.com
 mypiratebay.site
@@ -106930,7 +106917,6 @@ taicaiwang.xyz
 taichinh.icu
 taifapclub.online
 taigomail.ml
-taijic.com
 taijimelbourne.com
 taikhoanao.tk
 taikhoanfb.xyz
@@ -109442,7 +109428,6 @@ themidwood-sg.com
 themigration.us
 themillionairenetworkmarketer.com
 themindfullearningpath.com
-themindsui.com
 theminimarriage.com
 theminimumviableteam.com
 theminoritymarketplace.com
@@ -111533,7 +111518,6 @@ toppcuttaz.net
 toppeak.asia
 toppenishhospital.com
 topphouse.ru
-toppieter.com
 topplase-es.site
 topplayers.fun
 toppling.com
