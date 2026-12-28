@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261227T2139Z: 128661 domains.
+# Data version 20261228T0044Z: 128660 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -12959,6 +12959,7 @@ appreeciate.com
 appremiums.pro
 apprisens.monster
 apprit.live
+approich.com
 approvaljmz.email
 approvedbydrew-marketing.com
 approvedfireextinguishers.com
@@ -31066,7 +31067,6 @@ dailydodger.net
 dailyflats.org
 dailygaja.com
 dailyideas.me
-dailyjoa.com
 dailyjp4.club
 dailyladylog.com
 dailylaunchoffers.com
@@ -32217,6 +32217,7 @@ defvit.com
 defyournumber.com
 degap.fr.nf
 degar.xyz
+degetul.com
 degradedfun.net
 degreesofseperationtoday.com
 degrowlight.com
@@ -71864,7 +71865,6 @@ mayposre.ml
 mayposre.tk
 mayre.shop
 maysipo.gq
-maytinhvinhlong.info.vn
 maz-gaminas.ru
 maz-ot-psoriaza.ru
 mazadaa.com
@@ -85137,7 +85137,6 @@ pay-pals.ga
 pay-pals.ml
 pay-pals54647.cf
 pay-pals5467.ml
-pay-pp.top
 pay.rentals
 pay.tj
 pay2-pay-s.top
@@ -88431,7 +88430,6 @@ pp98.gq
 pp98.ml
 pp98.tk
 pp9vdr0.ddnsfree.com
-ppaa.help
 ppabldwzsrdfr.cf
 ppabldwzsrdfr.ga
 ppabldwzsrdfr.gq
@@ -92834,6 +92832,7 @@ realinvites.com
 realistiskamassagestavar.se
 realit.co.in
 reality-concept.club
+realityreal.online
 realityshowtees.com
 realizerecords.net
 realjoe1.ru
@@ -95315,7 +95314,6 @@ rogerleighton.com
 rogermorerocks.com
 rogerwisor.com
 rogge.best
-roghv.anonbox.net
 rogpasimp.cf
 rogpasimp.ga
 rogpasimp.gq
@@ -95499,7 +95497,6 @@ rose-garden-finglas.com
 rose-law.biz
 rose2.ga
 roseas.tk
-roseau.me
 rosebear21.ru
 rosebearmylove.ru
 rosegarden-chinese.com
@@ -123187,6 +123184,7 @@ xhamsterxxx.club
 xhanimatedm.com
 xhcav.top
 xhcbtduey.shop
+xhcpp.anonbox.net
 xhd09.us
 xhfc6m.us
 xhhc123.com
@@ -126667,6 +126665,7 @@ ysbnkz.com
 ysc.co.in
 yscape.net
 ysdsmail.com
+ysdsmail.site
 ysfuddr.top
 ysgdjd.fun
 ysgjzhjeos6f.best
