@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261228T1300Z: 128663 domains.
+# Data version 20261228T1401Z: 128660 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -47303,7 +47303,6 @@ gifchat.info
 gifenix.com.mx
 gifexpress.com
 gifjlc.tokyo
-gifletter.com
 gifmoe.com
 gifora.com
 gift-2020.site
@@ -55326,7 +55325,6 @@ iaptkapkl53.tk
 iassafety.com
 iastabettingsnupp.xyz
 iat6.icu
-iatarget.com
 iatcoaching.com
 iauhscqw.site
 iautostabilbetsnup.xyz
@@ -58917,7 +58915,6 @@ jacops.art
 jacquaknga.online
 jacquardcurtain.com
 jacquelhouse.co
-jacquelx.com
 jacques-thomann.com
 jacquestorres.com
 jad32.cf
