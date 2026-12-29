@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261229T0923Z: 128630 domains.
+# Data version 20261229T1023Z: 128628 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -107116,7 +107116,6 @@ tammysellslawton.com
 tamo.my.id
 tamoxifen.website
 tampaautoaccidentlawyers.com
-tampabaycoalition.com
 tampabayluxuryagent.com
 tampabayrealtypro.com
 tampabraininjuryattorney.com
@@ -120386,7 +120385,6 @@ wencyphrasepedia.com
 wenders.online
 wenders.shop
 wenders.world
-wenders.xyz
 wendyalper.net
 wendyalper.org
 wendygoodhealthblog.com
