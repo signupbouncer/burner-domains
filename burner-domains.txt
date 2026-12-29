@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261229T1833Z: 128626 domains.
+# Data version 20261229T2241Z: 128625 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -3588,7 +3588,6 @@
 3milyoner365.com
 3movierulzz.club
 3mwdev.com
-3mx.biz
 3ndbw8.host
 3nn0y.site
 3ntiqo.info
