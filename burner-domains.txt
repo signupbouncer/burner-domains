@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261228T1805Z: 128628 domains.
+# Data version 20261229T0010Z: 128626 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -15721,7 +15721,6 @@ b4l3v.anonbox.net
 b4nv.us
 b4piu.anonbox.net
 b4pp7.anonbox.net
-b4sf2.anonbox.net
 b4top.tk
 b4uc7.anonbox.net
 b4umxf.us
@@ -42294,7 +42293,6 @@ ffps.fun
 ffsmortgages.com
 fft-mail.com
 fftjxfxn.shop
-fftube.com
 ffuqzt.com
 ffwebookun.com
 ffwy.xyz
