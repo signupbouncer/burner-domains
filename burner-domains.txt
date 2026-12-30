@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261229T2241Z: 128625 domains.
+# Data version 20261230T0043Z: 128621 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -1468,6 +1468,7 @@
 19pink.com
 19q.ru
 1abvote.com
+1ac.xyz
 1adir.com
 1afbwqtl8bcimxioz.cf
 1afbwqtl8bcimxioz.ga
@@ -13633,7 +13634,6 @@ artworkltk.com
 artxx.ga
 artymarket.ru
 arudi.ru
-arugy.com
 arumibachsin.art
 arunachalnews.com
 arur01.tk
@@ -15785,7 +15785,6 @@ b6xufbtfpqco.ml
 b6xufbtfpqco.tk
 b6yql.anonbox.net
 b6yule.biz
-b6zel.anonbox.net
 b6zui.anonbox.net
 b706jhka.buzz
 b720skck.buzz
@@ -16388,6 +16387,7 @@ bamaci.com
 bamastangguy.com
 bambase.com
 bambasmujer.com
+bambi.moe
 bambibaby.shop
 bambibutik.xyz
 bambius.com
@@ -28190,6 +28190,7 @@ comlive.ga
 comlive.gq
 comlive.ml
 comlive.tk
+commaence.com
 commande-sp.com
 comments2g.com
 commentstache.com
@@ -45985,7 +45986,6 @@ gaming90.org
 gamingday.com
 gamingpromo.com
 gaminoageny.com
-gamintor.com
 gamisfolia.com
 gammageandburnham.com
 gammageburnham.com
@@ -47597,6 +47597,7 @@ gjysaw.info
 gjyuqd.us
 gk-konsult.ru
 gk.digitisebd.xyz
+gk2te.anonbox.net
 gkcgrp.com
 gkcmds.fun
 gkcmfk.fun
@@ -70283,7 +70284,6 @@ mailsucker34.tk
 mailsugo.buzz
 mailsuppress.com
 mailswing.forum
-mailswing.xyz
 mailsys.site
 mailt.net
 mailt.top
@@ -72482,7 +72482,6 @@ meken.ru
 mekongchurchtown.com
 mekongheritage.net
 mekqh.eu.cc
-mekuron.com
 meladinpore.shop
 melancholly.info
 melanierolish.com
@@ -75964,7 +75963,6 @@ muathegame.com
 muaviagiare.com
 mubamen.tk
 mubby.ml
-mucate.com
 mucbvhxt.shop
 much-hyped.club
 muchami.ga
@@ -77963,7 +77961,6 @@ ncseculogin.info
 ncstore.email
 ncstore.me
 ncstorms.com
-nctime.com
 nctlab.ru
 nctm.de
 ncxunaxu.shop
@@ -105116,7 +105113,6 @@ strongerwomanlabs.com
 strongerwrist.com
 stronghvactech.xyz
 strongmaintenance.xyz
-strongnutricion.es
 strongpeptides.net
 strongpesny.ru
 strongsvilleapartments.com
