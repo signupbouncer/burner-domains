@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261230T0953Z: 128620 domains.
+# Data version 20261230T1054Z: 128618 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -47483,7 +47483,6 @@ girlgear.us
 girlkiss.site
 girlmail.win
 girlmanss.info
-girlmogulmagazine.com
 girlncool.com
 girlorgy.site
 girlpower2022.com
@@ -86034,7 +86033,6 @@ pesele.gq
 pesele.ml
 peskdr.com
 pesna.com
-pesnibeez.ru
 pesowuwzdyapml.cf
 pesowuwzdyapml.ga
 pesowuwzdyapml.gq
