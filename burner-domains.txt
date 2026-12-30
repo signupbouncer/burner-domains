@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261230T0043Z: 128621 domains.
+# Data version 20261230T0953Z: 128620 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -21812,8 +21812,6 @@ brilliantignite.com
 brilliantinventory.com
 brilliantledger.com
 brilliantnews.live
-brilliantstarsschool.com
-brilliantstarsschool.net
 brillionhistoricalsociety.com
 brillmed.com
 brilov.com
@@ -52061,7 +52059,6 @@ helpcryptocurrency.com
 helpcustomerdepartment.ga
 helpdesks-support.com
 helpemails.com
-helperv.net
 helpforblood.com
 helpfored.club
 helpformyreactivedog.com
@@ -102885,6 +102882,7 @@ sony4d.best
 sony4d.xyz
 sonybet.live
 sonyclub.online
+sonytoto.org
 soodbet.site
 soodbt.club
 soodmail.com
@@ -125228,6 +125226,7 @@ y1zwny.us
 y20acz.com
 y20pq.site
 y20pt.site
+y2d.xyz
 y2emu.us
 y2kpz7mstrj.cf
 y2kpz7mstrj.ga
