@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261231T1423Z: 128658 domains.
+# Data version 20261231T1524Z: 128649 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -24082,7 +24082,6 @@ canthhogem.ml
 canthhogem.tk
 cantikbet88.com
 cantikmanja.online
-canton-fair.ru
 cantondoctors.com
 cantonwaterford.com
 cantozil.com
@@ -26509,7 +26508,6 @@ cihuy.net
 cikamalls.site
 cikhuh.us
 cikmaotomotorlari.xyz
-cikuh.com
 cikveyika.com
 cileepen.cf
 cileepen.ga
@@ -29752,7 +29750,6 @@ cromelet.ga
 cromelet.gq
 cromelet.tk
 cron.black
-cron.network
 cronostv.site
 cronot.my.id
 cronx.com
@@ -32171,7 +32168,6 @@ deepsongshnagu.com
 deepsouthclothingcompany.com
 deepstore.site
 deepstore.space
-deepthroat.monster
 deepttoiy.cf
 deepvpn.site
 deepvpn.space
@@ -33594,7 +33590,6 @@ dignityhealthazcancer.biz
 digsandcribs.com
 digsignals.com
 digstaug.org
-digumo.com
 dihistores.site
 dihuantech.com
 diialine.ru
@@ -35049,6 +35044,7 @@ donnyandmarietour.com
 donnyboypony.com
 donnybrook-fair-d4.com
 donnystiefel.com
+donoboz.ru
 donor-penza.ru
 donorfr.xyz
 donorfro.xyz
@@ -40063,7 +40059,6 @@ euroallsports.org.uk
 euroaromalab.org
 eurobail.com
 eurobenchmark.net
-eurobits.biz
 eurobrazilcorretora.com
 eurocasinos.biz
 eurochocolate.club
@@ -40807,7 +40802,6 @@ f-neyrosystem.ru
 f-oproz.ru
 f-response.net
 f-response.org
-f-wheel.com
 f.ishanavasthi.co.in
 f00d-network.com
 f0ae7.club
@@ -46444,7 +46438,6 @@ geedeehewstone.me
 geedt.icu
 geek-poster.ru
 geekale.com
-geekcheatsheets.com
 geekchiccouture.com
 geekforex.com
 geekhack.network
@@ -50944,7 +50937,6 @@ handy-controls.businessllcflorida.com
 handydou.host
 handymandubaimarina.xyz
 handymanfestivalcity.xyz
-handymansecrets.com
 handysca.xyz
 handysnif.email
 handystag.xyz
@@ -57176,7 +57168,6 @@ innovationira.com
 innovations.edu.pl
 innovationvirtuelle.asia
 innovativebacksolutions.com
-innove.solutions
 innoveax.com
 innoventonline.com
 innox.net
