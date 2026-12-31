@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261231T1524Z: 128649 domains.
+# Data version 20261231T1625Z: 128647 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -49203,7 +49203,6 @@ grantor-shadow.com
 grantor-shadow.org
 grantorshadow.org
 grantparkchildcare.com
-grantpetrowsky.com
 grantur.ru
 grantutter.buzz
 granurim.cf
@@ -56978,7 +56977,6 @@ informoteur.com
 inforuinfo.ru
 infos.st
 infospeak.com
-infostructor.net
 infosubs.cf
 infosubs.gq
 infosubs.ml
