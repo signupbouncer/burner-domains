@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261230T1054Z: 128618 domains.
+# Data version 20261231T0009Z: 128613 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -5754,7 +5754,6 @@
 6d6bc6.com
 6dadcx.us
 6dx.info
-6dy.store
 6dz.info
 6ed9cit4qpxrcngbq.cf
 6ed9cit4qpxrcngbq.ga
@@ -15718,7 +15717,6 @@ b4je.icu
 b4jlg.anonbox.net
 b4l3v.anonbox.net
 b4nv.us
-b4piu.anonbox.net
 b4pp7.anonbox.net
 b4top.tk
 b4uc7.anonbox.net
@@ -36246,7 +36244,6 @@ dunewise.cyou
 dungeon-mini.com
 dungzvip.best
 dunhamsports.com
-dunhila.com
 dunhila.online
 dunia-maya.net
 duniacewek.net
@@ -54226,7 +54223,6 @@ hqnlpqal.shop
 hqnnmq.icu
 hqpdf.com
 hqstone.xyz
-hqt.one
 hqur.email
 hqv8grv8dxdkt1b.cf
 hqv8grv8dxdkt1b.ga
@@ -64785,7 +64781,6 @@ laikacyber.ga
 laikacyber.gq
 laikacyber.ml
 laikacyber.tk
-lailakhan.net
 lailmiki.store
 laimian-quan2.com
 laimianquan2.com
@@ -69199,7 +69194,6 @@ m345ohaw.buzz
 m349auvq.buzz
 m3csz.anonbox.net
 m3enterprise.us
-m3player.com
 m3vksa.us
 m4-e.club
 m4dw79.site
@@ -113396,6 +113390,7 @@ turekskursiya.ru
 turenbox.ru
 turfoptimization.com
 turfoptimizer.com
+turhelp.ru
 turihom.host
 turihom.space
 turis.lat
