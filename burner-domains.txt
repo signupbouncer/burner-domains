@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261231T1323Z: 128662 domains.
+# Data version 20261231T1423Z: 128658 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -1174,7 +1174,6 @@
 1581232.com
 1581235.com
 1581686.com
-158877.com
 1588pj.com
 158av.net
 158dj44.com
@@ -40535,7 +40534,6 @@ expatmama.net
 expectationsmusic.com
 expectingvalue.com
 expeditionunderdog.com
-expensa.com
 expense-monitor.ml
 experianprotect.com
 experiencenormandy.com
@@ -43770,7 +43768,6 @@ fmmxnskw.site
 fmovies-se.best
 fmovies-to.best
 fmpromagazine.com
-fmrecipes.com
 fmrecipes.org
 fmuss.com
 fmv13ahtmbvklgvhsc.cf
@@ -69999,7 +69996,6 @@ mailfy.tk
 mailg.ml
 mailgano.com
 mailgate.shop
-mailgator.org
 mailgen.club
 mailgen.fun
 mailgen.io
@@ -101205,7 +101201,6 @@ sixfgasgdo.ga
 sixfgasgdo.gq
 sixfgasgdo.ml
 sixfgasgdo.tk
-sixfigureactions.com
 sixhappinessbettystown.com
 sixi1916.com
 sixi789.com
@@ -119404,6 +119399,7 @@ waldlecum.ml
 waldlecum.tk
 waldronpropertysolutionsllc.com
 walepy.site
+waleskfb.com
 walgioci.cf
 walgioci.ga
 walgioci.gq
