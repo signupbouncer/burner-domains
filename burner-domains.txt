@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261231T1625Z: 128647 domains.
+# Data version 20261231T1727Z: 128643 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -53403,7 +53403,6 @@ holzwohnbau.de
 holzzwerge.de
 homa14.live
 homa19.live
-homa3.com
 homai.com
 homal.com
 homapin.com
@@ -58145,7 +58144,6 @@ isleroyall.bond
 islesfoundation.com
 islesolid.cyou
 isletmeoyunlari24.com
-isletmeyorum.com
 islevelvet.cyou
 islomfox.ru
 isluntvia.com
@@ -92746,6 +92744,7 @@ readyttoloveyouforever.com
 readyu.site
 readyv.site
 readyw.site
+readyx.site
 readyy.site
 readz.site
 reakisynch.cf
@@ -94172,7 +94171,6 @@ revi.ltd
 review4bonus.net
 reviewcasino.ru
 reviewdrrichard.com
-reviewedtv.com
 reviewfood.vn
 reviewlately.com
 reviewmouse.com
@@ -112965,7 +112963,6 @@ truthorconsequences.net
 truthpowe.buzz
 truthye.com
 truvifoods.com
-truvinutrition.com
 truvisionhealth.global
 truviz.shop
 truxamail.com
@@ -122094,7 +122091,6 @@ wpnotificationbar.com
 wpondersteuning.com
 wpower.info
 wppremiumclub.com
-wpredis.com
 wpsavy.com
 wpservices.expert
 wpstorage.org
