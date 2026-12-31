@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261231T1827Z: 128641 domains.
+# Data version 20261231T1929Z: 128640 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -114333,7 +114333,6 @@ ucavlq9q3ov.ml
 ucavlq9q3ov.tk
 ucche.us
 uccstudenthousing.com
-uccuyosanjuan.com
 ucdn.ooo
 ucfcn.net
 ucfz1d.us
