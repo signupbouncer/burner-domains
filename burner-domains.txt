@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261231T1727Z: 128643 domains.
+# Data version 20261231T1827Z: 128641 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -74177,7 +74177,6 @@ mkgmss.fun
 mkh-agri.com
 mkiauz.site
 mkin.mobi
-mkinmotion.com
 mkiyz.com
 mkjmhy.fun
 mkjmls.fun
@@ -110059,7 +110058,6 @@ thspdi.icu
 thtvbc.xyz
 thucdon365.net
 thucml.com
-thud.site
 thuducnhadat.com
 thuehost.net
 thuelike.net
