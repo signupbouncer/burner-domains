@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20270101T0033Z: 128637 domains.
+# Data version 20270101T1143Z: 128638 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -20607,6 +20607,7 @@ bobbytc.cc
 bobcasino20.com
 bobditter.com
 bobfilm.xyz
+bobfournier.com
 bobgf.ru
 bobgf.store
 bobisback.com
@@ -53345,7 +53346,6 @@ holdenscramble.com
 holdfit.info
 holdontrue.com
 holdrequired.club
-holdup.me
 hole.cf
 holeio1.net
 holeio2.net
@@ -64271,6 +64271,7 @@ kuruapp.com
 kurubands.info
 kurumama.org
 kurumibnb.dog
+kurupee.com
 kuruyuk.com
 kuryem.net
 kuryshkina.ru
