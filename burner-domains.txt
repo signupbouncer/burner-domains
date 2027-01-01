@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20270101T1143Z: 128638 domains.
+# Data version 20270101T1245Z: 128637 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -13830,7 +13830,6 @@ ashopping.site
 ashotmail.com
 ashtony.xyz
 ashtrack.lol
-ashun.ml
 ashworktongue.lol
 asia-hq.jo3.org
 asia-me.review
