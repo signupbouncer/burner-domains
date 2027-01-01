@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20261231T1929Z: 128640 domains.
+# Data version 20270101T0033Z: 128637 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -19603,6 +19603,7 @@ bitlisisrehberi.xyz
 bitlislisesi.xyz
 bitlisnemrut.com
 bitlove.world
+bitlover.email
 bitlucky.com
 bitly.space
 bitly.website
@@ -36249,7 +36250,6 @@ dunewise.cyou
 dungeon-mini.com
 dungzvip.best
 dunhamsports.com
-dunhila.online
 dunia-maya.net
 duniacewek.net
 duniavpn.email
@@ -38055,7 +38055,6 @@ elisium.org
 elispector.com
 elisspizzeria.com
 elite-trend.ru
-elite21miners.site
 eliteadultdating.com
 elitebabeslondon.com
 elitebusinessphone.com
@@ -51500,7 +51499,6 @@ haymondlaw.net
 haymondlaw.org
 haymondrides.info
 haymondrides.net
-haynes.ddns.net
 hayriafaturrahman.art
 hays.ml
 haystack.exchange
@@ -53325,6 +53323,7 @@ hoichoonline.website
 hoichvu.ddnsfree.com
 hoinnchinese.com
 hoistsec.com
+hoitalsp.com
 hoiucvltk.net
 hojen.site
 hojfccubvv.ml
@@ -80699,7 +80698,6 @@ nutremom.com
 nutrice.xyz
 nutriciademo.com
 nutrifood.us
-nutrijoayo.com
 nutrilacta.com
 nutrilovers.online
 nutrilovers.shop
@@ -82592,6 +82590,7 @@ onmailflare.com
 onmailserver.me
 onmailzone.com
 onmenbr1.xyz
+onmp6.anonbox.net
 onmsfjgv.shop
 onmytee.info
 ononymous.com
@@ -87685,7 +87684,6 @@ podlqop.ru
 podmosk.ru
 podmozon.ru
 podotherapie.frl
-podpiski24.online
 podscripts.online
 podscripts.pro
 podscripts.website
@@ -96949,6 +96947,7 @@ sabaka.host
 sabapoker.online
 sabastian.me
 saberastro.space
+sabercrc.us
 sabesp.com
 sabet11.com
 sabinati.com
@@ -105866,7 +105865,6 @@ supertehnika.ru
 supertemporarymails.tk
 superth.in
 superti4r.dev
-supertopup.my.id
 supertotobet.tv
 supertotobet0417.com
 supertotobet0428.com
@@ -112748,6 +112746,7 @@ tropica-asian-cuisine-dalkey.com
 tropica-asian-cuisine.com
 tropicalbass.info
 tropicalnetwork.shop
+tropicojewelry.com
 tropicpvp.ml
 tropovenamail.com
 trops888.ru
@@ -122566,7 +122565,6 @@ wxf07.shop
 wxgsln.us
 wxhp.hair
 wxkmbrgh.shop
-wxnkf.anonbox.net
 wxnmsy.com
 wxnw.net
 wxt2.icu
@@ -128294,7 +128292,6 @@ zoomisme.io
 zoomku.pro
 zoomku.today
 zoomnation.info
-zooms.pro
 zoophagy.xyz
 zoosuits.info
 zoozentrum.de
