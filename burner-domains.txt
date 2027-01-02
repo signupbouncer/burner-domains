@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20270102T0910Z: 128634 domains.
+# Data version 20270102T1010Z: 128632 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -98801,7 +98801,6 @@ seductivestarletzz.net
 seductiveturtle.org
 seealmeria.com
 seeashop.space
-seebergs.com
 seed.ml
 seed2tree.com
 seedancespace.shop
@@ -100986,7 +100985,6 @@ singulptxr.online
 singyeang.com
 sinhsins.shop
 sinhvien.asia
-sinisterbrain.com
 sink.fblay.com
 sinkafbet.net
 sinkingbody.com
