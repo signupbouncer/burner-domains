@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20270102T1010Z: 128632 domains.
+# Data version 20270102T1112Z: 128630 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -73959,7 +73959,6 @@ missfacts.com
 missfitenergy.com
 missglobaleurasia.com
 misshausa.com
-missing-e.com
 missingbeacon.com
 missiobfed.com
 missionarytoolkit.com
@@ -115219,7 +115218,6 @@ unorid.cf
 unorid.ga
 unorid.ml
 unorid.tk
-unot.in
 unoutta.cf
 unoutta.ga
 unoutta.gq
