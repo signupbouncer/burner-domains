@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20270101T1852Z: 128637 domains.
+# Data version 20270102T0101Z: 128636 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -4193,6 +4193,7 @@
 4fengli.com
 4fm9zk.us
 4fou.com
+4frha.anonbox.net
 4funpedia.com
 4gamersbygamers.com
 4gamesale.club
@@ -17265,7 +17266,6 @@ bdsvietnam24h.com
 bdttp.anonbox.net
 bdv3.icu
 bdxrc.anonbox.net
-bdyn5.anonbox.net
 bdzu2.anonbox.net
 be-a-dentalimplants-inone.live
 be-a-savingsaccountwow.live
@@ -25733,7 +25733,6 @@ chaweihsu.com
 chay-market.com
 chaz.live
 chazakbracelets.com
-chbkstore.cloud
 chbrhr.icu
 chbx7.com
 chclzq.com
@@ -29919,7 +29918,6 @@ cryptoavalonsolhub.cloud
 cryptobazar.ru
 cryptobitbyte.xyz
 cryptoblad.nl
-cryptoblad.online
 cryptoblaze.info
 cryptocapitalism.pro
 cryptocasinoguide.org
@@ -36339,6 +36337,7 @@ duskwave.bond
 duskyard.cyou
 dusmvudq.tech
 dusnedesigns.ml
+duspite.com
 dusrui.com
 dusterpickup.ru
 dustfreetileremovalofflorida.org
@@ -68412,7 +68411,6 @@ loveu.com
 loveunitesus.live
 loveus.info
 loveuu.xyz
-lovevista.lat
 lovewelcomesall.org
 lovewisher.com
 lovework.jp
@@ -72512,6 +72510,7 @@ melneyprep.cf
 meloc.ru
 melodicrock.net
 melodized655aq.online
+melodyapp.click
 melodyservice.ru
 meloengamesnetwork.online
 melon-beyond.com
