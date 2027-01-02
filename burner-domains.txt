@@ -4,7 +4,7 @@
 # Built from open lists, domains scraped from temp-mail sites and a short hand-checked list, minus a curated
 # allowlist of real mailbox providers. One domain per line. The authors of the lists below do not endorse this
 # list or SignupBouncer.
-# Data version 20270102T0101Z: 128636 domains.
+# Data version 20270102T0809Z: 128635 domains.
 #
 # Third-party data and notices. The licence files named here are shipped unchanged next to this file.
 #
@@ -104900,7 +104900,6 @@ storist.co
 storj99.com
 storj99.top
 storkbot.com
-storm-gain.biz
 storm-gain.com
 storm-gain.net
 storm-gain.ru
